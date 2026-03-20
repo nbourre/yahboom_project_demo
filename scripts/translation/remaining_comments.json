@@ -1,0 +1,232 @@
+[
+  {
+    "path": "06.Open_source_cv_fundamentals_course/C.Image_Processing_Text_Drawing/Additional_gameplay/01_Color_Inversion.ipynb",
+    "kind": "ipynb:cell[1]",
+    "line": 22,
+    "comment": "#反转图像",
+    "context": [
+      "img_bgr2rgb0 = cv2.cvtColor(dst, cv2.COLOR_BGR2RGB)",
+      "plt.imshow(img_bgr2rgb0)"
+    ]
+  },
+  {
+    "path": "06.Open_source_cv_fundamentals_course/C.Image_Processing_Text_Drawing/Additional_gameplay/01_Color_Inversion.ipynb",
+    "kind": "ipynb:cell[2]",
+    "line": 20,
+    "comment": "#反转图像",
+    "context": [
+      "img_bgr2rgb0 = cv2.cvtColor(dst, cv2.COLOR_BGR2RGB)",
+      "plt.imshow(img_bgr2rgb0)"
+    ]
+  },
+  {
+    "path": "06.Open_source_cv_fundamentals_course/C.Image_Processing_Text_Drawing/Additional_gameplay/02_Mosaic_Effect.ipynb",
+    "kind": "ipynb:cell[3]",
+    "line": 1,
+    "comment": "#马赛克图像",
+    "context": [
+      "img_bgr2rgb0 = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)",
+      "plt.imshow(img_bgr2rgb0)"
+    ]
+  },
+  {
+    "path": "06.Open_source_cv_fundamentals_course/C.Image_Processing_Text_Drawing/Additional_gameplay/07_Oil_Painting_Effect.ipynb",
+    "kind": "ipynb:cell[1]",
+    "line": 29,
+    "comment": "# 简化 均值",
+    "context": [
+      "        for m in range(-4,4):",
+      "            for n in range(-4,4):"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[8]",
+    "line": 6,
+    "comment": "# 对应控制角度 0~180°, 1500为居中状态",
+    "context": [
+      "global target_valuex",
+      "target_valuex = 1500"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[16]",
+    "line": 54,
+    "comment": "# 1500为居中状态时舵机的控制信号值,此处作为移动的基准值",
+    "context": [
+      "                        # 1500 is the control signal value for the centered state, used as a baseline for movement",
+      "                        target_valuex = int(1500+xservo_pid.SystemOutput)"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[16]",
+    "line": 59,
+    "comment": "# 计算结束后，将500~2500的区间映射到0~180的区间",
+    "context": [
+      "                        # Ctrl_Servoint",
+      "                        # Use 500 to 2500 as the control signal for PID calculation"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[16]",
+    "line": 79,
+    "comment": "# 对应的控制信号范围为 0~1600, 即中心点为800",
+    "context": [
+      "                        # The actual controllable range of the gimbal in the y-axis is 0~110°",
+      "                        # The corresponding control signal range is 0~1600, with the center point at 800"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[18]",
+    "line": 56,
+    "comment": "# 1500为居中状态时舵机的控制信号值,此处作为移动的基准值",
+    "context": [
+      "                        # 1500 is the control signal value for the centered state, used as a baseline for movement",
+      "                        target_valuex = int(1500+xservo_pid.SystemOutput)"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[18]",
+    "line": 61,
+    "comment": "# 计算结束后，将500~2500的区间映射到0~180的区间",
+    "context": [
+      "                        # Ctrl_Servoint",
+      "                        # Use 500 to 2500 as the control signal for PID calculation"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/01.Color_tracking/01_Color_Tracking_with_PTZ.ipynb",
+    "kind": "ipynb:cell[18]",
+    "line": 82,
+    "comment": "# 对应的控制信号范围为 0~1700, 即中心点为850",
+    "context": [
+      "                        # The actual controllable range of the gimbal in the y-axis is 0~110°",
+      "                        # The corresponding control signal range is 0~1600, with the center point at 800"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/03.QRcode_recog_campaign/03_QRcode_recog_campaign.ipynb",
+    "kind": "ipynb:cell[8]",
+    "line": 11,
+    "comment": "# 画出来，就需要先将它转换成字符串",
+    "context": [
+      "        datatemp=0",
+      "        barcodeData = barcode.data.decode(\"utf-8\")"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/05.Face_follow/05_Face_follow.ipynb",
+    "kind": "ipynb:cell[16]",
+    "line": 34,
+    "comment": "# 打印文本到图像",
+    "context": [
+      "            text = f\"color_radius {int(h/2)} target_valuex {target_valuex}\"",
+      "            font = cv2.FONT_HERSHEY_SIMPLEX"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/05.Face_follow/05_Face_follow.ipynb",
+    "kind": "ipynb:cell[16]",
+    "line": 40,
+    "comment": "# 文本位置",
+    "context": [
+      "            cv2.putText(faces, text, text_position, font, font_scale, color, thickness)",
+      "            #print(\"color_radius %d target_valuex%d\", h/2,target_valuex)"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/06.Vision_Based_Auto_LineFollowing/06_Vision_Based_Auto_LineFollowing.ipynb",
+    "kind": "ipynb:cell[11]",
+    "line": 1,
+    "comment": "#归一化图+左线（淡绿色） 图像中线（紫色）实际中线（蓝色） 右线（绿色）",
+    "context": [
+      "#Normalized image + left line (light green) image center line (purple) actual center line (blue) right line (green)",
+      "image_widget_2 = widgets.Image(format='jpg', width=640, height=480)"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/06.Vision_Based_Auto_LineFollowing/06_Vision_Based_Auto_LineFollowing.ipynb",
+    "kind": "ipynb:cell[15]",
+    "line": 29,
+    "comment": "#画蓝色的矩形框，采集数据的时候采集的就是当前蓝色矩形框中的数据",
+    "context": [
+      "        #Draw a blue rectangle. When collecting data, the data collected is the data in the current blue rectangle.",
+      "        #src 4->dst 4 ( )"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/06.Vision_Based_Auto_LineFollowing/06_Vision_Based_Auto_LineFollowing.ipynb",
+    "kind": "ipynb:cell[15]",
+    "line": 34,
+    "comment": "# 顶点个数：4，矩阵变成4*1*2维",
+    "context": [
+      "        # OpenCV×1×2",
+      "        # reshape -1,"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/06.Vision_Based_Auto_LineFollowing/06_Vision_Based_Auto_LineFollowing.ipynb",
+    "kind": "ipynb:cell[15]",
+    "line": 54,
+    "comment": "#我们这里是一维数组",
+    "context": [
+      "        midpoint = np.int_(histogram.shape[0]/2) #Histogram vertical size",
+      "        "
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/07.Garbage_identification_yolov4tiny/07_Garbage_identification.ipynb",
+    "kind": "ipynb:cell[4]",
+    "line": 3,
+    "comment": "# 退出",
+    "context": [
+      "exit_button = widgets.Button(description='Exit', button_style='danger', layout=button_layout)",
+      "imgbox = widgets.Image(format='jpg', height=480, width=640, layout=widgets.Layout(align_self='center'))"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/07.Garbage_identification_yolov4tiny/07_Garbage_identification.ipynb",
+    "kind": "ipynb:cell[6]",
+    "line": 7,
+    "comment": "# 当摄像头正常打开的情况下循环执行",
+    "context": [
+      "    while capture.isOpened():",
+      "        try:"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/07.Garbage_identification_yolov4tiny/07_Garbage_identification.ipynb",
+    "kind": "ipynb:cell[7]",
+    "line": 2,
+    "comment": "# 请将积木块正放在中心",
+    "context": [
+      "display(controls_box,output)",
+      "threading.Thread(target=camera, ).start()"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/08.Autopilot_map_sandbox/08_Autopilot_map_sandbox.ipynb",
+    "kind": "ipynb:cell[10]",
+    "line": 244,
+    "comment": "#右转",
+    "context": [
+      "                elif lineL2 == 0 and lineR1 == 0:  # , Move forward All black, speed up",
+      "                    #print(\"8\")"
+    ]
+  },
+  {
+    "path": "08.AI_Visual_Interaction_Course/09.Gesture_follows/09.Gesture_follows.ipynb",
+    "kind": "ipynb:cell[12]",
+    "line": 9,
+    "comment": "# 转向控制部分",
+    "context": [
+      "                # Turning control section",
+      "                # MediaPipe, 9"
+    ]
+  }
+]
