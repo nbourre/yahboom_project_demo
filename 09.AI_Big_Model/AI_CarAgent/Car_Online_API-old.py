@@ -8,15 +8,15 @@ from API_KEY import *
 from openai import OpenAI
 
 
-#  base 64 编码格式
+# Base64 encoding format
 def encode_image(image_path):
     with open(image_path, "rb") as image_file:
         return base64.b64encode(image_file.read()).decode("utf-8")
 
-def QwenVL_api_picture(PROMPT='执行智能体'):
+def QwenVL_api_picture(PROMPT='Execution agent'):
     base64_image = encode_image("./AI_CarAgent/rec.jpg")
     client = OpenAI(
-        # 若没有配置环境变量，请用百炼API Key将下行替换为：api_key="sk-xxx"
+        # If no environment variable is configured, replace the next line with a Bailian API key such as api_key="sk-xxx"
         api_key= TONYI_key,
         base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
     )
@@ -38,7 +38,7 @@ def QwenVL_api_picture(PROMPT='执行智能体'):
         ],
     )
     #print(completion.model_dump_json())
-    #print('大模型调用成功！')
+    #print('Large model call succeeded!')
     result = completion.choices[0].message.content
     #print(result)
 
@@ -49,14 +49,14 @@ def QwenVL_api_picture(PROMPT='执行智能体'):
 
 
 
-def QwenVL_api_decision(PROMPT='决策智能体'):
+def QwenVL_api_decision(PROMPT='Decision agent'):
     client = OpenAI(
         api_key=TONYI_key,
         base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
     )
 
     completion = client.chat.completions.create(
-        # 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+        # Model list：https://help.aliyun.com/zh/model-studio/getting-started/models
         model="qwen-turbo",
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},

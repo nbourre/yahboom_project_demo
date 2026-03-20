@@ -8,26 +8,26 @@ from garbage_identify import garbage_identify
 
 class single_garbage_identify:
     def __init__(self):
-        # 中间变量
+        # Intermediate variable
         self.name_tmp = ' '
-        # 初始化垃圾名称
+        # Initialize the garbage class name
         self.garbage_num = 'None'
-        # 初始化垃圾类别
+        # Initialize the garbage category
         self.garbage_class = 'None'
-        # 初始化计数器
+        # Initialize the counter
         self.num = 0
-        # 初始化运动状态
+        # Initialize the motion state
         self.status = 'waiting'
-        # 初始化垃圾识别实例
+        # Initialize the garbage detection instance
         self.garbage_identify = garbage_identify()
 
     def single_garbage_run(self, image):
         '''
-        执行垃圾识别函数
-        :param image: 原始图像
-        :return: 识别后的图像
+        Execute the garbage identification function.
+        :param image: input image
+        :return: annotated image
         '''
-        # 规范输入图像大小
+        # Normalize the input image size
         self.frame = cv.resize(image, (640, 480))
         try: self.garbage_getName()
         except Exception: print("sqaure_pos empty")

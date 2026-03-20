@@ -6,24 +6,24 @@ from utils.utils import compose
 import tensorflow as tf
 
 def route_group(input_layer, groups, group_id):
-    # 对通道数进行均等分割，我们取第二部分
+    # Evenly split channels; take the second half
     convs = tf.split(input_layer, num_or_size_splits=groups, axis=-1)
     return convs[group_id]
 
 #--------------------------------------------------#
-#   单次卷积
+#   Single convolution
 #--------------------------------------------------#
 @wraps(Conv2D)
 def DarknetConv2D(*args, **kwargs):
-    # 多了一个正则化的项
-    # 正则化系数5e-4
+    # Added a regularization term
+    # Regularization coefficient 5e-4
     darknet_conv_kwargs = {'kernel_regularizer': l2(5e-4)}
     darknet_conv_kwargs['padding'] = 'valid' if kwargs.get('strides')==(2,2) else 'same'
     darknet_conv_kwargs.update(kwargs)
     return Conv2D(*args, **darknet_conv_kwargs)
 
 #---------------------------------------------------#
-#   卷积块
+#   Convolution block
 #   DarknetConv2D + BatchNormalization + LeakyReLU
 #---------------------------------------------------#
 def DarknetConv2D_BN_Leaky(*args, **kwargs):
@@ -35,45 +35,45 @@ def DarknetConv2D_BN_Leaky(*args, **kwargs):
         LeakyReLU(alpha=0.1))
 
 #---------------------------------------------------#
-#   CSPdarknet的结构块
-#   存在一个大残差边
-#   这个大残差边绕过了很多的残差结构
+#   CSPdarknet structure block
+#   Contains a large residual branch
+#   This large residual branch bypasses many residual layers
 #---------------------------------------------------#
 def resblock_body(x, num_filters):
-    # 特征整合
+    # Feature fusion
     x = DarknetConv2D_BN_Leaky(num_filters, (3,3))(x)
-    # 残差边route
+    # Residual branch route
     route = x
-    # 通道分割
+    # Channel split
     x = Lambda(route_group,arguments={'groups':2, 'group_id':1})(x) 
     x = DarknetConv2D_BN_Leaky(int(num_filters/2), (3,3))(x)
 
-    # 小残差边route1
+    # Small residual branch route1
     route_1 = x
     x = DarknetConv2D_BN_Leaky(int(num_filters/2), (3,3))(x)
-    # 堆叠
+    # Stack
     x = Concatenate()([x, route_1])
 
     x = DarknetConv2D_BN_Leaky(num_filters, (1,1))(x)
-    # 第三个resblockbody会引出来一个有效特征层分支
+    # The third ResBlockBody produces an effective feature map branch
     feat = x
-    # 连接
+    # Concatenate
     x = Concatenate()([route, x])
     x = MaxPooling2D(pool_size=[2,2],)(x)
 
-    # 最后对通道数进行整合
+    # Finally merge the channels
     return x, feat
 
 #---------------------------------------------------#
-#   darknet53 的主体部分
+#   Main body of darknet53
 #---------------------------------------------------#
 def darknet_body(x):
-    # 进行长和宽的压缩
+    # Compress height and width
     x = ZeroPadding2D(((1,0),(1,0)))(x)
     # 416,416,3 -> 208,208,32
     x = DarknetConv2D_BN_Leaky(32, (3,3), strides=(2,2))(x)
 
-    # 进行长和宽的压缩
+    # Compress height and width
     x = ZeroPadding2D(((1,0),(1,0)))(x)
     # 208,208,32 -> 104,104,64
     x = DarknetConv2D_BN_Leaky(64, (3,3), strides=(2,2))(x)
@@ -82,7 +82,7 @@ def darknet_body(x):
     # 52,52,128 -> 26,26,256
     x, _ = resblock_body(x,num_filters = 128)
     # 26,26,256 -> 13,13,512
-    # feat1的shape = 26,26,256
+    # Shape of feat1 = 26,26,256
     x, feat1 = resblock_body(x,num_filters = 256)
 
     x = DarknetConv2D_BN_Leaky(512, (3,3))(x)

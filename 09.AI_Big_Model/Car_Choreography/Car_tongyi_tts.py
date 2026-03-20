@@ -11,9 +11,9 @@ from API_KEY import *
 
 
 def is_mplayer_playing():
-    # 检查mplayer进程是否存在
+    # Check whether the mplayer process exists
     try:
-        # 使用pgrep查找mplayer进程
+        # Use pgrep to search for mplayer processes
         result = subprocess.check_output(['pgrep', '-l', 'mplayer'])
         if not result:
             return False
@@ -31,16 +31,16 @@ def tonyi_tts(strtts="今天天气怎么样？"):
         voice="Cherry",
     )
     audio_url = response.output.audio["url"]
-    save_path = "./Car_Choreography/answer.wav"  # 自定义保存路径
+    save_path = "./Car_Choreography/answer.wav"  # Custom save path
 
     try:
         response = requests.get(audio_url)
-        response.raise_for_status()  # 检查请求是否成功
+        response.raise_for_status()  # Check whether the request succeeded
         with open(save_path, 'wb') as f:
             f.write(response.content)
-        #print(f"音频文件已保存至：{save_path}")
+        #print(f"Audio file saved to：{save_path}")
         
-        while is_mplayer_playing():#等待播放完成
+        while is_mplayer_playing():#Wait for playback to finish
             pass
         os.system('mplayer ./Car_Choreography/answer.wav < /dev/null > /dev/null 2>1 &')
         time.sleep(0.5)

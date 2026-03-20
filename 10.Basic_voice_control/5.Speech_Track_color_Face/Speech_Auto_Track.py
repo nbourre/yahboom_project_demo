@@ -53,7 +53,7 @@ class ColorLineTracker:
                 print("line color end")
                 return
                 
-        # 如果收到停止信号，终止进程 If a stop signal is received, terminate the process
+        # 如果收到停止信号，Terminate process If a stop signal is received, terminate the process
         if self.process and self.process.poll() is None:
             self.process.terminate()  
             try:
@@ -64,11 +64,11 @@ class ColorLineTracker:
     
     
     def car_reset(self):
-        #小车复位操作
+        #Reset the car state
         bot.Ctrl_WQ2812_ALL(0,7)
-        bot.Ctrl_Ulatist_Switch(0) #关闭测距
-        bot.Ctrl_Servo(1, 90) #恢复中位
-        bot.Ctrl_Servo(2, 25) #恢复中位
+        bot.Ctrl_Ulatist_Switch(0) #Disable distance measurement
+        bot.Ctrl_Servo(1, 90) #Restore the center position
+        bot.Ctrl_Servo(2, 25) #Restore the center position
         stop_robot()
         
         

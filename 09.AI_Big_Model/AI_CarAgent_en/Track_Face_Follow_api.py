@@ -1,6 +1,6 @@
-#导入Raspbot驱动库 Import the Raspbot library
+# Import the Raspbot library
 from McLumk_Wheel_Sports import *
-# 创建Rosmaster对象 Facebot Create the Rosmaster object Facebot
+# Create the Raspbot controller object
 Facebot = Raspbot()
 
 import cv2
@@ -12,11 +12,11 @@ import PID
 yservo_pid = PID.PositionalPID(0.8, 0.2, 0.01)
 direction_pid = PID.PositionalPID(0.2, 0, 0.002)
 speed_pid = PID.PositionalPID(0.01, 0,0.0001)
-area_center = 4000 #面积大小
+area_center = 4000 #Area size
 MIN_Speed = 5
 
 
-# 控制电机运动 Control motor movement
+# Control motor movement
 def run_motor(M1,M2,M3,M4):  #-255~255
     Facebot.Ctrl_Muto(0, M1)
     Facebot.Ctrl_Muto(1, M2)
@@ -30,7 +30,7 @@ def limit_max_vlaue(a,min,max):
         a=max
     return a
 
-def limit_speed(a,min):#限制最小速度 Limit minimum speed
+def limit_speed(a,min):# Limit minimum speed
     if a <0:
         if a> -min:
             a = -min
@@ -39,20 +39,20 @@ def limit_speed(a,min):#限制最小速度 Limit minimum speed
             a = min
     return a
 
-#传入参数 x 和 y轴 Pass in parameters x and y-axis
+# Input parameters: x-axis and y-axis
 def control_motor_speed(speed_fb,speed_lr):
     speed_L1 = speed_fb + speed_lr 
     speed_L2 = speed_fb + speed_lr 
     speed_R1 = speed_fb - speed_lr 
     speed_R2 = speed_fb - speed_lr 
-    #满足速度范围 Meet the speed range
+    # Keep speeds within range
     speed_L1 = limit_speed(speed_L1,MIN_Speed)
     speed_L2 = limit_speed(speed_L2,MIN_Speed)
     speed_R1 = limit_speed(speed_R1,MIN_Speed)
     speed_R2 = limit_speed(speed_R2,MIN_Speed)
 
     #print(speed_L1,speed_L2,speed_R1,speed_R2)
-    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) #控制电机转 Control motor rotation
+    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) # Control wheel motors
 
 class FaceDetector:
     def __init__(self, minDetectionCon=0.5):
@@ -70,9 +70,9 @@ class FaceDetector:
             for id, detection in enumerate(self.results.detections):
                 bboxC = detection.location_data.relative_bounding_box
                 ih, iw, ic = frame.shape
-                bbox = int(bboxC.xmin * iw), int(bboxC.ymin * ih), \
+                bbox = int(bboxC.xmin * iw), int(bboxC.ymin * ih),\
                        int(bboxC.width * iw), int(bboxC.height * ih)
-                #计算中心点 Calculation center point
+                # Calculate the center point
                 center_x = bbox[0] + bbox[2] // 2
                 center_y = bbox[1] + bbox[3] // 2
                 bboxs.append([id, bbox, detection.score])
@@ -126,9 +126,9 @@ def myTrack_Face_Follow():
             x,y,w,h = bbox
             if descore:
                 now_aera = w*h
-                now_aera = limit_max_vlaue(now_aera,2000,6000)#限制下面积的最小最大 Minimum and maximum area under restriction
+                now_aera = limit_max_vlaue(now_aera,2000,6000)# Clamp the minimum and maximum area
                  
-                # 输入Y轴方向参数PID控制输入 Input Y-axis direction parameter PID control input
+                # Y-axis PID control input
                 if math.fabs(int(image_height/2) - (y + h/2)) > 40:
                     yservo_pid.SystemOutput = y + h/2
                     yservo_pid.SetStepSignal(int(image_height/2))
@@ -142,26 +142,26 @@ def myTrack_Face_Follow():
                         target_servoy = 0        
                     Facebot.Ctrl_Servo(2, target_servoy)
 
-                #电机X轴pid Motor X-axis PID
+                # Motor X-axis PID
                 direction_pid.SystemOutput = center_x
                 direction_pid.SetStepSignal(int(image_width/2))
                 direction_pid.SetInertiaTime(0.01, 0.1)
                 target_valuex = int(direction_pid.SystemOutput)
                 #print(target_valuex)
                 if target_valuex > -3 and target_valuex < 3:
-                    target_valuex = 0 #剔除死区 Eliminate dead zones
+                    target_valuex = 0 # Eliminate the dead zone
                 
                 
-                #根据面积进行前进后退 Forward and backward according to the area
+                # Move forward or backward according to the detected area
                 speed_pid.SystemOutput = now_aera
                 speed_pid.SetStepSignal(area_center)
                 speed_pid.SetInertiaTime(0.01, 0.1)               
                 speed_value = int(speed_pid.SystemOutput)
                 #print(speed_value)
                 if speed_value > -10 and speed_value < 10:
-                    speed_value = 0 #增加静止区 Add static area
+                    speed_value = 0 # Expand the dead zone
                 else:
-                    #剔除死区 Eliminate dead zones
+                    # Eliminate the dead zone
                     if speed_value<0: 
                         speed_value = limit_max_vlaue(speed_value,-25,-15)
                     else:

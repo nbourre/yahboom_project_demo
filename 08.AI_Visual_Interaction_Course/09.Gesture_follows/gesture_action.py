@@ -67,7 +67,7 @@ class handDetector:
                     self.lmList.append([id, cx, cy])
         return frame, img
 
-    # 寻找某个指关节的坐标
+    # Find the coordinates of a finger joint
     def findPoint(self, point):
         return self.lmList[point][1], self.lmList[point][2]
     
@@ -87,10 +87,10 @@ class handDetector:
             dst[:, frameW:] = src[:, :]
         return dst
     
-    # 统计手指数量
+    # Count the number of raised fingers
     def fingersUp(self):
         fingers=[]
-        if (self.calc_angle(self.tipIds[0], self.tipIds[0] - 1, self.tipIds[0] - 2) > 150.0) and \
+        if (self.calc_angle(self.tipIds[0], self.tipIds[0] - 1, self.tipIds[0] - 2) > 150.0) and\
             (self.calc_angle(self.tipIds[0] - 1, self.tipIds[0] - 2, self.tipIds[0] - 3) > 150.0):
                 fingers.append(1)
         else:
@@ -116,9 +116,9 @@ class handDetector:
             elif fingers[0] == 1 and self.calc_angle(4, 5, 8) > 90: gesture = "Eight"
             else: gesture = "Two"
         elif fingers.count(1)==5:
-            if self.get_dist(self.lmList[4][1:], self.lmList[8][1:]) < 60 and \
-                    self.get_dist(self.lmList[4][1:], self.lmList[12][1:]) < 60 and \
-                    self.get_dist(self.lmList[4][1:], self.lmList[16][1:]) < 60 and \
+            if self.get_dist(self.lmList[4][1:], self.lmList[8][1:]) < 60 and\
+                    self.get_dist(self.lmList[4][1:], self.lmList[12][1:]) < 60 and\
+                    self.get_dist(self.lmList[4][1:], self.lmList[16][1:]) < 60 and\
                     self.get_dist(self.lmList[4][1:], self.lmList[20][1:]) < 60 : gesture = "Seven"
             else:
                 gesture = "Five"

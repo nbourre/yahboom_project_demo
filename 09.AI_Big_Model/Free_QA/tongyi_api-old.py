@@ -14,7 +14,7 @@ def tongyi_QA_Model(strtext):
     )
 
     completion = client.chat.completions.create(
-        # 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+        # Model list：https://help.aliyun.com/zh/model-studio/getting-started/models
         model="qwen-plus",
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},

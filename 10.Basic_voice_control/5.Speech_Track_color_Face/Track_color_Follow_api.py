@@ -20,7 +20,7 @@ yservo_pid = PID.PositionalPID(0.8, 0.2, 0.01)
 direction_pid = PID.PositionalPID(0.2, 0, 0.002)
 speed_pid = PID.PositionalPID(3, 0,0.0001)
 
-area_center = 30 #面积大小
+area_center = 30 #Area size
 MIN_Speed = 5
 
 
@@ -38,7 +38,7 @@ def limit_max_vlaue(a,min,max):
         a=max
     return a
 
-def limit_speed(a,min):#限制最小速度
+def limit_speed(a,min):#Limit minimum speed
     if a <0:
         if a> -min:
             a = -min
@@ -47,20 +47,20 @@ def limit_speed(a,min):#限制最小速度
             a = min
     return a
 
-#传入参数 x 和 y轴
+#Input parameters: x-axis and y-axis
 def control_motor_speed(speed_fb,speed_lr):
     speed_L1 = speed_fb + speed_lr 
     speed_L2 = speed_fb + speed_lr 
     speed_R1 = speed_fb - speed_lr 
     speed_R2 = speed_fb - speed_lr 
-    #满足速度范围
+    #Keep speeds within range
     speed_L1 = limit_speed(speed_L1,MIN_Speed)
     speed_L2 = limit_speed(speed_L2,MIN_Speed)
     speed_R1 = limit_speed(speed_R1,MIN_Speed)
     speed_R2 = limit_speed(speed_R2,MIN_Speed)
 
     #print(speed_L1,speed_L2,speed_R1,speed_R2)
-    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) #控制电机转
+    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) #Control wheel motors
 
 
 
@@ -87,7 +87,7 @@ def change_color(colorfollow = 'red'):
 #-----------------------COMMON INIT-----------------------
 def myTrack_Follow_color(strcolor='red'):
     global colorbot
-    if change_color(strcolor)==1: #如果不是红黄蓝绿的一种颜色直接返回
+    if change_color(strcolor)==1: #Return immediately if the color is not red, yellow, blue, or green
         return
     
     colorbot.Ctrl_Servo(1,90)
@@ -124,7 +124,7 @@ def myTrack_Follow_color(strcolor='red'):
                         cv2.circle(frame,(int(color_x),int(color_y)),int(color_radius),(255,0,255),2)  
                     
                         ####sport
-                        # 输入Y轴方向参数PID控制输入 Input Y-axis direction parameter PID control input
+                        # Y-axis PID control input Input Y-axis direction parameter PID control input
                         if math.fabs(120 - (color_y)) > 20:#40
                             yservo_pid.SystemOutput = color_y
                             yservo_pid.SetStepSignal(120)
@@ -137,26 +137,26 @@ def myTrack_Follow_color(strcolor='red'):
                                 target_servoy = 0        
                             colorbot.Ctrl_Servo(2, target_servoy)
                         
-                        #电机X轴pid
+                        #Motor X-axis PID
                         direction_pid.SystemOutput = color_x
                         direction_pid.SetStepSignal(160)
                         direction_pid.SetInertiaTime(0.01, 0.1)
                         target_valuex = int(direction_pid.SystemOutput)
                         #print(target_valuex)
                         if target_valuex > -3 and target_valuex < 3:
-                            target_valuex = 0 #静止区
+                            target_valuex = 0 #Dead zone
                         
                         
-                        #根据面积进行前进后退
+                        #根据面积进行Move forwardMove backward
                         speed_pid.SystemOutput = color_radius
                         speed_pid.SetStepSignal(area_center)
                         speed_pid.SetInertiaTime(0.01, 0.1)               
                         speed_value = int(speed_pid.SystemOutput)
                         #print(color_radius,speed_value)
                         if color_radius > 24 and color_radius < 45:
-                            speed_value = 0 #增加静止区
+                            speed_value = 0 #Expand the dead zone
                         else:
-                            #剔除死区
+                            #Eliminate the dead zone
                             if speed_value<0: 
                                 speed_value = limit_max_vlaue(speed_value,-25,-15)
                             else:

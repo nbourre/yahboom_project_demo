@@ -3,21 +3,21 @@ from tensorflow.keras import backend as K
 from nets.ious import box_ciou
 
 #---------------------------------------------------#
-#   平滑标签
+#   Label smoothing
 #---------------------------------------------------#
 def _smooth_labels(y_true, label_smoothing):
     num_classes = tf.cast(K.shape(y_true)[-1], dtype=K.floatx())
     label_smoothing = K.constant(label_smoothing, dtype=K.floatx())
     return y_true * (1.0 - label_smoothing) + label_smoothing / num_classes
 #---------------------------------------------------#
-#   将预测值的每个特征层调成真实值
+#   Scale each feature layer's predictions to real values
 #---------------------------------------------------#
 def yolo_head(feats, anchors, num_classes, input_shape, calc_loss=False):
     num_anchors = len(anchors)
     # [1, 1, 1, num_anchors, 2]
     anchors_tensor = K.reshape(K.constant(anchors), [1, 1, 1, num_anchors, 2])
 
-    # 获得x，y的网格
+    # Get the x, y grid
     # (13, 13, 1, 2)
     grid_shape = K.shape(feats)[1:3] # height, width
     grid_y = K.tile(K.reshape(K.arange(0, stop=grid_shape[0]), [-1, 1, 1, 1]),
@@ -30,25 +30,25 @@ def yolo_head(feats, anchors, num_classes, input_shape, calc_loss=False):
     # (batch_size,13,13,3,85)
     feats = K.reshape(feats, [-1, grid_shape[0], grid_shape[1], num_anchors, num_classes + 5])
 
-    # 将预测值调成真实值
-    # box_xy对应框的中心点
-    # box_wh对应框的宽和高
+    # Scale predictions to real values
+    # box_xy is the center point of the box
+    # box_wh is the width and height of the box
     box_xy = (K.sigmoid(feats[..., :2]) + grid) / K.cast(grid_shape[...,::-1], K.dtype(feats))
     box_wh = K.exp(feats[..., 2:4]) * anchors_tensor / K.cast(input_shape[...,::-1], K.dtype(feats))
     box_confidence = K.sigmoid(feats[..., 4:5])
     box_class_probs = K.sigmoid(feats[..., 5:])
 
-    # 在计算loss的时候返回如下参数
+    # The following parameters are returned during loss calculation
     if calc_loss == True:
         return grid, feats, box_xy, box_wh
     return box_xy, box_wh, box_confidence, box_class_probs
 
 #---------------------------------------------------#
-#   用于计算每个预测框与真实框的iou
+#   Used to calculate the IOU between each prediction and ground truth
 #---------------------------------------------------#
 def box_iou(b1, b2):
     # 13,13,3,1,4
-    # 计算左上角的坐标和右下角的坐标
+    # Calculate the top-left and bottom-right corner coordinates
     b1 = K.expand_dims(b1, -2)
     b1_xy = b1[..., :2]
     b1_wh = b1[..., 2:4]
@@ -57,7 +57,7 @@ def box_iou(b1, b2):
     b1_maxes = b1_xy + b1_wh_half
 
     # 1,n,4
-    # 计算左上角和右下角的坐标
+    # Calculate the top-left and bottom-right corner coordinates
     b2 = K.expand_dims(b2, 0)
     b2_xy = b2[..., :2]
     b2_wh = b2[..., 2:4]
@@ -65,7 +65,7 @@ def box_iou(b1, b2):
     b2_mins = b2_xy - b2_wh_half
     b2_maxes = b2_xy + b2_wh_half
 
-    # 计算重合面积
+    # Calculate the overlap area
     intersect_mins = K.maximum(b1_mins, b2_mins)
     intersect_maxes = K.minimum(b1_maxes, b2_maxes)
     intersect_wh = K.maximum(intersect_maxes - intersect_mins, 0.)
@@ -78,79 +78,79 @@ def box_iou(b1, b2):
 
 
 #---------------------------------------------------#
-#   loss值计算
+#   Loss value calculation
 #---------------------------------------------------#
 def yolo_loss(args, anchors, num_classes, ignore_thresh=.5, label_smoothing=0.1, print_loss=False):
 
-    # 一共有2层
+    # There are 2 layers in total
     num_layers = len(anchors)//3
 
-    # 将预测结果和实际ground truth分开，args是[*model_body.output, *y_true]
-    # y_true是一个列表，包含两个特征层，shape分别为(m,13,13,3,85),(m,26,26,3,85)。
-    # yolo_outputs是一个列表，包含两个特征层，shape分别为(m,13,13,255),(m,26,26,255)。
+    # Separate predictions from ground truth; args is [*model_body.output, *y_true]
+    # y_true is a list of two feature layers with shapes (m,13,13,3,85) and (m,26,26,3,85)
+    # yolo_outputs is a list of two feature layers with shapes (m,13,13,255) and (m,26,26,255)
     y_true = args[num_layers:]
     yolo_outputs = args[:num_layers]
 
-    # 先验框
+    # Anchor boxes
     anchor_mask = [[6,7,8], [3,4,5], [0,1,2]] if num_layers==3 else [[3,4,5], [1,2,3]]
 
-    # 得到input_shpae为608,608 
+    # Get input_shape = 608,608 
     input_shape = K.cast(K.shape(yolo_outputs[0])[1:3] * 32, K.dtype(y_true[0]))
 
     loss = 0
 
-    # 取出每一张图片
-    # m的值就是batch_size
+    # Extract each image
+    # m equals batch_size
     m = K.shape(yolo_outputs[0])[0]
     mf = K.cast(m, K.dtype(yolo_outputs[0]))
 
-    # y_true是一个列表，包含两个特征层，shape分别为(m,13,13,3,85),(m,26,26,3,85)。
-    # yolo_outputs是一个列表，包含两个特征层，shape分别为(m,13,13,255),(m,26,26,255)。
+    # y_true is a list of two feature layers with shapes (m,13,13,3,85) and (m,26,26,3,85)
+    # yolo_outputs is a list of two feature layers with shapes (m,13,13,255) and (m,26,26,255)
     for l in range(num_layers):
-        # 以第一个特征层(m,13,13,3,85)为例子
-        # 取出该特征层中存在目标的点的位置。(m,13,13,3,1)
+        # Using the first feature layer (m,13,13,3,85) as an example
+        # Extract positions with objects in this feature layer (m,13,13,3,1)
         object_mask = y_true[l][..., 4:5]
-        # 取出其对应的种类(m,13,13,3,80)
+        # Extract the corresponding class (m,13,13,3,80)
         true_class_probs = y_true[l][..., 5:]
         if label_smoothing:
             true_class_probs = _smooth_labels(true_class_probs, label_smoothing)
 
-        # 将yolo_outputs的特征层输出进行处理
-        # grid为网格结构(13,13,1,2)，raw_pred为尚未处理的预测结果(m,13,13,3,85)
-        # 还有解码后的xy，wh，(m,13,13,3,2)
+        # Process the feature layer outputs of yolo_outputs
+        # grid is the grid structure (13,13,1,2); raw_pred is the unprocessed prediction (m,13,13,3,85)
+        # Also includes decoded xy and wh (m,13,13,3,2)
         grid, raw_pred, pred_xy, pred_wh = yolo_head(yolo_outputs[l],
              anchors[anchor_mask[l]], num_classes, input_shape, calc_loss=True)
         
-        # 这个是解码后的预测的box的位置
+        # This is the decoded predicted box position
         # (m,13,13,3,4)
         pred_box = K.concatenate([pred_xy, pred_wh])
 
-        # 找到负样本群组，第一步是创建一个数组，[]
+        # Find the negative sample group; first create an array []
         ignore_mask = tf.TensorArray(K.dtype(y_true[0]), size=1, dynamic_size=True)
         object_mask_bool = K.cast(object_mask, 'bool')
         
-        # 对每一张图片计算ignore_mask
+        # Calculate ignore_mask for each image
         def loop_body(b, ignore_mask):
-            # 取出第b副图内，真实存在的所有的box的参数
+            # Extract parameters of all ground truth boxes in image b
             # n,4
             true_box = tf.boolean_mask(y_true[l][b,...,0:4], object_mask_bool[b,...,0])
-            # 计算预测结果与真实情况的iou
-            # pred_box为13,13,3,4
-            # 计算的结果是每个pred_box和其它所有真实框的iou
+            # Calculate IOU between predictions and ground truth
+            # pred_box shape is 13,13,3,4
+            # The result is the IOU of each pred_box with all ground truth boxes
             # 13,13,3,n
             iou = box_iou(pred_box[b], true_box)
 
             # 13,13,3
             best_iou = K.max(iou, axis=-1)
 
-            # 如果某些预测框和真实框的重合程度大于0.5，则忽略。
+            # Ignore predictions that overlap with any ground truth by more than 0.5
             ignore_mask = ignore_mask.write(b, K.cast(best_iou<ignore_thresh, K.dtype(true_box)))
             return b+1, ignore_mask
 
-        # 遍历所有的图片
+        # Iterate through all images
         _, ignore_mask = tf.while_loop(lambda b,*args: b<m, loop_body, [0, ignore_mask])
 
-        # 将每幅图的内容压缩，进行处理
+        # Compress and process each image
         ignore_mask = ignore_mask.stack()
         #(m,13,13,3,1)
         ignore_mask = K.expand_dims(ignore_mask, -1)
@@ -164,10 +164,10 @@ def yolo_loss(args, anchors, num_classes, ignore_thresh=.5, label_smoothing=0.1,
         ciou_loss = K.sum(ciou_loss) / mf
         location_loss = ciou_loss
         
-        # 如果该位置本来有框，那么计算1与置信度的交叉熵
-        # 如果该位置本来没有框，而且满足best_iou<ignore_thresh，则被认定为负样本
-        # best_iou<ignore_thresh用于限制负样本数量
-        confidence_loss = object_mask * K.binary_crossentropy(object_mask, raw_pred[...,4:5], from_logits=True)+ \
+        # If a box exists at this position, compute cross-entropy between 1 and the confidence
+        # If no box exists and best_iou<ignore_thresh, treat it as a negative sample
+        # best_iou<ignore_thresh limits the number of negative samples
+        confidence_loss = object_mask * K.binary_crossentropy(object_mask, raw_pred[...,4:5], from_logits=True)+\
             (1-object_mask) * K.binary_crossentropy(object_mask, raw_pred[...,4:5], from_logits=True) * ignore_mask
         
         class_loss = object_mask * K.binary_crossentropy(true_class_probs, raw_pred[...,5:], from_logits=True)

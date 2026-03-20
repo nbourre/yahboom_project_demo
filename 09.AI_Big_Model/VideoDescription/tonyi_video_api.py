@@ -7,12 +7,12 @@ parent_dir = os.path.dirname(current_dir)
 sys.path.append(parent_dir)
 from API_KEY import *
 
-#  Base64 编码格式
+# Base64 encoding format
 def encode_video(video_path):
     with open(video_path, "rb") as video_file:
         return base64.b64encode(video_file.read()).decode("utf-8")
 
-def Tongyi_video_api(strQA="视频描绘的是什么景象?"):
+def Tongyi_video_api(strQA="What scene does the video depict?"):
     base64_video = encode_video("./VideoDescription/record_video.mp4")
     client = OpenAI(
         api_key=TONYI_key,

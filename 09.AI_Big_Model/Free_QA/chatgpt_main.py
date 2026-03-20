@@ -9,8 +9,8 @@ parent_dir = os.path.dirname(current_dir)
 sys.path.append(parent_dir)
 
 from audio import start_recording, detect_keyword
-from tongyi_speak_iat import rec_wav_music_Tongyi #阿里的音频识别
-from tongyi_tts import tonyi_tts #阿里的音频合成
+from tongyi_speak_iat import rec_wav_music_Tongyi #Alibaba speech recognition
+from tongyi_tts import tonyi_tts #Alibaba speech synthesis
 
 response = ''
 def Speak_Vioce():
@@ -19,7 +19,7 @@ def Speak_Vioce():
     if TTS_IAT_Tongyi:
         tonyi_tts(response)
     else:
-        Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+        Xinghou_speaktts(response)  # Play audio
 
 
 
@@ -65,7 +65,7 @@ if net:
                break
         time.sleep(0.1)  
 else:
-    print("检测网络没连上，请重启")
+    print("The network check failed. Please restart.")
     while True:
         time.sleep(0.1)
 

@@ -46,7 +46,7 @@ if net:
 
         time.sleep(0.1)  
 else:
-    print("请检查网络连接,重启")
+    print("Please check the network connection and restart.")
     while True:
         time.sleep(0.1)
 

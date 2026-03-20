@@ -3,20 +3,20 @@ import json,os
 import mimetypes
 
 
-api_key = "app-iTlHn9ETR4LqqVFBBbAMZkum" # API密钥
+api_key = "app-iTlHn9ETR4LqqVFBBbAMZkum" # API key
 base_url = "http://localhost" 
-user_id = "abc-123" # 用户标识
-image_path = "./AI_CarAgent_en/rec.jpg" #图片路径
+user_id = "abc-123" # User identifier
+image_path = "./AI_CarAgent_en/rec.jpg" #Image path
 
 
 def upload_image():
     url = f"{base_url}/v1/files/upload"
-    # 确定文件类型 Determine file type
+    # Determine file type
     filename = os.path.basename(image_path)
     file_extension = os.path.splitext(filename)[1].lower().lstrip('.')
     mime_type = mimetypes.guess_type(image_path)[0] or "application/octet-stream"
 
-    # 支持的图片类型映射 Supported image type mapping
+    # Supported image type mapping
     image_types = {
         'png': 'image/png',
         'jpeg': 'image/jpeg',
@@ -25,20 +25,20 @@ def upload_image():
         'gif': 'image/gif'
     }
 
-    # 验证是否为支持的图片类型 Verify if it is a supported image type
+    # Verify that the image type is supported
     if file_extension not in image_types:
         raise ValueError(f"Unsupported image type: {file_extension}. Only supported: png, jpeg, jpg, webp, gif")
 
-    # 设置正确的 MIME 类型 Set the correct MIME type
+    # Set the correct MIME type
     if mime_type != image_types[file_extension]:
         mime_type = image_types[file_extension]
 
-    # 准备请求头 Prepare request header
+    # Prepare request headers
     headers = {
         "Authorization": f"Bearer {api_key}"
     }
  
-    # 准备表单数据 Prepare form data
+    # Prepare form data
     files = {
         'file': (filename, open(image_path, 'rb'), mime_type)
     }
@@ -50,15 +50,15 @@ def upload_image():
     try:
         response = requests.post(url, headers=headers, files=files, data=data)
         
-        # 检查响应
+        # Check response
         if response.status_code in (200, 201):
             result = response.json()
             print("File uploaded successfully!")
-            # print(f"文件 ID: {result['id']}")
-            # print(f"文件名: {result['name']}")
-            # print(f"文件大小: {result['size']} 字节")
-            # print(f"MIME 类型: {result['mime_type']}")
-            return result['id']  # 返回文件 ID 用于后续操作 Return file ID for subsequent operations
+            # print(f"File ID: {result['id']}")
+            # print(f"File name: {result['name']}")
+            # print(f"File size: {result['size']} bytes")
+            # print(f"MIME type: {result['mime_type']}")
+            return result['id']  # Return the file ID for subsequent operations
         else:
             print(f"File upload failed, status code: {response.status_code}")
             print(f"error message: {response.text}")
@@ -91,7 +91,7 @@ def run_dify_workflow(strQ="Go forward for 3 seconds, describe what's in the pic
         {
             "type": "image",
             "transfer_method": "local_file",
-            "upload_file_id": file_id  # 这里使用上传后获得的文件 ID
+            "upload_file_id": file_id  # Use the uploaded file ID here
         }
     ]
     }
@@ -103,7 +103,7 @@ def run_dify_workflow(strQ="Go forward for 3 seconds, describe what's in the pic
             json=payload,
             stream=False  
         )
-        #print(f"请求成功，状态码: {response.status_code}")
+        #print(f"Request succeeded, status code: {response.status_code}")
 
         if response.status_code != 200:
             print(f"Request failed, status code: {response.status_code}")

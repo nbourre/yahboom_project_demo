@@ -3,14 +3,14 @@
 from Raspbot_Lib import Raspbot
 import time,math
 
-# 初始化机器人对象
+# Initialize the robot object
 bot = Raspbot()
 """
  q w e
-a--丨--d
+a--|--d
  z x c
 """
-# 添加 debug 变量
+# Add the debug variable
 debug = 0
 
 def move_forward(speed):
@@ -149,7 +149,7 @@ def stop():
 def set_deflection(speed, deflection):
     """
         90
-    180--丨--0
+    180--|--0
         270
     """
     if(speed>255):speed=255
@@ -166,7 +166,7 @@ def set_deflection(speed, deflection):
 def set_deflection_rate(speed, deflection,rate):
     """
         90
-    180--丨--0
+    180--|--0
         270
     """
     if(speed>255):speed=255
@@ -183,7 +183,7 @@ def set_deflection_rate(speed, deflection,rate):
 
 def drifting(speed,deflection,rate):
     '''
-    180--丨--0
+    180--|--0
     '''
     l1,l2,r1,r2=set_deflection_rate(speed,deflection,rate)
     bot.Ctrl_Muto(0, l1+ 0)

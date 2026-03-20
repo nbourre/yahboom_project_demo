@@ -31,7 +31,7 @@ def Image_Describe_Fun(str="Describe what you saw"):
     
     Xinghou_speaktts(response)#播放音频 PLAY AUDIO
     
-    while is_mplayer_playing():#等待播放完成
+    while is_mplayer_playing():#Wait for playback to finish
         pass
     cv2.destroyAllWindows()
     

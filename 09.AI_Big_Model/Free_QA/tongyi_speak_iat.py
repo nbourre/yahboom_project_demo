@@ -51,7 +51,7 @@ callback = Callback()
 recognition = Recognition(model=TONYI_API_IAT_MODEL,
                           format='wav',
                           sample_rate=16000,
-                          # “language_hints”只支持paraformer-realtime-v2模型
+                          # "language_hints" is supported only by the paraformer-realtime-v2 model
                           language_hints=['zh', 'en','yue'],
                           callback=callback)
 

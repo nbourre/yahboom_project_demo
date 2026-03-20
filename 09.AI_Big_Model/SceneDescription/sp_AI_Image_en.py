@@ -29,7 +29,7 @@ def read_image():
 response = ''
 def Speak_Vioce():
     global response
-    Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+    Xinghou_speaktts(response)  # Play audio
 
 
 def take_photo():
@@ -53,7 +53,7 @@ def take_photo():
     cap.release()
     cv2.destroyAllWindows()
     
-    # 拍摄显示图片 Take and display pictures
+    # Capture and display the image
     imsho_flag =1
     print("camera close")
 
@@ -87,7 +87,7 @@ if net:
                 take_photo()
                 time.sleep(1)
                 
-                mymytext = dogGPT_Image_en(content+'reply English')#图像描述 image description
+                mymytext = dogGPT_Image_en(content+'reply English')  # Image description
                 
                 time.sleep(1)
 

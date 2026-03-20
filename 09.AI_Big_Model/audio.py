@@ -50,13 +50,13 @@ def calculate_volume(data):
 #     frames = []
 #     start_recording_flag = False
 #     end_data_list = [0] * ENDLAST
-#     pre_record_frames = []  # 预录音缓冲区
-#     pre_record_length = int(RATE / CHUNK * 1)  # 预录音 1 秒
-#     silence_duration = 0  # 静音持续时间
-#     max_silence_duration = int(RATE / CHUNK * 4)  # 最大允许静音时长（4 秒）
-#     recording_start_time = None  # 录音开始时间
-#     no_sound_timeout = int(RATE / CHUNK * 6)  # 无声音超时（6秒）
-#     no_sound_counter = 0  # 无声音计数器
+#     pre_record_frames = []  # Pre-recording buffer
+#     pre_record_length = int(RATE / CHUNK * 1)  # Pre-record 1 second
+#     silence_duration = 0  # Silence duration
+#     max_silence_duration = int(RATE / CHUNK * 4)  # Maximum allowed silence duration (4 seconds)
+#     recording_start_time = None  # Recording start time
+#     no_sound_timeout = int(RATE / CHUNK * 6)  # No-sound timeout (6 seconds)
+#     no_sound_counter = 0  # No-sound counter
 #     for i in range(0, int(RATE / CHUNK * RECORD_SECONDS)):
 #         data = stream.read(CHUNK)
 #         volume = calculate_volume(data)
@@ -66,19 +66,19 @@ def calculate_volume(data):
 #         fft_data = np.abs(fft_temp_data)[0:fft_temp_data.size // 2 + 1]
 #         vol = sum(fft_data) // len(fft_data)
 #         if not start_recording_flag:
-#             pre_record_frames.append(data)  # 保存到预录音缓冲区
+#             pre_record_frames.append(data)  # Save into the pre-recording buffer
 #             if len(pre_record_frames) > pre_record_length:
-#                 pre_record_frames.pop(0)  # 保持缓冲区大小
+#                 pre_record_frames.pop(0)  # Keep the buffer size fixed
 #             if volume > START_THRESHOLD:
 #                 print("detected voice, start recording...")
 #                 start_recording_flag = True
-#                 recording_start_time = time.time()  # 记录录音开始时间
-#                 frames.extend(pre_record_frames)  # 将预录音数据加入正式录音
+#                 recording_start_time = time.time()  # Record the start time
+#                 frames.extend(pre_record_frames)  # Add pre-recorded audio to the final recording
 #                 frames.append(data)
-#                 no_sound_counter = 0  # 重置无声音计数器
+#                 no_sound_counter = 0  # Reset the no-sound counter
 #             else:
 #                 no_sound_counter += 1
-#                 # 如果6秒内没有检测到声音，结束录音
+#                 # End recording if no sound is detected within 6 seconds
 #                 if no_sound_counter >= no_sound_timeout:
 #                     print("No sound detected for 6 seconds, ending recording")
 #                     break
@@ -87,13 +87,13 @@ def calculate_volume(data):
 #             end_data_list.append(volume)
 #             frames.append(data)
 
-#             # 检测静音
+#             # Detect silence
 #             if volume < END_THRESHOLD:
 #                 silence_duration += 1
 #             else:
 #                 silence_duration = 0
 
-#             # 如果录音时间超过 2 秒且没有检测到有效声音，结束录音
+#             # End recording if it exceeds 2 seconds without valid sound
 #             if recording_start_time and (time.time() - recording_start_time) >= 2:
 #                 if max(end_data_list) < START_THRESHOLD:
 #                     print("No valid sound detected within 2 seconds, end recording")
@@ -184,7 +184,7 @@ def amplify_audio_librosa(input_file, output_file, gain_factor=5.0):
     amplified = np.clip(amplified, -1.0, 1.0)
     sf.write(output_file, amplified, sr)
     
-    #print(f"音频已放大 {gain_factor}倍 并保存至 {output_file}")
+    #print(f"Audio amplified by {gain_factor}x and saved to {output_file}")
 
 
 
@@ -271,7 +271,7 @@ def start_recording(timel = 3,save_file=SAVE_FILE):
         wf.close()
         print(f"The recording has been saved as: {WAVE_OUTPUT_FILENAME}")
         
-        #amplify_audio_librosa("recorded_audio.wav", "recorded_audio.wav",gain_factor=5.0) #放大它 Enlarge it
+        #amplify_audio_librosa("recorded_audio.wav", "recorded_audio.wav",gain_factor=5.0) # Amplify the audio
 
 
     

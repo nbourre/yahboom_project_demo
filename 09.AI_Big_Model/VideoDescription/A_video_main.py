@@ -11,8 +11,8 @@ sys.path.append(parent_dir)
 
 from API_KEY import *
 from audio import start_recording, detect_keyword
-from tongyi_speak_iat import rec_wav_music_Tongyi #阿里的音频识别
-from tongyi_tts import tonyi_tts #阿里的音频合成
+from tongyi_speak_iat import rec_wav_music_Tongyi #Alibaba speech recognition
+from tongyi_tts import tonyi_tts #Alibaba speech synthesis
 
 response = ''
 def Speak_Vioce():
@@ -20,7 +20,7 @@ def Speak_Vioce():
     if TTS_IAT_Tongyi:
         tonyi_tts(response)
     else:
-        Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+        Xinghou_speaktts(response)# Play audio
 
 
 
@@ -33,7 +33,7 @@ except Exception as e:
     print(f"Network check failed: {e}")
     net = False
 
-#Record and control the dog
+# Record and control the robot
 if net:
     while True:
         if detect_keyword():
@@ -53,7 +53,7 @@ if net:
             if content != "":
                 print("Q:"+content)
                 
-                record_video()#录制视频
+                record_video()# Record video
                 
                 re =Tongyi_video_api(content)
 
@@ -67,12 +67,12 @@ if net:
                 except:
                     pass
                 
-                play_video()#播放录制视频
+                play_video()# Play the recorded video
             if content == 0:
                break
         time.sleep(0.1)  
 else:
-    print("检测网络没连上，请重启")
+    print("Network is not connected. Please restart.")
     while True:
         time.sleep(0.1)
 

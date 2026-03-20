@@ -21,9 +21,9 @@ sys.path.append('/home/pi/software/oled_yahboom/')
 from yahboom_oled import *
 class garbage_identify:
     def __init__(self):
-        # 创建oled对象 Create an oled object
+        # Create an OLED object Create an oled object
         self.oled = Yahboom_OLED(debug=False)
-        self.oled.init_oled_process() #初始化oled进程 Initialize oled process
+        self.oled.init_oled_process() #Initialize the OLED process Initialize oled process
         self.oled.clear()
         self.oled.add_line("garbage_type:", 1)
         self.oled.add_line("None", 3)
@@ -171,7 +171,7 @@ class garbage_identify:
         :param image: original image
         :return: recognized image and recognition info (name, pos)
         '''
-        # 规范输入图像大小
+        # Normalize the input image size
         img = cv.resize(img, (640, 480))
         txt0 = 'Model-Loading...'
         msg = {}
@@ -182,8 +182,8 @@ class garbage_identify:
             self.garbage_index += 1
             return img, msg
         if self.garbage_index >= 3:
-            # 创建消息容器
-            try: img, msg = self.detect_image(img)  # 获取识别消息
+            # Create message container
+            try: img, msg = self.detect_image(img)  # Get the recognition result
             except Exception: None#print("get_pos NoneType")
             return img, msg
 

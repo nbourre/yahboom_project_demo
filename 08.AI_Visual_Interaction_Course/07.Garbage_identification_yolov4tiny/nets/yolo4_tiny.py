@@ -3,7 +3,7 @@ from functools import wraps
 import numpy as np
 import tensorflow as tf
 from tensorflow.keras import backend as K
-from tensorflow.keras.layers import Conv2D, Add, ZeroPadding2D, UpSampling2D, Concatenate, MaxPooling2D, LeakyReLU, \
+from tensorflow.keras.layers import Conv2D, Add, ZeroPadding2D, UpSampling2D, Concatenate, MaxPooling2D, LeakyReLU,\
     BatchNormalization
 from tensorflow.keras.models import Model
 from tensorflow.keras.regularizers import l2
@@ -13,7 +13,7 @@ from utils.utils import compose
 
 
 #--------------------------------------------------#
-#   单次卷积
+#   Single convolution
 #--------------------------------------------------#
 @wraps(Conv2D)
 def DarknetConv2D(*args, **kwargs):
@@ -23,7 +23,7 @@ def DarknetConv2D(*args, **kwargs):
     return Conv2D(*args, **darknet_conv_kwargs)
 
 #---------------------------------------------------#
-#   卷积块
+#   Convolution block
 #   DarknetConv2D + BatchNormalization + LeakyReLU
 #---------------------------------------------------#
 def DarknetConv2D_BN_Leaky(*args, **kwargs):
@@ -38,8 +38,8 @@ def DarknetConv2D_BN_Leaky(*args, **kwargs):
 #   特征层->最后的输出
 #---------------------------------------------------#
 def yolo_body(inputs, num_anchors, num_classes):
-    # 生成darknet53的主干模型
-    # 首先我们会获取到两个有效特征层
+    # Build the darknet53 backbone model
+    # First we obtain two effective feature layers
     # feat1 26x26x256
     # feat2 13x13x512
     feat1,feat2 = darknet_body(inputs)
@@ -62,14 +62,14 @@ def yolo_body(inputs, num_anchors, num_classes):
     return Model(inputs, [P5_output, P4_output])
 
 #---------------------------------------------------#
-#   将预测值的每个特征层调成真实值
+#   Scale each feature layer's predictions to real values
 #---------------------------------------------------#
 def yolo_head(feats, anchors, num_classes, input_shape, calc_loss=False):
     num_anchors = len(anchors)
     # [1, 1, 1, num_anchors, 2]
     anchors_tensor = K.reshape(K.constant(anchors), [1, 1, 1, num_anchors, 2])
 
-    # 获得x，y的网格
+    # Get the x, y grid
     # (13,13, 1, 2)
     grid_shape = K.shape(feats)[1:3] # height, width
     grid_y = K.tile(K.reshape(K.arange(0, stop=grid_shape[0]), [-1, 1, 1, 1]),
@@ -82,21 +82,21 @@ def yolo_head(feats, anchors, num_classes, input_shape, calc_loss=False):
     # (batch_size,13,13,3,85)
     feats = K.reshape(feats, [-1, grid_shape[0], grid_shape[1], num_anchors, num_classes + 5])
 
-    # 将预测值调成真实值
-    # box_xy对应框的中心点
-    # box_wh对应框的宽和高
+    # Scale predictions to real values
+    # box_xy is the center point of the box
+    # box_wh is the width and height of the box
     box_xy = (K.sigmoid(feats[..., :2]) + grid) / K.cast(grid_shape[...,::-1], K.dtype(feats))
     box_wh = K.exp(feats[..., 2:4]) * anchors_tensor / K.cast(input_shape[...,::-1], K.dtype(feats))
     box_confidence = K.sigmoid(feats[..., 4:5])
     box_class_probs = K.sigmoid(feats[..., 5:])
 
-    # 在计算loss的时候返回如下参数
+    # The following parameters are returned during loss calculation
     if calc_loss == True:
         return grid, feats, box_xy, box_wh
     return box_xy, box_wh, box_confidence, box_class_probs
 
 #---------------------------------------------------#
-#   对box进行调整，使其符合真实图片的样子
+#   Adjust boxes to match the scale of the real image
 #---------------------------------------------------#
 def yolo_correct_boxes(box_xy, box_wh, input_shape, image_shape):
     box_yx = box_xy[..., ::-1]
@@ -125,24 +125,24 @@ def yolo_correct_boxes(box_xy, box_wh, input_shape, image_shape):
     return boxes
 
 #---------------------------------------------------#
-#   获取每个box和它的得分
+#   Get each box and its score
 #---------------------------------------------------#
 def yolo_boxes_and_scores(feats, anchors, num_classes, input_shape, image_shape):
-    # 将预测值调成真实值
-    # box_xy对应框的中心点
-    # box_wh对应框的宽和高
+    # Scale predictions to real values
+    # box_xy is the center point of the box
+    # box_wh is the width and height of the box
     # -1,13,13,3,2; -1,13,13,3,2; -1,13,13,3,1; -1,13,13,3,80
     box_xy, box_wh, box_confidence, box_class_probs = yolo_head(feats, anchors, num_classes, input_shape)
-    # 将box_xy、和box_wh调节成y_min,y_max,xmin,xmax
+    # Convert box_xy and box_wh to y_min, y_max, x_min, x_max
     boxes = yolo_correct_boxes(box_xy, box_wh, input_shape, image_shape)
-    # 获得得分和box
+    # Get scores and boxes
     boxes = K.reshape(boxes, [-1, 4])
     box_scores = box_confidence * box_class_probs
     box_scores = K.reshape(box_scores, [-1, num_classes])
     return boxes, box_scores
 
 # ---------------------------------------------------#
-#   图片预测
+#   Image prediction
 # ---------------------------------------------------#
 def yolo_eval(yolo_outputs,
               anchors,
@@ -156,23 +156,23 @@ def yolo_eval(yolo_outputs,
         image_shape = K.reshape(yolo_outputs[-1],[-1])
         num_layers = len(yolo_outputs)-1
     else:
-        # 获得特征层的数量
+        # Get the number of feature layers
         num_layers = len(yolo_outputs)
-    # 特征层1对应的anchor是678
-    # 特征层2对应的anchor是345
-    # 特征层3对应的anchor是012
+    # Feature layer 1 uses anchors 6,7,8
+    # Feature layer 2 uses anchors 3,4,5
+    # Feature layer 3 uses anchors 0,1,2
     anchor_mask = [[3, 4, 5], [1, 2, 3]]
 
     input_shape = K.shape(yolo_outputs[0])[1:3] * 32
     boxes = []
     box_scores = []
-    # 对每个特征层进行处理
+    # Process each feature layer
     for l in range(num_layers):
         _boxes, _box_scores = yolo_boxes_and_scores(yolo_outputs[l], anchors[anchor_mask[l]], num_classes, input_shape,
                                                     image_shape)
         boxes.append(_boxes)
         box_scores.append(_box_scores)
-    # 将每个特征层的结果进行堆叠
+    # Stack the results of each feature layer
     boxes = K.concatenate(boxes, axis=0)
     box_scores = K.concatenate(box_scores, axis=0)
 
@@ -182,17 +182,17 @@ def yolo_eval(yolo_outputs,
     scores_ = []
     classes_ = []
     for c in range(num_classes):
-        # 取出所有box_scores >= score_threshold的框，和成绩
+        # Extract all boxes with box_scores >= score_threshold along with their scores
         class_boxes = tf.boolean_mask(boxes, mask[:, c])
         class_box_scores = tf.boolean_mask(box_scores[:, c], mask[:, c])
 
-        # 非极大抑制，去掉box重合程度高的那一些
+        # Non-max suppression: remove highly overlapping boxes
         nms_index = tf.image.non_max_suppression(
             class_boxes, class_box_scores, max_boxes_tensor, iou_threshold=iou_threshold)
 
-        # 获取非极大抑制后的结果
-        # 下列三个分别是
-        # 框的位置，得分与种类
+        # Get the results after NMS
+        # The following three are respectively
+        # Box positions, scores, and classes
         class_boxes = K.gather(class_boxes, nms_index)
         class_box_scores = K.gather(class_box_scores, nms_index)
         classes = K.ones_like(class_box_scores, 'int32') * c

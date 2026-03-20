@@ -10,11 +10,11 @@ from API_KEY import *
 messages = [
         {
             "role": "system",
-            "content": """你是一个知识百科助手，如果有听到再见、退出的意思，你要说：好的再见，有需要再找我喔。""",
+            "content": """You are a general knowledge assistant. If the user says goodbye or wants to exit, you must say: Okay, goodbye. Call me again if you need me.""",
         }
     ]
 
-assistant_output = "我是一个你的生活常识小助手，请问有什么能帮助你呢?"
+assistant_output = "I am your everyday knowledge assistant. What can I help you with?"
 
 def get_response(messages):
     client = OpenAI(
@@ -26,33 +26,33 @@ def get_response(messages):
 
 def New_session_init():
     global messages,assistant_output
-    # 初始化一个 messages 数组
+    # Initialize a messages array
     messages = [
         {
             "role": "system",
-            "content": """你是一个知识百科助手，如果有听到再见、退出的意思，你要说：好的再见，有需要再找我喔。""",
+            "content": """You are a general knowledge assistant. If the user says goodbye or wants to exit, you must say: Okay, goodbye. Call me again if you need me.""",
         }
     ]
 
-    assistant_output = "我是一个你的生活常识小助手，请问有什么能帮助你呢?"
-    #print(f"模型输出：{assistant_output}\n")
+    assistant_output = "I am your everyday knowledge assistant. What can I help you with?"
+    #print(f"Model output: {assistant_output}\n")
 
 
 def tongyi_QA_Model(user_input):
     global messages,assistant_output,new_speak
     
-    if "有需要再找我喔" not in assistant_output:
-        # 将用户问题信息添加到messages列表中
+    if "Call me again if you need me" not in assistant_output:
+        # Append the user question to the messages list
         messages.append({"role": "user", "content": user_input})
         assistant_output = get_response(messages).choices[0].message.content
         
-        # 将大模型的回复信息添加到messages列表中
+        # Append the model reply to the messages list
         messages.append({"role": "assistant", "content": assistant_output})
-        #print(f"模型输出：{assistant_output}")
+        #print(f"Model output: {assistant_output}")
         
         
-        if "有需要再找我喔" in assistant_output: #输出结果会在下一个问题前更新
-            #print("清空对话")
+        if "Call me again if you need me" in assistant_output: # The output is refreshed before the next question
+            #print("Clear conversation")
             exit = assistant_output  
             New_session_init()  
             return exit
@@ -64,7 +64,7 @@ def tongyi_QA_Model(user_input):
 
 
 
-####英文版的，没有多轮对话
+#### English version without multi-turn dialogue
 def tongyi_QA_Model_en(inputtext):
     client = OpenAI(
     base_url="https://openrouter.ai/api/v1",

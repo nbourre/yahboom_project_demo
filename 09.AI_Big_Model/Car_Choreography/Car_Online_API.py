@@ -43,7 +43,7 @@ def QwenVL_api_action(PROMPT='小车智能体'):
     )
 
     completion = client.chat.completions.create(
-        # 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+        # Model list：https://help.aliyun.com/zh/model-studio/getting-started/models
         model="qwen-plus",
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},

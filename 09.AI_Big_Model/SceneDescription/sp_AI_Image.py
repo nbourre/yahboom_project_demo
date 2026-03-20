@@ -8,13 +8,13 @@ current_dir = os.path.dirname(os.path.abspath(__file__))
 parent_dir = os.path.dirname(current_dir)
 sys.path.append(parent_dir)
 
-from tongyi_speak_iat import rec_wav_music_Tongyi #阿里的音频识别
-from tongyi_tts import tonyi_tts #阿里的音频合成
+from tongyi_speak_iat import rec_wav_music_Tongyi #Alibaba speech recognition
+from tongyi_tts import tonyi_tts #Alibaba speech synthesis
 from audio import start_recording, detect_keyword
 
 
 imsho_flag = 0
-#读取图片
+# Read the image
 def read_image():
     global imsho_flag
     while True:
@@ -32,7 +32,7 @@ def Speak_Vioce():
     if TTS_IAT_Tongyi:
         tonyi_tts(response)
     else:
-        Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+        Xinghou_speaktts(response)# Play audio
 
 
 def take_photo():
@@ -56,7 +56,7 @@ def take_photo():
     cap.release()
     cv2.destroyAllWindows()
     
-    # 拍摄显示图片
+    # Display the captured image
     imsho_flag =1
     print("camera close")
 
@@ -69,7 +69,7 @@ except Exception as e:
     print(f"Network check failed: {e}")
     net = False
 
-#Record and control the dog
+# Record and control the robot
 if net:
     imshow_thread = threading.Thread(target=read_image)
     imshow_thread.daemon = True  
@@ -94,7 +94,7 @@ if net:
                 take_photo()
                 time.sleep(1)
                 
-                mymytext = tongyi_Image(content) #替换成通义的
+                mymytext = tongyi_Image(content) # Replaced with Tongyi
                 
                 time.sleep(1)
 
@@ -114,7 +114,7 @@ if net:
 
         time.sleep(0.1)  
 else:
-    print("检测网络没连上，请重启")
+    print("Network is not connected. Please restart.")
     while True:
         time.sleep(0.1)
 

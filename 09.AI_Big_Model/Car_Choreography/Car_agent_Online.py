@@ -10,19 +10,19 @@ from API_KEY import *
 
 
 
-def Car_tonyi_agent_online(angettext = '在线智能体'):
+def Car_tonyi_agent_online(angettext = 'Online agent'):
     response = Application.call(
-        # 若没有配置环境变量，可用百炼API Key将下行替换为：api_key="sk-xxx"。但不建议在生产环境中直接将API Key硬编码到代码中，以减少API Key泄露风险。
+        # If no environment variable is configured, replace the next line with a Bailian API key such as api_key="sk-xxx". Hardcoding API keys in production is not recommended because it increases leakage risk.
         api_key=TONYI_key,
-        app_id=Online_Action_ID,# 替换为实际的应用 ID
+        app_id=Online_Action_ID,# Replace with the actual application ID
         prompt= angettext)
 
     if response.status_code != HTTPStatus.OK:
         print(f'request_id={response.request_id}')
         print(f'code={response.status_code}')
         print(f'message={response.message}')
-        print(f'请参考文档：https://help.aliyun.com/zh/model-studio/developer-reference/error-code')
+        print(f'Reference: https://help.aliyun.com/zh/model-studio/developer-reference/error-code')
         return ''
     else:
-        #print(response.output.text) #成功输出
+        #print(response.output.text) # Successful output
         return response.output.text

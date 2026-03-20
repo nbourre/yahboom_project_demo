@@ -6,15 +6,15 @@ import PID
 import time
 
 
-line_color = 'blue' #yellow  blue  green  red black 
+line_color = 'blue' # yellow blue green red black
 linebot = Raspbot()
-MAX_Speed = 100 #最大的速度 -看情况加大 Maximum speed - increase depending on the situation
+MAX_Speed = 100 # Maximum speed; increase if needed
 
 odisb = 0
 exit_flag = 0
 DIS_AVOID_Crisis = 200 #200mm
 
-#障碍物距离检测 Obstacle distance detection
+# Obstacle distance detection
 def decect_dis():
     linebot.Ctrl_Ulatist_Switch(1)
     time.sleep(0.1)
@@ -25,7 +25,7 @@ def decect_dis():
         odisb = diss_H << 8 | diss_L 
         time.sleep(0.05) 
         if exit_flag==1:
-            linebot.Ctrl_Ulatist_Switch(0) #关闭测距 Turn off distance measurement
+            linebot.Ctrl_Ulatist_Switch(0) # Disable distance measurement
             linebot.Ctrl_BEEP_Switch(0)
             break
 
@@ -58,14 +58,14 @@ def limit_fun(input,min,max):
 
 def Find_color(colors_dict,num_len):
     if num_len == 0:
-        return -1 #没找到 no find
+        return -1 # Not found
     for i in range(num_len):
         if colors_dict[i] == line_color:
-            return i #找到了 find!
-    return -1 #没找到 no find
+            return i # Found it
+    return -1 # Not found
 
 
-# 控制电机运动 Control motor movement
+# Control motor movement
 def run_motor(M1,M2,M3,M4):  #-255~255
     linebot.Ctrl_Muto(0, M1)
     linebot.Ctrl_Muto(1, M2)
@@ -81,19 +81,19 @@ def limin_speed(speed,max,min):
 
     return speed
 
-#传入参数 x 和 y轴
+# Input parameters: x-axis and y-axis
 def control_motor_speed(speed_fb,speed_lr):
     speed_L1 = speed_fb + speed_lr 
     speed_L2 = speed_fb + speed_lr 
     speed_R1 = speed_fb - speed_lr 
     speed_R2 = speed_fb - speed_lr 
-    #满足速度范围
+    # Keep speeds within the valid range
     speed_L1 = limin_speed(speed_L1,MAX_Speed,-MAX_Speed)
     speed_L2 = limin_speed(speed_L2,MAX_Speed,-MAX_Speed)
     speed_R1 = limin_speed(speed_R1,MAX_Speed,-MAX_Speed)
     speed_R2 = limin_speed(speed_R2,MAX_Speed,-MAX_Speed)
 
-    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) #控制电机转
+    run_motor(speed_L1,speed_L2,speed_R1,speed_R2) # Control wheel motors
 
 
 def myTrack_line(colorline = 'red'):
@@ -104,28 +104,28 @@ def myTrack_line(colorline = 'red'):
         global color_hsv,odisb,exit_flag
         display_counter = 0
         
-        if change_color(colorline)==1: #如果不是红黄蓝绿的一种颜色直接返回
+        if change_color(colorline)==1: # Return immediately if the color is not red, yellow, blue, or green
             return
         
-        line_speed = 20 #巡线的速度 Speed of patrol line
-        #初始化pid Init pid
+        line_speed = 20 # Line-following speed
+        # Initialize PID
         Px_line = 0.5 
         Ix_line = 0.001
         Dx_line = 0.0001
-        X_line_Middle_error = 160 #图像X轴中心  Image X-axis center
+        X_line_Middle_error = 160 # Image X-axis center
         X_line_track_PID = PID.PositionalPID(Px_line, Ix_line, Dx_line) 
 
         linebot.Ctrl_Servo(1,90)
         linebot.Ctrl_Servo(2,0)
         
-        #开启测距线程 Open the ranging thread
+        # Start the ranging thread
         dis_thread = threading.Thread(target=decect_dis)
         dis_thread.daemon = True  
         dis_thread.start()
         time.sleep(1)
         
 
-        #要识别的颜色阈值 Color threshold to be recognized
+        # Color thresholds to detect
         color_hsv  = {"red"   : ((0, 43, 46), (10, 255, 255)),
                     "green" : ((35, 43, 46), (77, 255, 255)),
                     "blue"  : ((92, 100, 62), (121, 251, 255)),
@@ -142,11 +142,11 @@ def myTrack_line(colorline = 'red'):
         
         
         while True:
-            ret, frame = image.read() #usb摄像头 usb camera
+            ret, frame = image.read() # USB camera
             frame, binary,hsvname,xylist=update_hsv.get_contours(frame,color_hsv)
             unique_colors = list(dict.fromkeys(hsvname))
             
-            # 根据列表的长度来决定如何分割字符串  Determine how to split the string based on the length of the list
+            # Determine how to process the results based on the list length
             num_colors = len(unique_colors)
 
             if line_color == 'blue':
@@ -167,8 +167,8 @@ def myTrack_line(colorline = 'red'):
             index = Find_color(unique_colors,num_colors)
             
             if odisb < DIS_AVOID_Crisis: 
-                stop_robot()  #小车停止
-                #蜂鸣器鸣叫
+                stop_robot()  # Stop the car
+                # Beep the buzzer
                 linebot.Ctrl_BEEP_Switch(1)
                 time.sleep(0.3)
                 linebot.Ctrl_BEEP_Switch(0)
@@ -179,7 +179,7 @@ def myTrack_line(colorline = 'red'):
                 color_x = xylist[index][0]
                 #print(color_x)
 
-                #### X的方向(控制左右) Direction of X (control left and right)
+                #### X direction controls left and right motion
                 X_line_track_PID.SystemOutput = color_x  #X 
                 X_line_track_PID.SetStepSignal(X_line_Middle_error)
                 X_line_track_PID.SetInertiaTime(0.01, 0.1)               
@@ -187,12 +187,12 @@ def myTrack_line(colorline = 'red'):
                 control_motor_speed(line_speed,-x_line_real_value)
    
             else:
-                stop_robot()  #小车停止
+                stop_robot()  # Stop the car
                 
 
             display_counter += 1
             
-            # 实时传回图像数据进行显示 Real-time image data transmission for display
+            # Display the live image stream
             if display_counter %2 == 0:
                 cv2.imshow("color_image", frame)
                 display_counter = 0

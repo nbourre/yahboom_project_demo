@@ -430,12 +430,12 @@ class LightShow:
 
 
 #电机测试
-# car.Ctrl_Car(0,0,150) #L1电机 前进 150速度
-# car.Ctrl_Car(1,0,150) #L2电机 前进 150速度
-# car.Ctrl_Car(2,0,150) #R1电机 前进 150速度
-# car.Ctrl_Car(3,0,150) #R2电机 前进 150速度
+# car.Ctrl_Car(0,0,150) #L1电机 Move forward 150速度
+# car.Ctrl_Car(1,0,150) #L2电机 Move forward 150速度
+# car.Ctrl_Car(2,0,150) #R1电机 Move forward 150速度
+# car.Ctrl_Car(3,0,150) #R2电机 Move forward 150速度
 # time.sleep(1)
-# car.Ctrl_Car(0,1,50) #L1电机 后退 50速度
+# car.Ctrl_Car(0,1,50) #L1电机 Move backward 50速度
 # time.sleep(1)
 # car.Ctrl_Car(0,0,0) #L1电机 停止
 # car.Ctrl_Car(1,0,0) #L2电机 停止

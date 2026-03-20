@@ -1,7 +1,7 @@
 """
-# file=输入文件名， cfile=输出名称
-# 将compile.py文件复制到项目文件夹中，替换掉输入和输出的文件名
-# 在终端运行python3 compile.py
+# file=input filename, cfile=output filename
+# Copy compile.py into the project folder and replace the input and output filenames
+# Run python3 compile.py in the terminal
 """
 import py_compile
 import os

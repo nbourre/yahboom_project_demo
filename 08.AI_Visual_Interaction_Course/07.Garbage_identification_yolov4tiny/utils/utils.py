@@ -111,23 +111,23 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
     place_x = [0,0,int(w*min_offset_x),int(w*min_offset_x)]
     place_y = [0,int(h*min_offset_y),int(h*min_offset_y),0]
     for line in annotation_line:
-        # 每一行进行分割
+        # Split each row
         line_content = line.split()
-        # 打开图片
+        # Open the image
         image = Image.open(line_content[0])
         image = image.convert("RGB") 
-        # 图片的大小
+        # Image size
         iw, ih = image.size
-        # 保存框的位置
+        # Save box positions
         box = np.array([np.array(list(map(int,box.split(',')))) for box in line_content[1:]])
         
-        # 是否翻转图片
+        # Whether to flip the image
         flip = rand()<.5
         if flip and len(box)>0:
             image = image.transpose(Image.FLIP_LEFT_RIGHT)
             box[:, [0,2]] = iw - box[:, [2,0]]
 
-        # 对输入进来的图片进行缩放
+        # Resize the input image
         new_ar = w/h
         scale = rand(scale_low, scale_high)
         if new_ar < 1:
@@ -138,7 +138,7 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
             nh = int(nw/new_ar)
         image = image.resize((nw,nh), Image.BICUBIC)
 
-        # 进行色域变换
+        # Apply color space conversion
         hue = rand(-hue, hue)
         sat = rand(1, sat) if rand()<.5 else 1/rand(1, sat)
         val = rand(1, val) if rand()<.5 else 1/rand(1, val)
@@ -154,7 +154,7 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
         image = cv2.cvtColor(x, cv2.COLOR_HSV2RGB) # numpy array, 0 to 1
 
         image = Image.fromarray((image*255).astype(np.uint8))
-        # 将图片进行放置，分别对应四张分割图片的位置
+        # Place images at the positions of the four split tiles
         dx = place_x[index]
         dy = place_y[index]
         new_image = Image.new('RGB', (w,h), (128,128,128))
@@ -164,7 +164,7 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
         
         index = index + 1
         box_data = []
-        # 对box进行重新处理
+        # Reprocess the boxes
         if len(box)>0:
             np.random.shuffle(box)
             box[:, [0,2]] = box[:, [0,2]]*nw/iw + dx
@@ -181,7 +181,7 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
         image_datas.append(image_data)
         box_datas.append(box_data)
 
-    # 将图片分割，放在一起
+    # Split and assemble the images
     cutx = np.random.randint(int(w*min_offset_x), int(w*(1 - min_offset_x)))
     cuty = np.random.randint(int(h*min_offset_y), int(h*(1 - min_offset_y)))
 
@@ -191,10 +191,10 @@ def get_random_data_with_Mosaic(annotation_line, input_shape, max_boxes=50, hue=
     new_image[cuty:, cutx:, :] = image_datas[2][cuty:, cutx:, :]
     new_image[:cuty, cutx:, :] = image_datas[3][:cuty, cutx:, :]
 
-    # 对框进行进一步的处理
+    # Further process the boxes
     new_boxes = merge_bboxes(box_datas, cutx, cuty)
 
-    # 将box进行调整
+    # Adjust the boxes
     box_data = np.zeros((max_boxes,5))
     if len(new_boxes)>0:
         if len(new_boxes)>max_boxes: new_boxes = new_boxes[:max_boxes]
@@ -210,7 +210,7 @@ def get_random_data(annotation_line, input_shape, max_boxes=50, jitter=.3, hue=.
     h, w = input_shape
     box = np.array([np.array(list(map(int,box.split(',')))) for box in line[1:]])
 
-    # 对图像进行缩放并且进行长和宽的扭曲
+    # Scale the image and distort its width and height
     new_ar = w/h * rand(1-jitter,1+jitter)/rand(1-jitter,1+jitter)
     scale = rand(.5,1.5)
     if new_ar < 1:
@@ -221,18 +221,18 @@ def get_random_data(annotation_line, input_shape, max_boxes=50, jitter=.3, hue=.
         nh = int(nw/new_ar)
     image = image.resize((nw,nh), Image.BICUBIC)
 
-    # 将图像多余的部分加上灰条
+    # Pad the extra areas of the image with grey bars
     dx = int(rand(0, w-nw))
     dy = int(rand(0, h-nh))
     new_image = Image.new('RGB', (w,h), (128,128,128))
     new_image.paste(image, (dx, dy))
     image = new_image
 
-    # 翻转图像
+    # Flip the image
     flip = rand()<.5
     if flip: image = image.transpose(Image.FLIP_LEFT_RIGHT)
 
-    # 色域扭曲
+    # Color space distortion
     hue = rand(-hue, hue)
     sat = rand(1, sat) if rand()<.5 else 1/rand(1, sat)
     val = rand(1, val) if rand()<.5 else 1/rand(1, val)
@@ -247,7 +247,7 @@ def get_random_data(annotation_line, input_shape, max_boxes=50, jitter=.3, hue=.
     x[x<0] = 0
     image_data = cv2.cvtColor(x, cv2.COLOR_HSV2RGB) # numpy array, 0 to 1
 
-    # 将box进行调整
+    # Adjust the boxes
     box_data = np.zeros((max_boxes,5))
     if len(box)>0:
         np.random.shuffle(box)
@@ -275,21 +275,24 @@ def cosine_decay_with_warmup(global_step,
                              min_learn_rate=0,
                              ):
     """
-    参数：
-        global_step: 上面定义的Tcur，记录当前执行的步数。
-        learning_rate_base：预先设置的学习率，当warm_up阶段学习率增加到learning_rate_base，就开始学习率下降。
-        total_steps: 是总的训练的步数，等于epoch*sample_count/batch_size,(sample_count是样本总数，epoch是总的循环次数)
-        warmup_learning_rate: 这是warm up阶段线性增长的初始值
-        warmup_steps: warm_up总的需要持续的步数
-        hold_base_rate_steps: 这是可选的参数，即当warm up阶段结束后保持学习率不变，知道hold_base_rate_steps结束后才开始学习率下降
+    Parameters:
+        global_step: Tcur defined above; records the current step index.
+        learning_rate_base: Predefined base learning rate. After warmup reaches this value,
+            learning rate decay begins.
+        total_steps: Total training steps, equal to epoch * sample_count / batch_size,
+            where sample_count is the number of samples and epoch is the number of cycles.
+        warmup_learning_rate: Initial value used for linear growth during warmup.
+        warmup_steps: Total number of warmup steps.
+        hold_base_rate_steps: Optional. After warmup, keep the learning rate unchanged for
+            this many steps before starting decay.
     """
     if total_steps < warmup_steps:
         raise ValueError('total_steps must be larger or equal to '
                             'warmup_steps.')
-    #这里实现了余弦退火的原理，设置学习率的最小值为0，所以简化了表达式
+    #Implements cosine annealing; the minimum learning rate is set to 0, simplifying the expression
     learning_rate = 0.5 * learning_rate_base * (1 + np.cos(np.pi *
         (global_step - warmup_steps - hold_base_rate_steps) / float(total_steps - warmup_steps - hold_base_rate_steps)))
-    #如果hold_base_rate_steps大于0，表明在warm up结束后学习率在一定步数内保持不变
+    #If hold_base_rate_steps > 0, the learning rate stays constant for that many steps after warmup
     if hold_base_rate_steps > 0:
         learning_rate = np.where(global_step > warmup_steps + hold_base_rate_steps,
                                     learning_rate, learning_rate_base)
@@ -297,10 +300,10 @@ def cosine_decay_with_warmup(global_step,
         if learning_rate_base < warmup_learning_rate:
             raise ValueError('learning_rate_base must be larger or equal to '
                                 'warmup_learning_rate.')
-        #线性增长的实现
+        #Implementation of the linear warmup growth
         slope = (learning_rate_base - warmup_learning_rate) / warmup_steps
         warmup_rate = slope * global_step + warmup_learning_rate
-        #只有当global_step 仍然处于warm up阶段才会使用线性增长的学习率warmup_rate，否则使用余弦退火的学习率learning_rate
+        #Use linear warmup rate only while global_step is in the warmup phase; otherwise use cosine annealing
         learning_rate = np.where(global_step < warmup_steps, warmup_rate,
                                     learning_rate)
 
@@ -310,7 +313,7 @@ def cosine_decay_with_warmup(global_step,
 
 class WarmUpCosineDecayScheduler(keras.callbacks.Callback):
     """
-    继承Callback，实现对学习率的调度
+    Inherits Callback and implements learning-rate scheduling.
     """
     def __init__(self,
                  learning_rate_base,
@@ -320,47 +323,47 @@ class WarmUpCosineDecayScheduler(keras.callbacks.Callback):
                  warmup_steps=0,
                  hold_base_rate_steps=0,
                  min_learn_rate=0,
-                 # interval_epoch代表余弦退火之间的最低点
+                 # interval_epoch represents the trough between cosine annealing cycles
                  interval_epoch=[0.05, 0.15, 0.30, 0.50],
                  verbose=0):
         super(WarmUpCosineDecayScheduler, self).__init__()
-        # 基础的学习率
+        # Base learning rate
         self.learning_rate_base = learning_rate_base
-        # 热调整参数
+        # Warmup parameters
         self.warmup_learning_rate = warmup_learning_rate
-        # 参数显示  
+        # Parameter display  
         self.verbose = verbose
-        # learning_rates用于记录每次更新后的学习率，方便图形化观察
+        # learning_rates records the learning rate after each update for visualization
         self.min_learn_rate = min_learn_rate
         self.learning_rates = []
 
         self.interval_epoch = interval_epoch
-        # 贯穿全局的步长
+        # Global step counter
         self.global_step_for_interval = global_step_init
-        # 用于上升的总步长
+        # Total steps for the warmup ascent
         self.warmup_steps_for_interval = warmup_steps
-        # 保持最高峰的总步长
+        # Total steps to hold the peak
         self.hold_steps_for_interval = hold_base_rate_steps
-        # 整个训练的总步长
+        # Total steps for the entire training run
         self.total_steps_for_interval = total_steps
 
         self.interval_index = 0
-        # 计算出来两个最低点的间隔
+        # Calculate the interval between two troughs
         self.interval_reset = [self.interval_epoch[0]]
         for i in range(len(self.interval_epoch)-1):
             self.interval_reset.append(self.interval_epoch[i+1]-self.interval_epoch[i])
         self.interval_reset.append(1-self.interval_epoch[-1])
 
-	#更新global_step，并记录当前学习率
+ #Update global_step and record the current learning rate
     def on_batch_end(self, batch, logs=None):
         self.global_step = self.global_step + 1
         self.global_step_for_interval = self.global_step_for_interval + 1
         lr = K.get_value(self.model.optimizer.lr)
         self.learning_rates.append(lr)
 
-	#更新学习率
+ #Update the learning rate
     def on_batch_begin(self, batch, logs=None):
-        # 每到一次最低点就重新更新参数
+        # Reset parameters at each trough
         if self.global_step_for_interval in [0]+[int(i*self.total_steps_for_interval) for i in self.interval_epoch]:
             self.total_steps = self.total_steps_for_interval * self.interval_reset[self.interval_index]
             self.warmup_steps = self.warmup_steps_for_interval * self.interval_reset[self.interval_index]

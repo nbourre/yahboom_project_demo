@@ -113,7 +113,7 @@ def get_music_url(song_id):
         # Use official API to obtain playback link
         api_url = f"https://music.163.com/song/media/outer/url?id={song_id}.mp3"
         
-        # 保存到缓存
+        # Save to cache
         cache[cache_key] = api_url
         save_cache(cache)
         
@@ -228,7 +228,7 @@ def play_song_directly(query):
     """
     Play a song directly: search and play the first match.
     """
-    print(f"\n搜索并播放: {query}...")
+    print(f"\nSearch and play: {query}...")
     results = search_music(query, limit=1)
     
     if not results:
@@ -258,26 +258,26 @@ def play_song_directly(query):
 
 
 # def clear_cache():
-#     """清除缓存"""
+#     """Clear cache"""
 #     try:
-#         # 清除搜索缓存
+#         # Clear search cache
 #         if os.path.exists(CACHE_FILE):
 #             os.remove(CACHE_FILE)
         
-#         # 清除音乐缓存
+#         # Clear music cache
 #         for file in os.listdir(MUSIC_CACHE_DIR):
 #             if file.endswith(".mp3"):
 #                 os.remove(os.path.join(MUSIC_CACHE_DIR, file))
         
-#         print("缓存已清除!")
+#         print("Cache cleared!")
 #     except Exception as e:
-#         print(f"清除缓存出错: {str(e)}")
+#         print(f"Error clearing cache: {str(e)}")
 
    
 def is_mplayer_playing():
-    # 检查mplayer进程是否存在 Check if the mplayer process exists
+    # Check whether the mplayer process exists Check if the mplayer process exists
     try:
-        # 使用pgrep查找mplayer进程 Using pgrep to search for mplayer processes
+        # Use pgrep to search for mplayer processes Using pgrep to search for mplayer processes
         result = subprocess.check_output(['pgrep', '-l', 'mplayer'])
         if not result:
             return False
@@ -286,14 +286,14 @@ def is_mplayer_playing():
         return False
     
 
-def Car_Music_API(strname='梦然',strmusic='少年'):   
+def Car_Music_API(strname='Meng Ran',strmusic='Shao Nian'):
     time.sleep(1.5)
-    while is_mplayer_playing():  #等待音频播放完成再播放 Wait for the audio playback to complete before playing again
+    while is_mplayer_playing():  #Wait for the current audio playback to finish Wait for the audio playback to complete before playing again
             pass
            
     user_input = strname + ' '+ strmusic
     print(user_input)
         
-    # 默认模式: 直接播放 "歌手 歌名" Default mode: Play the "Singer Song Name" directly
+    # Default mode: directly play "Singer Song Name"
     play_song_directly(user_input)
 

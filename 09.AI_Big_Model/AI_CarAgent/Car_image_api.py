@@ -9,9 +9,9 @@ from API_KEY import *
 from Car_Online_API import QwenVL_api_picture
 
 def is_mplayer_playing():
-    # 检查mplayer进程是否存在
+    # Check whether the mplayer process exists
     try:
-        # 使用pgrep查找mplayer进程
+        # Use pgrep to search for mplayer processes
         result = subprocess.check_output(['pgrep', '-l', 'mplayer'])
         if not result:
             return False
@@ -31,7 +31,7 @@ def is_mplayer_playing():
 #         base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
 #     )
 #     completion = client.chat.completions.create(
-#         model="qwen-vl-plus",  # 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+#         model="qwen-vl-plus",  # Model list：https://help.aliyun.com/zh/model-studio/getting-started/models
 #         messages=[{"role": "user","content": [
 #                 {"type": "image_url",
 #                 "image_url": {"url": f"data:image/jpeg;base64,{base64_image}"}},
@@ -45,7 +45,7 @@ def is_mplayer_playing():
 #     return result
 
 
-def Image_Describe_Fun(str="描述下你看到了什么"):
+def Image_Describe_Fun(str="Describe what you see"):
     
     take_photo_agent()
     cv2.destroyAllWindows()
@@ -54,17 +54,17 @@ def Image_Describe_Fun(str="描述下你看到了什么"):
     cv2.imshow('image',img)
     cv2.waitKey(1)
     
-    #response = tongyi_Image_litle(str+'请限制在30个字内，并且回答开头要加上"我看到了"')
-    response = QwenVL_api_picture(str+'请限制在30个字内，并且回答开头要加上"我看到了"')
+    #response = tongyi_Image_litle(str+'Please keep the reply within 30 Chinese characters and start with "I can see"')
+    response = QwenVL_api_picture(str+'Please keep the reply within 30 Chinese characters and start with "I can see"')
     
     print(response)
     
     if TTS_IAT_Tongyi:
         tonyi_tts(response)
     else:
-        Car_Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+        Car_Xinghou_speaktts(response)  # Play audio
     
-    while is_mplayer_playing():#等待播放完成
+    while is_mplayer_playing():#Wait for playback to finish
         pass
     #print("image exit")
     cv2.destroyAllWindows()

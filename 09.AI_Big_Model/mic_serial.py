@@ -72,10 +72,10 @@ class SerialPort:
 
 
 def main():
-    port_name = "COM6"        # Windows示例
-    # port_name = "/dev/ttyUSB0"  # Linux示例
+    port_name = "COM6"        # Windows example
+    # port_name = "/dev/ttyUSB0"  # Linux example
     
-    # 创建串口对象
+    # Create the serial port object
     serial_port = SerialPort(port=port_name, baudrate=115200)
     serial_port.open()
 
@@ -89,7 +89,7 @@ def main():
     try:
         while True:
             if serial_port.xiaoya == True:
-                print("唤醒成功")
+                print("Wake-up succeeded")
                 serial_port.clean_asr()
 
     except KeyboardInterrupt:

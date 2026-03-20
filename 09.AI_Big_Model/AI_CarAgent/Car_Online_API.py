@@ -7,7 +7,7 @@ from openai import OpenAI
 
 
 
-def get_response(messages): #执行层智能体模型
+def get_response(messages): #Execution-layer agent model
     MODEL='qwen-vl-max-2025-04-08'
     client = OpenAI(
         api_key=TONYI_key,
@@ -23,7 +23,7 @@ def encode_image(image_path):
 messages = [
         {
             "role": "system",
-            "content": """你是一个麦轮小车助手，如果有听到再见、退出的意思，你要说：好的再见，有需要再找我喔。""",
+            "content": """You are a Mecanum-wheel car assistant. If the user says goodbye or wants to exit, you must say: Okay, goodbye. Call me again if you need me.""",
         }
     ]
 
@@ -31,11 +31,11 @@ assistant_output = "xxx"
 
 def New_session_init():
     global messages,assistant_output
-    # 初始化一个 messages 数组
+    # Initialize a messages array
     messages = [
         {
             "role": "system",
-            "content": """你是一个麦轮小车助手，如果有听到再见、退出的意思，你要说：好的再见，有需要再找我喔。""",
+            "content": """You are a Mecanum-wheel car assistant. If the user says goodbye or wants to exit, you must say: Okay, goodbye. Call me again if you need me.""",
         }
     ]
 
@@ -43,12 +43,12 @@ def New_session_init():
 
 
 
-def QwenVL_api_picture(PROMPT='执行智能体'):
+def QwenVL_api_picture(PROMPT='Execution agent'):
     global messages,assistant_output,new_speak
     base64_image = encode_image("./AI_CarAgent/rec.jpg") #AI_CarAgent/
     
-    if "有需要再找我喔" not in assistant_output:
-        # 将用户问题信息添加到messages列表中
+    if "Call me again if you need me" not in assistant_output:
+        # Append the user question to the messages list
         messages.append(
             {
                 "role": "user",
@@ -64,13 +64,13 @@ def QwenVL_api_picture(PROMPT='执行智能体'):
             })
         assistant_output = get_response(messages).choices[0].message.content
         
-        # 将大模型的回复信息添加到messages列表中
+        # Append the model reply to the messages list
         messages.append({"role": "assistant", "content": assistant_output})
-        #print(f"模型输出：{assistant_output}")
+        #print(f"Model output: {assistant_output}")
         #print("\n")
         
-        if "有需要再找我喔" in assistant_output: #输出结果会在下一个问题前更新
-            #print("清空对话")
+        if "Call me again if you need me" in assistant_output: # The output is refreshed before the next question
+            #print("Clear conversation")
             exit = assistant_output  
             New_session_init()  
             return exit
@@ -80,14 +80,14 @@ def QwenVL_api_picture(PROMPT='执行智能体'):
       
 
        
-def QwenVL_api_decision(PROMPT='决策智能体'):
+def QwenVL_api_decision(PROMPT='Decision agent'):
     client = OpenAI(
         api_key=TONYI_key,
         base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
     )
 
     completion = client.chat.completions.create(
-        # 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+        # Model list：https://help.aliyun.com/zh/model-studio/getting-started/models
         model="qwen-turbo",
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},

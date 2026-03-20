@@ -1,14 +1,14 @@
 #Execute layer calling function
 
-from Car_base_control import * #基础动作 Basic actions
-from Car_avoid_api import * #避障动作 Obstacle avoidance action
-from Car_music_api import * #在线音乐播放器 Online music player
-from Track_color_api import * #颜色追踪和巡线、跟随人脸接口 追踪物体api Tracking Object API  Color tracking and line tracing, following face interface
+from Car_base_control import * # Basic actions
+from Car_avoid_api import * # Obstacle avoidance actions
+from Car_music_api import * # Online music player
+from Track_color_api import * # Color tracking, line following, face following, and object-tracking interface
 
-from Car_agent_Image import * #本地编写的智能体 Locally written intelligent agents
-from Car_dify_API import Car_Agent_Plan_Image_Dify #引入本地dify里面的智能体 Introduce intelligent agents from local dify
+from Car_agent_Image import * # Locally implemented agent
+from Car_dify_API import Car_Agent_Plan_Image_Dify # Import the local Dify agent
  
-from car_tts_en import Xinghou_speaktts #语音合成 speech synthesis
+from car_tts_en import Xinghou_speaktts # Speech synthesis
 
 
 import os,sys,time,threading
@@ -19,7 +19,7 @@ sys.path.append(parent_dir)
 from API_KEY import *
 
 exeute_relay = ''
-#语音播放的标志 Signs for voice playback
+# Speech playback flag
 speak_execute_tts = 0
 g_fail_ex = 0
 
@@ -38,7 +38,7 @@ def safe_eval(expression):
             f"Use '{expression}()' instead of '{expression}'."
         )
     global  g_fail_ex
-    g_fail_ex =0 #成功运行后，重置它 #After successful operation, reset it
+    g_fail_ex =0 # Reset after successful execution
     return eval(expression)
 
 
@@ -46,7 +46,7 @@ def safe_eval(expression):
 def Car_decison_action(decision_str='Decision makers input parameters'):
     
     global speak_execute_tts,exeute_relay,g_fail_ex
-    take_photo_agent() #拍照 take pictures
+    take_photo_agent() # Take a photo
     time.sleep(1)
     
     print("Action:"+decision_str)    
@@ -62,16 +62,16 @@ def Car_decison_action(decision_str='Decision makers input parameters'):
         print(display_text)
         return
     
-    if g_fail_ex == 0: #重试就不放音频了 If you retry, you won't play the audio anymore
+    if g_fail_ex == 0: # Do not play audio again during retry
         print("A:"+exeute_relay)
         execute_Vioce()
-        #Activate the voice thread so that it can be used while moving
+        # Start the speech thread so it can speak while moving
         # tts_thread = threading.Thread(target=execute_Vioce)
         # tts_thread.daemon = True  
         # tts_thread.start()
     
     
-    for each in agent_plan_execute['function']: # 运行智能体规划编排的每个函数 Run each function of intelligent agent planning and orchestration
+    for each in agent_plan_execute['function']: # Run each planned function from the agent
         if xuanxin == 1:
             print("Interrupted by wake-up, please rephrase the command")
             return 
@@ -81,9 +81,9 @@ def Car_decison_action(decision_str='Decision makers input parameters'):
             eval(each)
         except:
             g_fail_ex = g_fail_ex+1
-            if g_fail_ex == 1: #动作执行失败 Action execution failed
+            if g_fail_ex == 1: # Action execution failed
                 print("Action try Start again!")
-                os.system("pkill mplayer") #只有这次会播放线程音频 Only this time will thread audio be played
+                os.system("pkill mplayer") # Only this time will playback thread audio be stopped
                 time.sleep(0.5)
                 Xinghou_speaktts('Action execution failed, prepare to try again')
                 return 1
@@ -96,4 +96,4 @@ def Car_decison_action(decision_str='Decision makers input parameters'):
     while speak_execute_tts == 1:
         #print("wait")
         if xuanxin == 1:
-            return #已经触发打断 Interruption has been triggered
+            return # Interrupt has already been triggered

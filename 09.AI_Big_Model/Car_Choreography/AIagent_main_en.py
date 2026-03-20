@@ -1,13 +1,13 @@
-# 智能小车主程序入口 Intelligent car main program entrance
+# Smart car main program entry
 
-from Car_audio import * #唤醒并录音 Wake up and record
-from Car_base_control import * #基础动作 Basic actions
-from Car_avoid_api import * #避障动作 Obstacle avoidance action
-from Car_music_api import * #在线音乐播放器 Online music player
-from Car_agent_en import * #动作编排智能体 Action choreography agent
+from Car_audio import * # Wake up and record audio
+from Car_base_control import * # Basic actions
+from Car_avoid_api import * # Obstacle avoidance actions
+from Car_music_api import * # Online music player
+from Car_agent_en import * # Action choreography agent
 
-from car_speak_iat_en import rec_wav_music_en #音频识别 Audio recognition
-from car_tts_en import Xinghou_speaktts #语音合成并播放 Speech synthesis and playback
+from car_speak_iat_en import rec_wav_music_en # Speech recognition
+from car_tts_en import Xinghou_speaktts # Speech synthesis and playback
 
 import os,sys,time,threading,requests
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -19,20 +19,20 @@ sys.path.append(parent_dir)
 
 response = ''
 agent_plan_output = ''
-xuanxin = 0 #唤醒标志 Wake up flag
+xuanxin = 0 # Wake-up flag
 
 def Speak_Vioce():
     global response
     Xinghou_speaktts(response)
     
     
-#智能体线程 Intelligent agent thread
+# Agent thread
 def Agent_Contorl():
     global agent_plan_output,xuanxin
     xuanxin = 0
-    for each in agent_plan_output['function']: # 运行智能体规划编排的每个函数 Run each function of intelligent agent planning and orchestration
+    for each in agent_plan_output['function']: # Run each function planned by the agent
         if xuanxin == 1:
-            return #已经触发打断 Interruption has been triggered
+            return # Interrupt has already been triggered
         
         print('Start executing action', each)
         try: 
@@ -46,13 +46,13 @@ def play_agent():
     global response,agent_plan_output,xuanxin
     while True:
         if detect_keyword():
-            #打断处理 Interrupt processing
+            # Interruption handling
             xuanxin = 1
             os.system("pkill mplayer") 
-            Car_Reset() #小车复位 Car reset
+            Car_Reset() # Reset the car
             time.sleep(.2)
             
-            #先把存在的录音删掉 First, delete the existing recording
+            # Delete the existing recording first
             if os.path.exists('./myrec.wav'):
                 os.remove('./myrec.wav')
             time.sleep(0.2)
@@ -68,7 +68,7 @@ def play_agent():
                     agent_plan_output = eval(Car_Agent_Plan(rectext))
                     
                    
-                    response = agent_plan_output['response'] # 获取机器人想对我说的话 Get what the robot wants to say to me
+                    response = agent_plan_output['response'] # Get what the robot wants to say
                     
                 except:
                     display_text = "Error in obtaining action information, please try again..."
@@ -78,12 +78,12 @@ def play_agent():
                 print("A:"+response)
 
 
-                #开启语音线程,使其能边动边用 Activate the voice thread so that it can be used while moving
+                # Start the speech thread so it can speak while moving
                 tts_thread = threading.Thread(target=Speak_Vioce)
                 tts_thread.daemon = True  
                 tts_thread.start()
                 
-                #开启动作执行线程 Open the action execution thread
+                # Start the action execution thread
                 tts_thread = threading.Thread(target=Agent_Contorl)
                 tts_thread.daemon = True  
                 tts_thread.start()
