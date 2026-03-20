@@ -57,11 +57,11 @@ class update_hsv:
             cy = mm['m01'] / mm['m00']
             # Get contour center
             (x, y) = (np.int_(cx), np.int_(cy))
-            # 计算轮廓的?积
+            # Calculate the contour area
             area = cv.contourArea(cnt)
-            # ?积?于10000
+            # Area greater than 10000
             if area > 800:
-                # 绘制中?
+                # Draw the center point
         self.image = cv.resize(img, (320, 240))
                 # Compute minimum-area rectangle
                 rect = cv.minAreaRect(cnt)
