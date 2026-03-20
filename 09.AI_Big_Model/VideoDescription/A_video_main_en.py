@@ -15,7 +15,7 @@ from tts_en import Xinghou_speaktts
 response = ''
 def Speak_Vioce():
     global response
-    Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+    Xinghou_speaktts(response)#PLAY AUDIO
 
 
 

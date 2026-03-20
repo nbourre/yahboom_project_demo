@@ -395,7 +395,7 @@ class LightShow:
 # test
 #car = Raspbot()
 
-#读取巡线传感器地址 ,此值只有1位
+#Read line patrol sensor address (1-bit value)
 # track =car.read_data_array(0x0a,1)
 # track = int(track[0])
 # x1 = (track>>3)&0x01
@@ -405,7 +405,7 @@ class LightShow:
 # print(track,x1,x2,x3,x4)
 
 
-# 读取超声传感器地址,此值只有2位 
+# Read ultrasonic sensor address (2-bit value) 
 # car.Ctrl_Ulatist_Switch(1)#open
 # time.sleep(1) 
 # diss_H =car.read_data_array(0x1b,1)[0]
@@ -414,7 +414,7 @@ class LightShow:
 # print(dis+"mm") 
 # car.Ctrl_Ulatist_Switch(0)#close
 
-#读取红外遥控的值
+#Read infrared remote control values
 # car.Ctrl_IR_Switch(1)
 # time.sleep(3)
 # data =car.read_data_array(0x0c,1)
@@ -422,58 +422,58 @@ class LightShow:
 # car.Ctrl_IR_Switch(0)
 
 
-#蜂鸣器测试
+#Buzzer test
 # car.Ctrl_BEEP_Switch(1)
 # time.sleep(1)
 # car.Ctrl_BEEP_Switch(0)
 # time.sleep(1)
 
 
-#电机测试
-# car.Ctrl_Car(0,0,150) #L1电机 Move forward 150速度
-# car.Ctrl_Car(1,0,150) #L2电机 Move forward 150速度
-# car.Ctrl_Car(2,0,150) #R1电机 Move forward 150速度
-# car.Ctrl_Car(3,0,150) #R2电机 Move forward 150速度
+#Motor test
+# car.Ctrl_Car(0,0,150) #L1 Move forward 150
+# car.Ctrl_Car(1,0,150) #L2 Move forward 150
+# car.Ctrl_Car(2,0,150) #R1 Move forward 150
+# car.Ctrl_Car(3,0,150) #R2 Move forward 150
 # time.sleep(1)
-# car.Ctrl_Car(0,1,50) #L1电机 Move backward 50速度
+# car.Ctrl_Car(0,1,50) #L1 Move backward 50
 # time.sleep(1)
-# car.Ctrl_Car(0,0,0) #L1电机 停止
-# car.Ctrl_Car(1,0,0) #L2电机 停止
-# car.Ctrl_Car(2,0,0) #R1电机 停止
-# car.Ctrl_Car(3,0,0) #R2电机 停止
+# car.Ctrl_Car(0,0,0) #L1
+# car.Ctrl_Car(1,0,0) #L2
+# car.Ctrl_Car(2,0,0) #R1
+# car.Ctrl_Car(3,0,0) #R2
 
 
-#舵机测试
-# car.Ctrl_Servo(1,0) #s1 0度
-# car.Ctrl_Servo(2,180) #s2 180度
+#Servo test
+# car.Ctrl_Servo(1,0) #s1 0
+# car.Ctrl_Servo(2,180) #s2 180
 # time.sleep(1)
-# car.Ctrl_Servo(1,180) #s1 180度
-# car.Ctrl_Servo(2,0) #s2 0度
+# car.Ctrl_Servo(1,180) #s1 180
+# car.Ctrl_Servo(2,0) #s2 0
 # time.sleep(1)
 
-#灯条测试
-# car.Ctrl_WQ2812_ALL(1,0)#红色
+#LED strip test
+# car.Ctrl_WQ2812_ALL(1,0)#
 # time.sleep(1)
-# car.Ctrl_WQ2812_ALL(1,1)#绿色
+# car.Ctrl_WQ2812_ALL(1,1)#
 # time.sleep(1)
-# car.Ctrl_WQ2812_ALL(1,2)#蓝色
+# car.Ctrl_WQ2812_ALL(1,2)#
 # time.sleep(1)
-# car.Ctrl_WQ2812_ALL(1,3)#黄色
+# car.Ctrl_WQ2812_ALL(1,3)#
 # time.sleep(1)
-# car.Ctrl_WQ2812_ALL(0,0) #关闭
+# car.Ctrl_WQ2812_ALL(0,0) #
 
-#单个灯测试
-# car.Ctrl_WQ2812_Alone(1,1,0)#1号红色
+#Individual LED test
+# car.Ctrl_WQ2812_Alone(1,1,0)#1
 # time.sleep(1)
-# car.Ctrl_WQ2812_Alone(2,1,3)#1号黄色
+# car.Ctrl_WQ2812_Alone(2,1,3)#1
 # time.sleep(1)
-# car.Ctrl_WQ2812_Alone(1,0,3)#1号关
+# car.Ctrl_WQ2812_Alone(1,0,3)#1
 # time.sleep(1)
-# car.Ctrl_WQ2812_Alone(10,1,2)#10号绿色
+# car.Ctrl_WQ2812_Alone(10,1,2)#10
 # time.sleep(1)
-# car.Ctrl_WQ2812_ALL(0,0) #关闭
+# car.Ctrl_WQ2812_ALL(0,0) #
         
-#控制亮度测试 全部
+#Brightness control test (all)
 # for i in range(255):
 #     car.Ctrl_WQ2812_brightness_ALL(i,0,0)
 #     time.sleep(0.01)

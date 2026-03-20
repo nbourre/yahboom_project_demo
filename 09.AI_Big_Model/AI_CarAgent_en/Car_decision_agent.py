@@ -1,4 +1,4 @@
-#决策智能体 Decision making agent
+#Decision making agent
 from Car_Online_API import Api_decision_en
 
 AGENT_Decision_PROMPT = '''
@@ -39,7 +39,7 @@ def Car_decision_Plan(Decision_PROMPT='Start making decisions'):
     Decision_plan = Decision_plan.replace('```','') 
     Decision_plan = Decision_plan.replace('：',':') 
     Decision_plan = Decision_plan.replace('，',',') 
-    #Decision_plan = Decision_plan.replace('\\','') #其实就是‘\’
+    #Decision_plan = Decision_plan.replace('\\','') #\
     Decision_plan = Decision_plan.replace('json','')
     print(Decision_plan)
     return Decision_plan

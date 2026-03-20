@@ -120,7 +120,7 @@ def on_open(ws):
              "data": wsParam.Data,
              }
         d = json.dumps(d)
-        #print("------>开始发送文本数据")
+        #print("------>")
         ws.send(d)
         if os.path.exists('./answer.mp3'):
             os.remove('./answer.mp3')

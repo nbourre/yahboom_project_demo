@@ -1,13 +1,13 @@
 from Speech_Lib import Speech
 import os,sys,time,threading,random
 sys.path.append('/home/pi/project_demo/lib')
-#导入麦克纳姆小车驱动库 Import Mecanum Car Driver Library
+#Import Mecanum Car Driver Library
 from McLumk_Wheel_Sports import *
 
 mySpeech = Speech()
 
 Scommand = 999
-close_light = 0 #关灯标志 close flag
+close_light = 0 #close flag
 g_brightness = 100
 
 
@@ -29,7 +29,7 @@ def rgb_remix_u8(r, g, b):
             b = 0
     return r, g, b
 
-#渐变灯 gradient_light
+#gradient_light
 def gradient_light(speed):
         grad_color = 0
         grad_index = 0
@@ -67,7 +67,7 @@ def gradient_light(speed):
 
         bot.Ctrl_WQ2812_ALL(0,0)
 
-#流水灯 run_river_light
+#run_river_light
 def run_river_light(speed):
 
     colors = [0, 1, 2, 3, 4, 5, 6]
@@ -99,7 +99,7 @@ def run_river_light(speed):
     bot.Ctrl_WQ2812_ALL(0,0)
 
 
-#呼吸灯 breathing_light
+#breathing_light
 def breathing_light(speed,current_color):
         breath_direction = 0
         breath_count = 0
@@ -146,22 +146,22 @@ def start_action():
     global Scommand,close_light 
         
     if Scommand == 11:
-        bot.Ctrl_WQ2812_ALL(1,0) #红色 red
+        bot.Ctrl_WQ2812_ALL(1,0) #red
         
     elif Scommand == 12:
-        bot.Ctrl_WQ2812_ALL(1,1)#绿色  green
+        bot.Ctrl_WQ2812_ALL(1,1)#green
         
     elif Scommand == 13:
-        bot.Ctrl_WQ2812_ALL(1,2)#蓝色 blue
+        bot.Ctrl_WQ2812_ALL(1,2)#blue
         
     elif Scommand == 14:
-        bot.Ctrl_WQ2812_ALL(1,3)#黄色 yellow
+        bot.Ctrl_WQ2812_ALL(1,3)#yellow
         
     elif Scommand == 15:
         close_light = 1
         time.sleep(0.02)
         close_light = 0
-        run_river_light(0.03)#流水 run_river_light
+        run_river_light(0.03)#run_river_light
         
         
     elif Scommand == 16:
@@ -174,7 +174,7 @@ def start_action():
         close_light = 1
         time.sleep(0.02)
         close_light = 0
-        breathing_light(0.03,4)#呼吸 breath
+        breathing_light(0.03,4)#breath
 
         
     Scommand = 999

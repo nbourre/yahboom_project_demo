@@ -59,14 +59,14 @@ def limit_fun(input,min,max):
 
 def Find_color(colors_dict,num_len):
     if num_len == 0:
-        return -1 #没找到 no find
+        return -1 #no find
     for i in range(num_len):
         if colors_dict[i] == line_color:
-            return i #找到了 find!
-    return -1 #没找到 no find
+            return i #find!
+    return -1 #no find
 
 
-# 控制电机运动 Control motor movement
+# Control motor movement
 def run_motor(M1,M2,M3,M4):  #-255~255
     linebot.Ctrl_Muto(0, M1)
     linebot.Ctrl_Muto(1, M2)
@@ -109,11 +109,11 @@ def myTrack_line(colorline = 'red'):
             return
         
         line_speed = 20 #Line-following speed Speed of patrol line
-        #初始化pid Init pid
+        #pid Init pid
         Px_line = 0.5 
         Ix_line = 0.001
         Dx_line = 0.0001
-        X_line_Middle_error = 160 #图像X轴中心  Image X-axis center
+        X_line_Middle_error = 160 #X Image X-axis center
         X_line_track_PID = PID.PositionalPID(Px_line, Ix_line, Dx_line) 
 
         linebot.Ctrl_Servo(1,90)
@@ -126,7 +126,7 @@ def myTrack_line(colorline = 'red'):
         time.sleep(1)
         
 
-        #要识别的颜色阈值 Color threshold to be recognized
+        #Color threshold to be recognized
         color_hsv  = {"red"   : ((0, 43, 46), (10, 255, 255)),
                     "green" : ((35, 43, 46), (77, 255, 255)),
                     "blue"  : ((92, 100, 62), (121, 251, 255)),
@@ -147,7 +147,7 @@ def myTrack_line(colorline = 'red'):
             frame, binary,hsvname,xylist=update_hsv.get_contours(frame,color_hsv)
             unique_colors = list(dict.fromkeys(hsvname))
             
-            # 根据列表的长度来决定如何分割字符串  Determine how to split the string based on the length of the list
+            # Determine how to split the string based on the length of the list
             num_colors = len(unique_colors)
 
             if line_color == 'blue':

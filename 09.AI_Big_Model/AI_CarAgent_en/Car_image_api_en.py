@@ -29,7 +29,7 @@ def Image_Describe_Fun(str="Describe what you saw"):
     response = Api_picture_en(str+'Please limit the answer to 30 words and add \'I saw it\' at the beginning of the answer')
     print(response)
     
-    Xinghou_speaktts(response)#播放音频 PLAY AUDIO
+    Xinghou_speaktts(response)#PLAY AUDIO
     
     while is_mplayer_playing():#Wait for playback to finish
         pass

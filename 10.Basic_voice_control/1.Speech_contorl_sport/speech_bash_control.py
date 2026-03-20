@@ -1,7 +1,7 @@
 from Speech_Lib import Speech
 import os,sys,time,threading
 sys.path.append('/home/pi/project_demo/lib')
-#导入麦克纳姆小车驱动库 Import Mecanum Car Driver Library
+#Import Mecanum Car Driver Library
 from McLumk_Wheel_Sports import *
 
 speed = 10
@@ -62,7 +62,7 @@ try:
             mySpeech.void_write(num)
             Scommand = num
             
-            if num <= 3 and num > 0:#停车
+            if num <= 3 and num > 0:#Stop
                 stop_robot()
                 #print(num)
                 

@@ -1,6 +1,6 @@
-#导入Raspbot驱动库 Import the Raspbot library
+#Raspbot Import the Raspbot library
 from McLumk_Wheel_Sports import *
-# 创建Rosmaster对象 Facebot Create the Rosmaster object Facebot
+# Rosmaster Facebot Create the Rosmaster object Facebot
 Facebot = Raspbot()
 
 import cv2
@@ -16,7 +16,7 @@ area_center = 4000 #Area size
 MIN_Speed = 5
 
 
-# 控制电机运动 Control motor movement
+# Control motor movement
 def run_motor(M1,M2,M3,M4):  #-255~255
     Facebot.Ctrl_Muto(0, M1)
     Facebot.Ctrl_Muto(1, M2)
@@ -152,7 +152,7 @@ def myTrack_Face_Follow():
                     target_valuex = 0 #Eliminate the dead zone
                 
                 
-                #根据面积进行Move forwardMove backward
+                #Move forwardMove backward
                 speed_pid.SystemOutput = now_aera
                 speed_pid.SetStepSignal(area_center)
                 speed_pid.SetInertiaTime(0.01, 0.1)               

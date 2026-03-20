@@ -33,7 +33,7 @@ def tongyi_Image(imagetext):
 
     return result
 
-# tongyi_Image("这图片有什么")
+# tongyi_Image("")
 
 
 

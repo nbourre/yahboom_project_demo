@@ -49,7 +49,7 @@ if net:
             else:
                 content = rec_wav_music()
                 
-            #content ='红色小球有没有被人拿走'
+            #content =''
             if content != "":
                 print("Q:"+content)
                 

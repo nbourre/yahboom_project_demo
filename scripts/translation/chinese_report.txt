@@ -1,0 +1,1656 @@
+﻿
+[PY]  .venv\Lib\site-packages\pip\_vendor\idna\uts46data.py
+      hits: string=1258
+      STRING    ln2775:     (0x2E9F, 'M', u'µ»ì'),
+      STRING    ln2777:     (0x2EF3, 'M', u'Ú¥ƒ'),
+      STRING    ln2779:     (0x2F00, 'M', u'õ©Ç'),
+      STRING    ln2780:     (0x2F01, 'M', u'õ©¿'),
+      STRING    ln2781:     (0x2F02, 'M', u'õ©Â'),
+      STRING    ln2782:     (0x2F03, 'M', u'õ©┐'),
+      STRING    ln2783:     (0x2F04, 'M', u'õ╣Ö'),
+      STRING    ln2784:     (0x2F05, 'M', u'õ║à'),
+      STRING    ln2785:     (0x2F06, 'M', u'õ║î'),
+      STRING    ln2786:     (0x2F07, 'M', u'õ║á'),
+      STRING    ln2787:     (0x2F08, 'M', u'õ║║'),
+      STRING    ln2788:     (0x2F09, 'M', u'Õä┐'),
+      STRING    ln2789:     (0x2F0A, 'M', u'ÕàÑ'),
+      STRING    ln2790:     (0x2F0B, 'M', u'Õà½'),
+      STRING    ln2791:     (0x2F0C, 'M', u'Õåé'),
+      STRING    ln2792:     (0x2F0D, 'M', u'Õåû'),
+      STRING    ln2793:     (0x2F0E, 'M', u'Õå½'),
+      STRING    ln2794:     (0x2F0F, 'M', u'Õçá'),
+      STRING    ln2795:     (0x2F10, 'M', u'ÕçÁ'),
+      STRING    ln2796:     (0x2F11, 'M', u'ÕêÇ'),
+      STRING    ln2797:     (0x2F12, 'M', u'Õèø'),
+      STRING    ln2798:     (0x2F13, 'M', u'Õï╣'),
+      STRING    ln2799:     (0x2F14, 'M', u'Õîò'),
+      STRING    ln2800:     (0x2F15, 'M', u'ÕîÜ'),
+      STRING    ln2801:     (0x2F16, 'M', u'Õî©'),
+      STRING    ln2802:     (0x2F17, 'M', u'Õìü'),
+      STRING    ln2803:     (0x2F18, 'M', u'Õì£'),
+      STRING    ln2804:     (0x2F19, 'M', u'Õì®'),
+      STRING    ln2805:     (0x2F1A, 'M', u'ÕÄé'),
+      STRING    ln2806:     (0x2F1B, 'M', u'ÕÄÂ'),
+      STRING    ln2807:     (0x2F1C, 'M', u'ÕÅê'),
+      STRING    ln2808:     (0x2F1D, 'M', u'ÕÅú'),
+      STRING    ln2809:     (0x2F1E, 'M', u'Õøù'),
+      STRING    ln2810:     (0x2F1F, 'M', u'Õ£ƒ'),
+      STRING    ln2811:     (0x2F20, 'M', u'Õú½'),
+      STRING    ln2812:     (0x2F21, 'M', u'Õñé'),
+      STRING    ln2813:     (0x2F22, 'M', u'Õñè'),
+      STRING    ln2818:     (0x2F23, 'M', u'Õñò'),
+      STRING    ln2819:     (0x2F24, 'M', u'Õñº'),
+      STRING    ln2820:     (0x2F25, 'M', u'ÕÑ│'),
+      STRING    ln2821:     (0x2F26, 'M', u'Õ¡É'),
+      STRING    ln2822:     (0x2F27, 'M', u'Õ«Ç'),
+      STRING    ln2823:     (0x2F28, 'M', u'Õ»©'),
+      STRING    ln2824:     (0x2F29, 'M', u'Õ░Å'),
+      STRING    ln2825:     (0x2F2A, 'M', u'Õ░ó'),
+      STRING    ln2826:     (0x2F2B, 'M', u'Õ░©'),
+      STRING    ln2827:     (0x2F2C, 'M', u'Õ▒«'),
+      STRING    ln2828:     (0x2F2D, 'M', u'Õ▒▒'),
+      STRING    ln2829:     (0x2F2E, 'M', u'ÕÀø'),
+      STRING    ln2830:     (0x2F2F, 'M', u'ÕÀÑ'),
+      STRING    ln2831:     (0x2F30, 'M', u'ÕÀ▒'),
+      STRING    ln2832:     (0x2F31, 'M', u'ÕÀ¥'),
+      STRING    ln2833:     (0x2F32, 'M', u'Õ╣▓'),
+      STRING    ln2834:     (0x2F33, 'M', u'Õ╣║'),
+      STRING    ln2835:     (0x2F34, 'M', u'Õ╣┐'),
+      STRING    ln2836:     (0x2F35, 'M', u'Õ╗┤'),
+      STRING    ln2837:     (0x2F36, 'M', u'Õ╗¥'),
+      STRING    ln2838:     (0x2F37, 'M', u'Õ╝ï'),
+      STRING    ln2839:     (0x2F38, 'M', u'Õ╝ô'),
+      STRING    ln2840:     (0x2F39, 'M', u'Õ¢É'),
+      STRING    ln2841:     (0x2F3A, 'M', u'Õ¢í'),
+      STRING    ln2842:     (0x2F3B, 'M', u'Õ¢│'),
+      STRING    ln2843:     (0x2F3C, 'M', u'Õ┐â'),
+      STRING    ln2844:     (0x2F3D, 'M', u'µêê'),
+      STRING    ln2845:     (0x2F3E, 'M', u'µêÂ'),
+      STRING    ln2846:     (0x2F3F, 'M', u'µëï'),
+      STRING    ln2847:     (0x2F40, 'M', u'µö»'),
+      STRING    ln2848:     (0x2F41, 'M', u'µö┤'),
+      STRING    ln2849:     (0x2F42, 'M', u'µûç'),
+      STRING    ln2850:     (0x2F43, 'M', u'µûù'),
+      STRING    ln2851:     (0x2F44, 'M', u'µûñ'),
+      STRING    ln2852:     (0x2F45, 'M', u'µû╣'),
+      STRING    ln2853:     (0x2F46, 'M', u'µùá'),
+      STRING    ln2854:     (0x2F47, 'M', u'µùÑ'),
+      STRING    ln2855:     (0x2F48, 'M', u'µø░'),
+      STRING    ln2856:     (0x2F49, 'M', u'µ£ê'),
+      STRING    ln2857:     (0x2F4A, 'M', u'µ£¿'),
+      STRING    ln2858:     (0x2F4B, 'M', u'µ¼á'),
+      STRING    ln2859:     (0x2F4C, 'M', u'µ¡ó'),
+      STRING    ln2860:     (0x2F4D, 'M', u'µ¡╣'),
+      STRING    ln2861:     (0x2F4E, 'M', u'µ«│'),
+      STRING    ln2862:     (0x2F4F, 'M', u'µ»ï'),
+      STRING    ln2863:     (0x2F50, 'M', u'µ»ö'),
+      STRING    ln2864:     (0x2F51, 'M', u'µ»ø'),
+      STRING    ln2865:     (0x2F52, 'M', u'µ░Å'),
+      STRING    ln2866:     (0x2F53, 'M', u'µ░ö'),
+      STRING    ln2867:     (0x2F54, 'M', u'µ░┤'),
+      STRING    ln2868:     (0x2F55, 'M', u'þü½'),
+      STRING    ln2869:     (0x2F56, 'M', u'þê¬'),
+      STRING    ln2870:     (0x2F57, 'M', u'þêÂ'),
+      STRING    ln2871:     (0x2F58, 'M', u'þê╗'),
+      STRING    ln2872:     (0x2F59, 'M', u'þê┐'),
+      STRING    ln2873:     (0x2F5A, 'M', u'þëç'),
+      STRING    ln2874:     (0x2F5B, 'M', u'þëÖ'),
+      STRING    ln2875:     (0x2F5C, 'M', u'þëø'),
+      STRING    ln2876:     (0x2F5D, 'M', u'þè¼'),
+      STRING    ln2877:     (0x2F5E, 'M', u'þÄä'),
+      STRING    ln2878:     (0x2F5F, 'M', u'þÄë'),
+      STRING    ln2879:     (0x2F60, 'M', u'þô£'),
+      STRING    ln2880:     (0x2F61, 'M', u'þôª'),
+      STRING    ln2881:     (0x2F62, 'M', u'þöÿ'),
+      STRING    ln2882:     (0x2F63, 'M', u'þöƒ'),
+      STRING    ln2883:     (0x2F64, 'M', u'þö¿'),
+      STRING    ln2884:     (0x2F65, 'M', u'þö░'),
+      STRING    ln2885:     (0x2F66, 'M', u'þûï'),
+      STRING    ln2886:     (0x2F67, 'M', u'þûÆ'),
+      STRING    ln2887:     (0x2F68, 'M', u'þÖÂ'),
+      STRING    ln2888:     (0x2F69, 'M', u'þÖ¢'),
+      STRING    ln2889:     (0x2F6A, 'M', u'þÜ«'),
+      STRING    ln2890:     (0x2F6B, 'M', u'þÜ┐'),
+      STRING    ln2891:     (0x2F6C, 'M', u'þø«'),
+      STRING    ln2892:     (0x2F6D, 'M', u'þƒø'),
+      STRING    ln2893:     (0x2F6E, 'M', u'þƒó'),
+      STRING    ln2894:     (0x2F6F, 'M', u'þƒ│'),
+      STRING    ln2895:     (0x2F70, 'M', u'þñ║'),
+      STRING    ln2896:     (0x2F71, 'M', u'þª©'),
+      STRING    ln2897:     (0x2F72, 'M', u'þª¥'),
+      STRING    ln2898:     (0x2F73, 'M', u'þ®┤'),
+      STRING    ln2899:     (0x2F74, 'M', u'þ½ï'),
+      STRING    ln2900:     (0x2F75, 'M', u'þ½╣'),
+      STRING    ln2901:     (0x2F76, 'M', u'þ▒│'),
+      STRING    ln2902:     (0x2F77, 'M', u'þ│©'),
+      STRING    ln2903:     (0x2F78, 'M', u'þ╝Â'),
+      STRING    ln2904:     (0x2F79, 'M', u'þ¢æ'),
+      STRING    ln2905:     (0x2F7A, 'M', u'þ¥è'),
+      STRING    ln2906:     (0x2F7B, 'M', u'þ¥¢'),
+      STRING    ln2907:     (0x2F7C, 'M', u'ÞÇü'),
+      STRING    ln2908:     (0x2F7D, 'M', u'ÞÇî'),
+      STRING    ln2909:     (0x2F7E, 'M', u'ÞÇÆ'),
+      STRING    ln2910:     (0x2F7F, 'M', u'ÞÇ│'),
+      STRING    ln2911:     (0x2F80, 'M', u'Þü┐'),
+      STRING    ln2912:     (0x2F81, 'M', u'Þéë'),
+      STRING    ln2913:     (0x2F82, 'M', u'Þçú'),
+      STRING    ln2914:     (0x2F83, 'M', u'Þç¬'),
+      STRING    ln2915:     (0x2F84, 'M', u'Þç│'),
+      STRING    ln2916:     (0x2F85, 'M', u'Þç╝'),
+      STRING    ln2917:     (0x2F86, 'M', u'Þêî'),
+      STRING    ln2922:     (0x2F87, 'M', u'Þêø'),
+      STRING    ln2923:     (0x2F88, 'M', u'Þêƒ'),
+      STRING    ln2924:     (0x2F89, 'M', u'Þë«'),
+      STRING    ln2925:     (0x2F8A, 'M', u'Þë▓'),
+      STRING    ln2926:     (0x2F8B, 'M', u'Þë©'),
+      STRING    ln2927:     (0x2F8C, 'M', u'ÞÖì'),
+      STRING    ln2928:     (0x2F8D, 'M', u'ÞÖ½'),
+      STRING    ln2929:     (0x2F8E, 'M', u'ÞíÇ'),
+      STRING    ln2930:     (0x2F8F, 'M', u'Þíî'),
+      STRING    ln2931:     (0x2F90, 'M', u'Þíú'),
+      STRING    ln2932:     (0x2F91, 'M', u'ÞÑ¥'),
+      STRING    ln2933:     (0x2F92, 'M', u'Þªï'),
+      STRING    ln2934:     (0x2F93, 'M', u'ÞºÆ'),
+      STRING    ln2935:     (0x2F94, 'M', u'Þ¿Ç'),
+      STRING    ln2936:     (0x2F95, 'M', u'Þ░À'),
+      STRING    ln2937:     (0x2F96, 'M', u'Þ▒å'),
+      STRING    ln2938:     (0x2F97, 'M', u'Þ▒ò'),
+      STRING    ln2939:     (0x2F98, 'M', u'Þ▒©'),
+      STRING    ln2940:     (0x2F99, 'M', u'Þ▓Ø'),
+      STRING    ln2941:     (0x2F9A, 'M', u'ÞÁñ'),
+      STRING    ln2942:     (0x2F9B, 'M', u'ÞÁ░'),
+      STRING    ln2943:     (0x2F9C, 'M', u'ÞÂ│'),
+      STRING    ln2944:     (0x2F9D, 'M', u'Þ║½'),
+      STRING    ln2945:     (0x2F9E, 'M', u'Þ╗è'),
+      STRING    ln2946:     (0x2F9F, 'M', u'Þ¥ø'),
+      STRING    ln2947:     (0x2FA0, 'M', u'Þ¥░'),
+      STRING    ln2948:     (0x2FA1, 'M', u'Þ¥Á'),
+      STRING    ln2949:     (0x2FA2, 'M', u'Úéæ'),
+      STRING    ln2950:     (0x2FA3, 'M', u'Úàë'),
+      STRING    ln2951:     (0x2FA4, 'M', u'Úçå'),
+      STRING    ln2952:     (0x2FA5, 'M', u'Úçî'),
+      STRING    ln2953:     (0x2FA6, 'M', u'Úçæ'),
+      STRING    ln2954:     (0x2FA7, 'M', u'ÚòÀ'),
+      STRING    ln2955:     (0x2FA8, 'M', u'ÚûÇ'),
+      STRING    ln2956:     (0x2FA9, 'M', u'Úÿ£'),
+      STRING    ln2957:     (0x2FAA, 'M', u'ÚÜÂ'),
+      STRING    ln2958:     (0x2FAB, 'M', u'ÚÜ╣'),
+      STRING    ln2959:     (0x2FAC, 'M', u'Úø¿'),
+      STRING    ln2960:     (0x2FAD, 'M', u'ÚØæ'),
+      STRING    ln2961:     (0x2FAE, 'M', u'ÚØ×'),
+      STRING    ln2962:     (0x2FAF, 'M', u'ÚØó'),
+      STRING    ln2963:     (0x2FB0, 'M', u'ÚØ®'),
+      STRING    ln2964:     (0x2FB1, 'M', u'Úƒï'),
+      STRING    ln2965:     (0x2FB2, 'M', u'Úƒ¡'),
+      STRING    ln2966:     (0x2FB3, 'M', u'Úƒ│'),
+      STRING    ln2967:     (0x2FB4, 'M', u'Úáü'),
+      STRING    ln2968:     (0x2FB5, 'M', u'Úó¿'),
+      STRING    ln2969:     (0x2FB6, 'M', u'Úúø'),
+      STRING    ln2970:     (0x2FB7, 'M', u'Úúƒ'),
+      STRING    ln2971:     (0x2FB8, 'M', u'Úªû'),
+      STRING    ln2972:     (0x2FB9, 'M', u'ÚªÖ'),
+      STRING    ln2973:     (0x2FBA, 'M', u'Úª¼'),
+      STRING    ln2974:     (0x2FBB, 'M', u'Ú¬¿'),
+      STRING    ln2975:     (0x2FBC, 'M', u'Ú½ÿ'),
+      STRING    ln2976:     (0x2FBD, 'M', u'Ú½ƒ'),
+      STRING    ln2977:     (0x2FBE, 'M', u'Ú¼Ñ'),
+      STRING    ln2978:     (0x2FBF, 'M', u'Ú¼»'),
+      STRING    ln2979:     (0x2FC0, 'M', u'Ú¼▓'),
+      STRING    ln2980:     (0x2FC1, 'M', u'Ú¼╝'),
+      STRING    ln2981:     (0x2FC2, 'M', u'Ú¡Ü'),
+      STRING    ln2982:     (0x2FC3, 'M', u'Ú│Ñ'),
+      STRING    ln2983:     (0x2FC4, 'M', u'Ú╣Á'),
+      STRING    ln2984:     (0x2FC5, 'M', u'Ú╣┐'),
+      STRING    ln2985:     (0x2FC6, 'M', u'Ú║Ñ'),
+      STRING    ln2986:     (0x2FC7, 'M', u'Ú║╗'),
+      STRING    ln2987:     (0x2FC8, 'M', u'Ú╗â'),
+      STRING    ln2988:     (0x2FC9, 'M', u'Ú╗ì'),
+      STRING    ln2989:     (0x2FCA, 'M', u'Ú╗æ'),
+      STRING    ln2990:     (0x2FCB, 'M', u'Ú╗╣'),
+      STRING    ln2991:     (0x2FCC, 'M', u'Ú╗¢'),
+      STRING    ln2992:     (0x2FCD, 'M', u'Ú╝Ä'),
+      STRING    ln2993:     (0x2FCE, 'M', u'Ú╝ô'),
+      STRING    ln2994:     (0x2FCF, 'M', u'Ú╝á'),
+      STRING    ln2995:     (0x2FD0, 'M', u'Ú╝╗'),
+      STRING    ln2996:     (0x2FD1, 'M', u'Ú¢è'),
+      STRING    ln2997:     (0x2FD2, 'M', u'Ú¢Æ'),
+      STRING    ln2998:     (0x2FD3, 'M', u'Ú¥ì'),
+      STRING    ln2999:     (0x2FD4, 'M', u'Ú¥£'),
+      STRING    ln3000:     (0x2FD5, 'M', u'Ú¥á'),
+      STRING    ln3008:     (0x3038, 'M', u'Õìü'),
+      STRING    ln3009:     (0x3039, 'M', u'Õìä'),
+      STRING    ln3010:     (0x303A, 'M', u'Õìà'),
+      STRING    ln3125:     (0x3192, 'M', u'õ©Ç'),
+      STRING    ln3130:     (0x3193, 'M', u'õ║î'),
+      STRING    ln3131:     (0x3194, 'M', u'õ©ë'),
+      STRING    ln3132:     (0x3195, 'M', u'Õøø'),
+      STRING    ln3133:     (0x3196, 'M', u'õ©è'),
+      STRING    ln3134:     (0x3197, 'M', u'õ©¡'),
+      STRING    ln3135:     (0x3198, 'M', u'õ©ï'),
+      STRING    ln3136:     (0x3199, 'M', u'þö▓'),
+      STRING    ln3137:     (0x319A, 'M', u'õ╣Ö'),
+      STRING    ln3138:     (0x319B, 'M', u'õ©Ö'),
+      STRING    ln3139:     (0x319C, 'M', u'õ©ü'),
+      STRING    ln3140:     (0x319D, 'M', u'Õñ®'),
+      STRING    ln3141:     (0x319E, 'M', u'Õ£░'),
+      STRING    ln3142:     (0x319F, 'M', u'õ║║'),
+      STRING    ln3180:     (0x3220, '3', u'(õ©Ç)'),
+      STRING    ln3181:     (0x3221, '3', u'(õ║î)'),
+      STRING    ln3182:     (0x3222, '3', u'(õ©ë)'),
+      STRING    ln3183:     (0x3223, '3', u'(Õøø)'),
+      STRING    ln3184:     (0x3224, '3', u'(õ║ö)'),
+      STRING    ln3185:     (0x3225, '3', u'(Õà¡)'),
+      STRING    ln3186:     (0x3226, '3', u'(õ©â)'),
+      STRING    ln3187:     (0x3227, '3', u'(Õà½)'),
+      STRING    ln3188:     (0x3228, '3', u'(õ╣Ø)'),
+      STRING    ln3189:     (0x3229, '3', u'(Õìü)'),
+      STRING    ln3190:     (0x322A, '3', u'(µ£ê)'),
+      STRING    ln3191:     (0x322B, '3', u'(þü½)'),
+      STRING    ln3192:     (0x322C, '3', u'(µ░┤)'),
+      STRING    ln3193:     (0x322D, '3', u'(µ£¿)'),
+      STRING    ln3194:     (0x322E, '3', u'(Úçæ)'),
+      STRING    ln3195:     (0x322F, '3', u'(Õ£ƒ)'),
+      STRING    ln3196:     (0x3230, '3', u'(µùÑ)'),
+      STRING    ln3197:     (0x3231, '3', u'(µá¬)'),
+      STRING    ln3198:     (0x3232, '3', u'(µ£ë)'),
+      STRING    ln3199:     (0x3233, '3', u'(þñ¥)'),
+      STRING    ln3200:     (0x3234, '3', u'(ÕÉì)'),
+      STRING    ln3201:     (0x3235, '3', u'(þë╣)'),
+      STRING    ln3202:     (0x3236, '3', u'(Þ▓í)'),
+      STRING    ln3203:     (0x3237, '3', u'(þÑØ)'),
+      STRING    ln3204:     (0x3238, '3', u'(Õè┤)'),
+      STRING    ln3205:     (0x3239, '3', u'(õ╗ú)'),
+      STRING    ln3206:     (0x323A, '3', u'(Õæ╝)'),
+      STRING    ln3207:     (0x323B, '3', u'(Õ¡ª)'),
+      STRING    ln3208:     (0x323C, '3', u'(þøú)'),
+      STRING    ln3209:     (0x323D, '3', u'(õ╝ü)'),
+      STRING    ln3210:     (0x323E, '3', u'(Þ│ç)'),
+      STRING    ln3211:     (0x323F, '3', u'(Õìö)'),
+      STRING    ln3212:     (0x3240, '3', u'(þÑ¡)'),
+      STRING    ln3213:     (0x3241, '3', u'(õ╝æ)'),
+      STRING    ln3214:     (0x3242, '3', u'(Þç¬)'),
+      STRING    ln3215:     (0x3243, '3', u'(Þç│)'),
+      STRING    ln3216:     (0x3244, 'M', u'ÕòÅ'),
+      STRING    ln3217:     (0x3245, 'M', u'Õ╣╝'),
+      STRING    ln3218:     (0x3246, 'M', u'µûç'),
+      STRING    ln3219:     (0x3247, 'M', u'þ«Å'),
+      STRING    ln3273:     (0x3280, 'M', u'õ©Ç'),
+      STRING    ln3274:     (0x3281, 'M', u'õ║î'),
+      STRING    ln3275:     (0x3282, 'M', u'õ©ë'),
+      STRING    ln3276:     (0x3283, 'M', u'Õøø'),
+      STRING    ln3277:     (0x3284, 'M', u'õ║ö'),
+      STRING    ln3278:     (0x3285, 'M', u'Õà¡'),
+      STRING    ln3279:     (0x3286, 'M', u'õ©â'),
+      STRING    ln3280:     (0x3287, 'M', u'Õà½'),
+      STRING    ln3281:     (0x3288, 'M', u'õ╣Ø'),
+      STRING    ln3282:     (0x3289, 'M', u'Õìü'),
+      STRING    ln3283:     (0x328A, 'M', u'µ£ê'),
+      STRING    ln3284:     (0x328B, 'M', u'þü½'),
+      STRING    ln3285:     (0x328C, 'M', u'µ░┤'),
+      STRING    ln3286:     (0x328D, 'M', u'µ£¿'),
+      STRING    ln3287:     (0x328E, 'M', u'Úçæ'),
+      STRING    ln3288:     (0x328F, 'M', u'Õ£ƒ'),
+      STRING    ln3289:     (0x3290, 'M', u'µùÑ'),
+      STRING    ln3290:     (0x3291, 'M', u'µá¬'),
+      STRING    ln3291:     (0x3292, 'M', u'µ£ë'),
+      STRING    ln3292:     (0x3293, 'M', u'þñ¥'),
+      STRING    ln3293:     (0x3294, 'M', u'ÕÉì'),
+      STRING    ln3294:     (0x3295, 'M', u'þë╣'),
+      STRING    ln3295:     (0x3296, 'M', u'Þ▓í'),
+      STRING    ln3296:     (0x3297, 'M', u'þÑØ'),
+      STRING    ln3297:     (0x3298, 'M', u'Õè┤'),
+      STRING    ln3298:     (0x3299, 'M', u'þºÿ'),
+      STRING    ln3299:     (0x329A, 'M', u'þöÀ'),
+      STRING    ln3300:     (0x329B, 'M', u'ÕÑ│'),
+      STRING    ln3301:     (0x329C, 'M', u'Úü®'),
+      STRING    ln3302:     (0x329D, 'M', u'Õä¬'),
+      STRING    ln3303:     (0x329E, 'M', u'Õì░'),
+      STRING    ln3304:     (0x329F, 'M', u'µ│¿'),
+      STRING    ln3305:     (0x32A0, 'M', u'Úáà'),
+      STRING    ln3306:     (0x32A1, 'M', u'õ╝æ'),
+      STRING    ln3307:     (0x32A2, 'M', u'ÕåÖ'),
+      STRING    ln3308:     (0x32A3, 'M', u'µ¡ú'),
+      STRING    ln3309:     (0x32A4, 'M', u'õ©è'),
+      STRING    ln3310:     (0x32A5, 'M', u'õ©¡'),
+      STRING    ln3311:     (0x32A6, 'M', u'õ©ï'),
+      STRING    ln3312:     (0x32A7, 'M', u'ÕÀª'),
+      STRING    ln3313:     (0x32A8, 'M', u'ÕÅ│'),
+      STRING    ln3314:     (0x32A9, 'M', u'Õî╗'),
+      STRING    ln3315:     (0x32AA, 'M', u'Õ«ù'),
+      STRING    ln3316:     (0x32AB, 'M', u'Õ¡ª'),
+      STRING    ln3317:     (0x32AC, 'M', u'þøú'),
+      STRING    ln3318:     (0x32AD, 'M', u'õ╝ü'),
+      STRING    ln3319:     (0x32AE, 'M', u'Þ│ç'),
+      STRING    ln3320:     (0x32AF, 'M', u'Õìö'),
+      STRING    ln3321:     (0x32B0, 'M', u'Õñ£'),
+      STRING    ln3341:     (0x32C0, 'M', u'1µ£ê'),
+      STRING    ln3342:     (0x32C1, 'M', u'2µ£ê'),
+      STRING    ln3343:     (0x32C2, 'M', u'3µ£ê'),
+      STRING    ln3344:     (0x32C3, 'M', u'4µ£ê'),
+      STRING    ln3345:     (0x32C4, 'M', u'5µ£ê'),
+      STRING    ln3346:     (0x32C5, 'M', u'6µ£ê'),
+      STRING    ln3347:     (0x32C6, 'M', u'7µ£ê'),
+      STRING    ln3348:     (0x32C7, 'M', u'8µ£ê'),
+      STRING    ln3349:     (0x32C8, 'M', u'9µ£ê'),
+      STRING    ln3350:     (0x32C9, 'M', u'10µ£ê'),
+      STRING    ln3351:     (0x32CA, 'M', u'11µ£ê'),
+      STRING    ln3352:     (0x32CB, 'M', u'12µ£ê'),
+      STRING    ln3497:     (0x3358, 'M', u'0þé╣'),
+      STRING    ln3498:     (0x3359, 'M', u'1þé╣'),
+      STRING    ln3499:     (0x335A, 'M', u'2þé╣'),
+      STRING    ln3500:     (0x335B, 'M', u'3þé╣'),
+      STRING    ln3501:     (0x335C, 'M', u'4þé╣'),
+      STRING    ln3502:     (0x335D, 'M', u'5þé╣'),
+      STRING    ln3503:     (0x335E, 'M', u'6þé╣'),
+      STRING    ln3504:     (0x335F, 'M', u'7þé╣'),
+      STRING    ln3505:     (0x3360, 'M', u'8þé╣'),
+      STRING    ln3506:     (0x3361, 'M', u'9þé╣'),
+      STRING    ln3507:     (0x3362, 'M', u'10þé╣'),
+      STRING    ln3508:     (0x3363, 'M', u'11þé╣'),
+      STRING    ln3509:     (0x3364, 'M', u'12þé╣'),
+      STRING    ln3510:     (0x3365, 'M', u'13þé╣'),
+      STRING    ln3511:     (0x3366, 'M', u'14þé╣'),
+      STRING    ln3512:     (0x3367, 'M', u'15þé╣'),
+      STRING    ln3513:     (0x3368, 'M', u'16þé╣'),
+      STRING    ln3514:     (0x3369, 'M', u'17þé╣'),
+      STRING    ln3515:     (0x336A, 'M', u'18þé╣'),
+      STRING    ln3516:     (0x336B, 'M', u'19þé╣'),
+      STRING    ln3517:     (0x336C, 'M', u'20þé╣'),
+      STRING    ln3518:     (0x336D, 'M', u'21þé╣'),
+      STRING    ln3519:     (0x336E, 'M', u'22þé╣'),
+      STRING    ln3520:     (0x336F, 'M', u'23þé╣'),
+      STRING    ln3521:     (0x3370, 'M', u'24þé╣'),
+      STRING    ln3532:     (0x337B, 'M', u'Õ╣│µêÉ'),
+      STRING    ln3533:     (0x337C, 'M', u'µÿ¡ÕÆî'),
+      STRING    ln3534:     (0x337D, 'M', u'Õñºµ¡ú'),
+      STRING    ln3535:     (0x337E, 'M', u'µÿÄµ▓╗'),
+      STRING    ln3536:     (0x337F, 'M', u'µá¬Õ╝Åõ╝Üþñ¥'),
+      STRING    ln3637:     (0x33E0, 'M', u'1µùÑ'),
+      STRING    ln3638:     (0x33E1, 'M', u'2µùÑ'),
+      STRING    ln3639:     (0x33E2, 'M', u'3µùÑ'),
+      STRING    ln3640:     (0x33E3, 'M', u'4µùÑ'),
+      STRING    ln3641:     (0x33E4, 'M', u'5µùÑ'),
+      STRING    ln3642:     (0x33E5, 'M', u'6µùÑ'),
+      STRING    ln3643:     (0x33E6, 'M', u'7µùÑ'),
+      STRING    ln3644:     (0x33E7, 'M', u'8µùÑ'),
+      STRING    ln3645:     (0x33E8, 'M', u'9µùÑ'),
+      STRING    ln3650:     (0x33E9, 'M', u'10µùÑ'),
+      STRING    ln3651:     (0x33EA, 'M', u'11µùÑ'),
+      STRING    ln3652:     (0x33EB, 'M', u'12µùÑ'),
+      STRING    ln3653:     (0x33EC, 'M', u'13µùÑ'),
+      STRING    ln3654:     (0x33ED, 'M', u'14µùÑ'),
+      STRING    ln3655:     (0x33EE, 'M', u'15µùÑ'),
+      STRING    ln3656:     (0x33EF, 'M', u'16µùÑ'),
+      STRING    ln3657:     (0x33F0, 'M', u'17µùÑ'),
+      STRING    ln3658:     (0x33F1, 'M', u'18µùÑ'),
+      STRING    ln3659:     (0x33F2, 'M', u'19µùÑ'),
+      STRING    ln3660:     (0x33F3, 'M', u'20µùÑ'),
+      STRING    ln3661:     (0x33F4, 'M', u'21µùÑ'),
+      STRING    ln3662:     (0x33F5, 'M', u'22µùÑ'),
+      STRING    ln3663:     (0x33F6, 'M', u'23µùÑ'),
+      STRING    ln3664:     (0x33F7, 'M', u'24µùÑ'),
+      STRING    ln3665:     (0x33F8, 'M', u'25µùÑ'),
+      STRING    ln3666:     (0x33F9, 'M', u'26µùÑ'),
+      STRING    ln3667:     (0x33FA, 'M', u'27µùÑ'),
+      STRING    ln3668:     (0x33FB, 'M', u'28µùÑ'),
+      STRING    ln3669:     (0x33FC, 'M', u'29µùÑ'),
+      STRING    ln3670:     (0x33FD, 'M', u'30µùÑ'),
+      STRING    ln3671:     (0x33FE, 'M', u'31µùÑ'),
+      STRING    ln4052:     (0xF900, 'M', u'Þ▒ê'),
+      STRING    ln4053:     (0xF901, 'M', u'µø┤'),
+      STRING    ln4054:     (0xF902, 'M', u'Þ╗è'),
+      STRING    ln4055:     (0xF903, 'M', u'Þ│ê'),
+      STRING    ln4056:     (0xF904, 'M', u'µ╗æ'),
+      STRING    ln4057:     (0xF905, 'M', u'õ©▓'),
+      STRING    ln4058:     (0xF906, 'M', u'ÕÅÑ'),
+      STRING    ln4059:     (0xF907, 'M', u'Ú¥£'),
+      STRING    ln4060:     (0xF909, 'M', u'ÕÑæ'),
+      STRING    ln4061:     (0xF90A, 'M', u'Úçæ'),
+      STRING    ln4066:     (0xF90B, 'M', u'Õûç'),
+      STRING    ln4067:     (0xF90C, 'M', u'ÕÑê'),
+      STRING    ln4068:     (0xF90D, 'M', u'µçÂ'),
+      STRING    ln4069:     (0xF90E, 'M', u'þÖ®'),
+      STRING    ln4070:     (0xF90F, 'M', u'þ¥à'),
+      STRING    ln4071:     (0xF910, 'M', u'Þÿ┐'),
+      STRING    ln4072:     (0xF911, 'M', u'Þ×║'),
+      STRING    ln4073:     (0xF912, 'M', u'Þú©'),
+      STRING    ln4074:     (0xF913, 'M', u'ÚéÅ'),
+      STRING    ln4075:     (0xF914, 'M', u'µ¿é'),
+      STRING    ln4076:     (0xF915, 'M', u'µ┤ø'),
+      STRING    ln4077:     (0xF916, 'M', u'þâÖ'),
+      STRING    ln4078:     (0xF917, 'M', u'þÅ×'),
+      STRING    ln4079:     (0xF918, 'M', u'ÞÉ¢'),
+      STRING    ln4080:     (0xF919, 'M', u'Úà¬'),
+      STRING    ln4081:     (0xF91A, 'M', u'Úº▒'),
+      STRING    ln4082:     (0xF91B, 'M', u'õ║é'),
+      STRING    ln4083:     (0xF91C, 'M', u'ÕìÁ'),
+      STRING    ln4084:     (0xF91D, 'M', u'µ¼ä'),
+      STRING    ln4085:     (0xF91E, 'M', u'þêø'),
+      STRING    ln4086:     (0xF91F, 'M', u'Þÿ¡'),
+      STRING    ln4087:     (0xF920, 'M', u'Ú©×'),
+      STRING    ln4088:     (0xF921, 'M', u'ÕÁÉ'),
+      STRING    ln4089:     (0xF922, 'M', u'µ┐½'),
+      STRING    ln4090:     (0xF923, 'M', u'Þùì'),
+      STRING    ln4091:     (0xF924, 'M', u'ÞÑñ'),
+      STRING    ln4092:     (0xF925, 'M', u'µïë'),
+      STRING    ln4093:     (0xF926, 'M', u'Þçÿ'),
+      STRING    ln4094:     (0xF927, 'M', u'Þáƒ'),
+      STRING    ln4095:     (0xF928, 'M', u'Õ╗è'),
+      STRING    ln4096:     (0xF929, 'M', u'µ£ù'),
+      STRING    ln4097:     (0xF92A, 'M', u'µÁ¬'),
+      STRING    ln4098:     (0xF92B, 'M', u'þï╝'),
+      STRING    ln4099:     (0xF92C, 'M', u'ÚâÄ'),
+      STRING    ln4100:     (0xF92D, 'M', u'õ¥å'),
+      STRING    ln4101:     (0xF92E, 'M', u'ÕåÀ'),
+      STRING    ln4102:     (0xF92F, 'M', u'Õï×'),
+      STRING    ln4103:     (0xF930, 'M', u'µôä'),
+      STRING    ln4104:     (0xF931, 'M', u'µ½ô'),
+      STRING    ln4105:     (0xF932, 'M', u'þêÉ'),
+      STRING    ln4106:     (0xF933, 'M', u'þøº'),
+      STRING    ln4107:     (0xF934, 'M', u'ÞÇü'),
+      STRING    ln4108:     (0xF935, 'M', u'Þÿå'),
+      STRING    ln4109:     (0xF936, 'M', u'ÞÖ£'),
+      STRING    ln4110:     (0xF937, 'M', u'ÞÀ»'),
+      STRING    ln4111:     (0xF938, 'M', u'Ú£▓'),
+      STRING    ln4112:     (0xF939, 'M', u'Ú¡»'),
+      STRING    ln4113:     (0xF93A, 'M', u'ÚÀ║'),
+      STRING    ln4114:     (0xF93B, 'M', u'þóî'),
+      STRING    ln4115:     (0xF93C, 'M', u'þÑ┐'),
+      STRING    ln4116:     (0xF93D, 'M', u'þÂá'),
+      STRING    ln4117:     (0xF93E, 'M', u'ÞÅë'),
+      STRING    ln4118:     (0xF93F, 'M', u'Úîä'),
+      STRING    ln4119:     (0xF940, 'M', u'Ú╣┐'),
+      STRING    ln4120:     (0xF941, 'M', u'Þ½û'),
+      STRING    ln4121:     (0xF942, 'M', u'Õúƒ'),
+      STRING    ln4122:     (0xF943, 'M', u'Õ╝ä'),
+      STRING    ln4123:     (0xF944, 'M', u'þ▒á'),
+      STRING    ln4124:     (0xF945, 'M', u'Þü¥'),
+      STRING    ln4125:     (0xF946, 'M', u'þëó'),
+      STRING    ln4126:     (0xF947, 'M', u'þúè'),
+      STRING    ln4127:     (0xF948, 'M', u'Þ│é'),
+      STRING    ln4128:     (0xF949, 'M', u'ÚøÀ'),
+      STRING    ln4129:     (0xF94A, 'M', u'Õúÿ'),
+      STRING    ln4130:     (0xF94B, 'M', u'Õ▒ó'),
+      STRING    ln4131:     (0xF94C, 'M', u'µ¿ô'),
+      STRING    ln4132:     (0xF94D, 'M', u'µÀÜ'),
+      STRING    ln4133:     (0xF94E, 'M', u'µ╝Å'),
+      STRING    ln4134:     (0xF94F, 'M', u'þ┤»'),
+      STRING    ln4135:     (0xF950, 'M', u'þ©À'),
+      STRING    ln4136:     (0xF951, 'M', u'ÚÖï'),
+      STRING    ln4137:     (0xF952, 'M', u'ÕïÆ'),
+      STRING    ln4138:     (0xF953, 'M', u'Þéï'),
+      STRING    ln4139:     (0xF954, 'M', u'Õç£'),
+      STRING    ln4140:     (0xF955, 'M', u'Õçî'),
+      STRING    ln4141:     (0xF956, 'M', u'þ¿£'),
+      STRING    ln4142:     (0xF957, 'M', u'þÂ¥'),
+      STRING    ln4143:     (0xF958, 'M', u'ÞÅ▒'),
+      STRING    ln4144:     (0xF959, 'M', u'ÚÖÁ'),
+      STRING    ln4145:     (0xF95A, 'M', u'Þ«Ç'),
+      STRING    ln4146:     (0xF95B, 'M', u'µïÅ'),
+      STRING    ln4147:     (0xF95C, 'M', u'µ¿é'),
+      STRING    ln4148:     (0xF95D, 'M', u'Þ½¥'),
+      STRING    ln4149:     (0xF95E, 'M', u'õ©╣'),
+      STRING    ln4150:     (0xF95F, 'M', u'Õ»º'),
+      STRING    ln4151:     (0xF960, 'M', u'µÇÆ'),
+      STRING    ln4152:     (0xF961, 'M', u'þÄç'),
+      STRING    ln4153:     (0xF962, 'M', u'þò░'),
+      STRING    ln4154:     (0xF963, 'M', u'Õîù'),
+      STRING    ln4155:     (0xF964, 'M', u'þú╗'),
+      STRING    ln4156:     (0xF965, 'M', u'õ¥┐'),
+      STRING    ln4157:     (0xF966, 'M', u'Õ¥®'),
+      STRING    ln4158:     (0xF967, 'M', u'õ©ì'),
+      STRING    ln4159:     (0xF968, 'M', u'µ│î'),
+      STRING    ln4160:     (0xF969, 'M', u'µò©'),
+      STRING    ln4161:     (0xF96A, 'M', u'þ┤ó'),
+      STRING    ln4162:     (0xF96B, 'M', u'ÕÅâ'),
+      STRING    ln4163:     (0xF96C, 'M', u'Õí×'),
+      STRING    ln4164:     (0xF96D, 'M', u'þ£ü'),
+      STRING    ln4165:     (0xF96E, 'M', u'Þæë'),
+      STRING    ln4170:     (0xF96F, 'M', u'Þ¬¬'),
+      STRING    ln4171:     (0xF970, 'M', u'µ«║'),
+      STRING    ln4172:     (0xF971, 'M', u'Þ¥░'),
+      STRING    ln4173:     (0xF972, 'M', u'µ▓ê'),
+      STRING    ln4174:     (0xF973, 'M', u'µï¥'),
+      STRING    ln4175:     (0xF974, 'M', u'ÞïÑ'),
+      STRING    ln4176:     (0xF975, 'M', u'µÄá'),
+      STRING    ln4177:     (0xF976, 'M', u'þòÑ'),
+      STRING    ln4178:     (0xF977, 'M', u'õ║«'),
+      STRING    ln4179:     (0xF978, 'M', u'Õà®'),
+      STRING    ln4180:     (0xF979, 'M', u'Õçë'),
+      STRING    ln4181:     (0xF97A, 'M', u'µóü'),
+      STRING    ln4182:     (0xF97B, 'M', u'þ│º'),
+      STRING    ln4183:     (0xF97C, 'M', u'Þë»'),
+      STRING    ln4184:     (0xF97D, 'M', u'Þ½Æ'),
+      STRING    ln4185:     (0xF97E, 'M', u'ÚçÅ'),
+      STRING    ln4186:     (0xF97F, 'M', u'ÕïÁ'),
+      STRING    ln4187:     (0xF980, 'M', u'Õæé'),
+      STRING    ln4188:     (0xF981, 'M', u'ÕÑ│'),
+      STRING    ln4189:     (0xF982, 'M', u'Õ╗¼'),
+      STRING    ln4190:     (0xF983, 'M', u'µùà'),
+      STRING    ln4191:     (0xF984, 'M', u'µ┐¥'),
+      STRING    ln4192:     (0xF985, 'M', u'þñ¬'),
+      STRING    ln4193:     (0xF986, 'M', u'Úû¡'),
+      STRING    ln4194:     (0xF987, 'M', u'Ú®¬'),
+      STRING    ln4195:     (0xF988, 'M', u'Ú║ù'),
+      STRING    ln4196:     (0xF989, 'M', u'Ú╗Ä'),
+      STRING    ln4197:     (0xF98A, 'M', u'Õèø'),
+      STRING    ln4198:     (0xF98B, 'M', u'µøå'),
+      STRING    ln4199:     (0xF98C, 'M', u'µ¡À'),
+      STRING    ln4200:     (0xF98D, 'M', u'Þ¢ó'),
+      STRING    ln4201:     (0xF98E, 'M', u'Õ╣┤'),
+      STRING    ln4202:     (0xF98F, 'M', u'µåÉ'),
+      STRING    ln4203:     (0xF990, 'M', u'µêÇ'),
+      STRING    ln4204:     (0xF991, 'M', u'µÆÜ'),
+      STRING    ln4205:     (0xF992, 'M', u'µ╝ú'),
+      STRING    ln4206:     (0xF993, 'M', u'þàë'),
+      STRING    ln4207:     (0xF994, 'M', u'þÆë'),
+      STRING    ln4208:     (0xF995, 'M', u'þºè'),
+      STRING    ln4209:     (0xF996, 'M', u'þÀ┤'),
+      STRING    ln4210:     (0xF997, 'M', u'Þü»'),
+      STRING    ln4211:     (0xF998, 'M', u'Þ╝ª'),
+      STRING    ln4212:     (0xF999, 'M', u'Þô«'),
+      STRING    ln4213:     (0xF99A, 'M', u'ÚÇú'),
+      STRING    ln4214:     (0xF99B, 'M', u'Úìè'),
+      STRING    ln4215:     (0xF99C, 'M', u'Õêù'),
+      STRING    ln4216:     (0xF99D, 'M', u'Õèú'),
+      STRING    ln4217:     (0xF99E, 'M', u'ÕÆ¢'),
+      STRING    ln4218:     (0xF99F, 'M', u'þâê'),
+      STRING    ln4219:     (0xF9A0, 'M', u'Þúé'),
+      STRING    ln4220:     (0xF9A1, 'M', u'Þ¬¬'),
+      STRING    ln4221:     (0xF9A2, 'M', u'Õ╗ë'),
+      STRING    ln4222:     (0xF9A3, 'M', u'Õ┐Á'),
+      STRING    ln4223:     (0xF9A4, 'M', u'µì╗'),
+      STRING    ln4224:     (0xF9A5, 'M', u'µ««'),
+      STRING    ln4225:     (0xF9A6, 'M', u'þ░¥'),
+      STRING    ln4226:     (0xF9A7, 'M', u'þìÁ'),
+      STRING    ln4227:     (0xF9A8, 'M', u'õ╗ñ'),
+      STRING    ln4228:     (0xF9A9, 'M', u'Õø╣'),
+      STRING    ln4229:     (0xF9AA, 'M', u'Õ»º'),
+      STRING    ln4230:     (0xF9AB, 'M', u'ÕÂ║'),
+      STRING    ln4231:     (0xF9AC, 'M', u'µÇ£'),
+      STRING    ln4232:     (0xF9AD, 'M', u'þÄ▓'),
+      STRING    ln4233:     (0xF9AE, 'M', u'þæ®'),
+      STRING    ln4234:     (0xF9AF, 'M', u'þ¥Ü'),
+      STRING    ln4235:     (0xF9B0, 'M', u'Þüå'),
+      STRING    ln4236:     (0xF9B1, 'M', u'Úê┤'),
+      STRING    ln4237:     (0xF9B2, 'M', u'ÚøÂ'),
+      STRING    ln4238:     (0xF9B3, 'M', u'ÚØê'),
+      STRING    ln4239:     (0xF9B4, 'M', u'Úáÿ'),
+      STRING    ln4240:     (0xF9B5, 'M', u'õ¥ï'),
+      STRING    ln4241:     (0xF9B6, 'M', u'þª«'),
+      STRING    ln4242:     (0xF9B7, 'M', u'Úå┤'),
+      STRING    ln4243:     (0xF9B8, 'M', u'ÚÜ©'),
+      STRING    ln4244:     (0xF9B9, 'M', u'µâí'),
+      STRING    ln4245:     (0xF9BA, 'M', u'õ║å'),
+      STRING    ln4246:     (0xF9BB, 'M', u'ÕâÜ'),
+      STRING    ln4247:     (0xF9BC, 'M', u'Õ»«'),
+      STRING    ln4248:     (0xF9BD, 'M', u'Õ░┐'),
+      STRING    ln4249:     (0xF9BE, 'M', u'µûÖ'),
+      STRING    ln4250:     (0xF9BF, 'M', u'µ¿é'),
+      STRING    ln4251:     (0xF9C0, 'M', u'þçÄ'),
+      STRING    ln4252:     (0xF9C1, 'M', u'þÖé'),
+      STRING    ln4253:     (0xF9C2, 'M', u'Þô╝'),
+      STRING    ln4254:     (0xF9C3, 'M', u'Úü╝'),
+      STRING    ln4255:     (0xF9C4, 'M', u'Ú¥ì'),
+      STRING    ln4256:     (0xF9C5, 'M', u'µÜê'),
+      STRING    ln4257:     (0xF9C6, 'M', u'Úÿ«'),
+      STRING    ln4258:     (0xF9C7, 'M', u'Õèë'),
+      STRING    ln4259:     (0xF9C8, 'M', u'µØ╗'),
+      STRING    ln4260:     (0xF9C9, 'M', u'µƒ│'),
+      STRING    ln4261:     (0xF9CA, 'M', u'µÁü'),
+      STRING    ln4262:     (0xF9CB, 'M', u'µ║£'),
+      STRING    ln4263:     (0xF9CC, 'M', u'þÉë'),
+      STRING    ln4264:     (0xF9CD, 'M', u'þòÖ'),
+      STRING    ln4265:     (0xF9CE, 'M', u'þí½'),
+      STRING    ln4266:     (0xF9CF, 'M', u'þ┤É'),
+      STRING    ln4267:     (0xF9D0, 'M', u'Úí×'),
+      STRING    ln4268:     (0xF9D1, 'M', u'Õà¡'),
+      STRING    ln4269:     (0xF9D2, 'M', u'µê«'),
+      STRING    ln4274:     (0xF9D3, 'M', u'ÚÖ©'),
+      STRING    ln4275:     (0xF9D4, 'M', u'ÕÇ½'),
+      STRING    ln4276:     (0xF9D5, 'M', u'Õ┤Ö'),
+      STRING    ln4277:     (0xF9D6, 'M', u'µÀ¬'),
+      STRING    ln4278:     (0xF9D7, 'M', u'Þ╝¬'),
+      STRING    ln4279:     (0xF9D8, 'M', u'Õ¥ï'),
+      STRING    ln4280:     (0xF9D9, 'M', u'µàä'),
+      STRING    ln4281:     (0xF9DA, 'M', u'µáù'),
+      STRING    ln4282:     (0xF9DB, 'M', u'þÄç'),
+      STRING    ln4283:     (0xF9DC, 'M', u'ÚÜå'),
+      STRING    ln4284:     (0xF9DD, 'M', u'Õê®'),
+      STRING    ln4285:     (0xF9DE, 'M', u'ÕÉÅ'),
+      STRING    ln4286:     (0xF9DF, 'M', u'Õ▒Ñ'),
+      STRING    ln4287:     (0xF9E0, 'M', u'µÿô'),
+      STRING    ln4288:     (0xF9E1, 'M', u'µØÄ'),
+      STRING    ln4289:     (0xF9E2, 'M', u'µó¿'),
+      STRING    ln4290:     (0xF9E3, 'M', u'µ│Ñ'),
+      STRING    ln4291:     (0xF9E4, 'M', u'þÉå'),
+      STRING    ln4292:     (0xF9E5, 'M', u'þùó'),
+      STRING    ln4293:     (0xF9E6, 'M', u'þ¢╣'),
+      STRING    ln4294:     (0xF9E7, 'M', u'ÞúÅ'),
+      STRING    ln4295:     (0xF9E8, 'M', u'Þúí'),
+      STRING    ln4296:     (0xF9E9, 'M', u'Úçî'),
+      STRING    ln4297:     (0xF9EA, 'M', u'Úøó'),
+      STRING    ln4298:     (0xF9EB, 'M', u'Õî┐'),
+      STRING    ln4299:     (0xF9EC, 'M', u'µ║║'),
+      STRING    ln4300:     (0xF9ED, 'M', u'ÕÉØ'),
+      STRING    ln4301:     (0xF9EE, 'M', u'þçÉ'),
+      STRING    ln4302:     (0xF9EF, 'M', u'þÆÿ'),
+      STRING    ln4303:     (0xF9F0, 'M', u'Þù║'),
+      STRING    ln4304:     (0xF9F1, 'M', u'ÚÜú'),
+      STRING    ln4305:     (0xF9F2, 'M', u'Ú▒ù'),
+      STRING    ln4306:     (0xF9F3, 'M', u'Ú║ƒ'),
+      STRING    ln4307:     (0xF9F4, 'M', u'µ×ù'),
+      STRING    ln4308:     (0xF9F5, 'M', u'µÀï'),
+      STRING    ln4309:     (0xF9F6, 'M', u'Þç¿'),
+      STRING    ln4310:     (0xF9F7, 'M', u'þ½ï'),
+      STRING    ln4311:     (0xF9F8, 'M', u'þ¼á'),
+      STRING    ln4312:     (0xF9F9, 'M', u'þ▓Æ'),
+      STRING    ln4313:     (0xF9FA, 'M', u'þïÇ'),
+      STRING    ln4314:     (0xF9FB, 'M', u'þéÖ'),
+      STRING    ln4315:     (0xF9FC, 'M', u'Þ¡ÿ'),
+      STRING    ln4316:     (0xF9FD, 'M', u'õ╗Ç'),
+      STRING    ln4317:     (0xF9FE, 'M', u'ÞîÂ'),
+      STRING    ln4318:     (0xF9FF, 'M', u'Õê║'),
+      STRING    ln4319:     (0xFA00, 'M', u'Õêç'),
+      STRING    ln4320:     (0xFA01, 'M', u'Õ║ª'),
+      STRING    ln4321:     (0xFA02, 'M', u'µïô'),
+      STRING    ln4322:     (0xFA03, 'M', u'þ│û'),
+      STRING    ln4323:     (0xFA04, 'M', u'Õ«à'),
+      STRING    ln4324:     (0xFA05, 'M', u'µ┤×'),
+      STRING    ln4325:     (0xFA06, 'M', u'µÜ┤'),
+      STRING    ln4326:     (0xFA07, 'M', u'Þ╝╗'),
+      STRING    ln4327:     (0xFA08, 'M', u'Þíî'),
+      STRING    ln4328:     (0xFA09, 'M', u'ÚÖì'),
+      STRING    ln4329:     (0xFA0A, 'M', u'Þªï'),
+      STRING    ln4330:     (0xFA0B, 'M', u'Õ╗ô'),
+      STRING    ln4331:     (0xFA0C, 'M', u'ÕàÇ'),
+      STRING    ln4332:     (0xFA0D, 'M', u'ÕùÇ'),
+      STRING    ln4334:     (0xFA10, 'M', u'ÕíÜ'),
+      STRING    ln4336:     (0xFA12, 'M', u'µÖ┤'),
+      STRING    ln4338:     (0xFA15, 'M', u'Õç×'),
+      STRING    ln4339:     (0xFA16, 'M', u'þî¬'),
+      STRING    ln4340:     (0xFA17, 'M', u'þøè'),
+      STRING    ln4341:     (0xFA18, 'M', u'þñ╝'),
+      STRING    ln4342:     (0xFA19, 'M', u'þÑ×'),
+      STRING    ln4343:     (0xFA1A, 'M', u'þÑÑ'),
+      STRING    ln4344:     (0xFA1B, 'M', u'þªÅ'),
+      STRING    ln4345:     (0xFA1C, 'M', u'ÚØû'),
+      STRING    ln4346:     (0xFA1D, 'M', u'þ▓¥'),
+      STRING    ln4347:     (0xFA1E, 'M', u'þ¥¢'),
+      STRING    ln4349:     (0xFA20, 'M', u'ÞÿÆ'),
+      STRING    ln4351:     (0xFA22, 'M', u'Þ½©'),
+      STRING    ln4353:     (0xFA25, 'M', u'ÚÇ©'),
+      STRING    ln4354:     (0xFA26, 'M', u'Úâ¢'),
+      STRING    ln4356:     (0xFA2A, 'M', u'Úú»'),
+      STRING    ln4357:     (0xFA2B, 'M', u'Úú╝'),
+      STRING    ln4358:     (0xFA2C, 'M', u'Úñ¿'),
+      STRING    ln4359:     (0xFA2D, 'M', u'ÚÂ┤'),
+      STRING    ln4360:     (0xFA2E, 'M', u'Úâ×'),
+      STRING    ln4361:     (0xFA2F, 'M', u'ÚÜÀ'),
+      STRING    ln4362:     (0xFA30, 'M', u'õ¥«'),
+      STRING    ln4363:     (0xFA31, 'M', u'Õâº'),
+      STRING    ln4364:     (0xFA32, 'M', u'Õàì'),
+      STRING    ln4365:     (0xFA33, 'M', u'Õïë'),
+      STRING    ln4366:     (0xFA34, 'M', u'Õïñ'),
+      STRING    ln4367:     (0xFA35, 'M', u'Õìæ'),
+      STRING    ln4368:     (0xFA36, 'M', u'ÕûØ'),
+      STRING    ln4369:     (0xFA37, 'M', u'Õÿå'),
+      STRING    ln4370:     (0xFA38, 'M', u'ÕÖ¿'),
+      STRING    ln4371:     (0xFA39, 'M', u'ÕíÇ'),
+      STRING    ln4372:     (0xFA3A, 'M', u'Õó¿'),
+      STRING    ln4373:     (0xFA3B, 'M', u'Õ▒ñ'),
+      STRING    ln4378:     (0xFA3C, 'M', u'Õ▒«'),
+      STRING    ln4379:     (0xFA3D, 'M', u'µéö'),
+      STRING    ln4380:     (0xFA3E, 'M', u'µà¿'),
+      STRING    ln4381:     (0xFA3F, 'M', u'µåÄ'),
+      STRING    ln4382:     (0xFA40, 'M', u'µç▓'),
+      STRING    ln4383:     (0xFA41, 'M', u'µòÅ'),
+      STRING    ln4384:     (0xFA42, 'M', u'µùó'),
+      STRING    ln4385:     (0xFA43, 'M', u'µÜæ'),
+      STRING    ln4386:     (0xFA44, 'M', u'µóà'),
+      STRING    ln4387:     (0xFA45, 'M', u'µÁÀ'),
+      STRING    ln4388:     (0xFA46, 'M', u'µ©Ü'),
+      STRING    ln4389:     (0xFA47, 'M', u'µ╝ó'),
+      STRING    ln4390:     (0xFA48, 'M', u'þà«'),
+      STRING    ln4391:     (0xFA49, 'M', u'þê½'),
+      STRING    ln4392:     (0xFA4A, 'M', u'þÉó'),
+      STRING    ln4393:     (0xFA4B, 'M', u'þóæ'),
+      STRING    ln4394:     (0xFA4C, 'M', u'þñ¥'),
+      STRING    ln4395:     (0xFA4D, 'M', u'þÑë'),
+      STRING    ln4396:     (0xFA4E, 'M', u'þÑê'),
+      STRING    ln4397:     (0xFA4F, 'M', u'þÑÉ'),
+      STRING    ln4398:     (0xFA50, 'M', u'þÑû'),
+      STRING    ln4399:     (0xFA51, 'M', u'þÑØ'),
+      STRING    ln4400:     (0xFA52, 'M', u'þªì'),
+      STRING    ln4401:     (0xFA53, 'M', u'þªÄ'),
+      STRING    ln4402:     (0xFA54, 'M', u'þ®Ç'),
+      STRING    ln4403:     (0xFA55, 'M', u'þ¬ü'),
+      STRING    ln4404:     (0xFA56, 'M', u'þ»Ç'),
+      STRING    ln4405:     (0xFA57, 'M', u'þÀ┤'),
+      STRING    ln4406:     (0xFA58, 'M', u'þ©ë'),
+      STRING    ln4407:     (0xFA59, 'M', u'þ╣ü'),
+      STRING    ln4408:     (0xFA5A, 'M', u'þ¢▓'),
+      STRING    ln4409:     (0xFA5B, 'M', u'ÞÇà'),
+      STRING    ln4410:     (0xFA5C, 'M', u'Þç¡'),
+      STRING    ln4411:     (0xFA5D, 'M', u'Þë╣'),
+      STRING    ln4412:     (0xFA5F, 'M', u'Þæù'),
+      STRING    ln4413:     (0xFA60, 'M', u'ÞñÉ'),
+      STRING    ln4414:     (0xFA61, 'M', u'Þªû'),
+      STRING    ln4415:     (0xFA62, 'M', u'Þ¼ü'),
+      STRING    ln4416:     (0xFA63, 'M', u'Þ¼╣'),
+      STRING    ln4417:     (0xFA64, 'M', u'Þ│ô'),
+      STRING    ln4418:     (0xFA65, 'M', u'Þ┤ê'),
+      STRING    ln4419:     (0xFA66, 'M', u'Þ¥Â'),
+      STRING    ln4420:     (0xFA67, 'M', u'ÚÇ©'),
+      STRING    ln4421:     (0xFA68, 'M', u'Úøú'),
+      STRING    ln4422:     (0xFA69, 'M', u'Úƒ┐'),
+      STRING    ln4423:     (0xFA6A, 'M', u'Úá╗'),
+      STRING    ln4424:     (0xFA6B, 'M', u'µüÁ'),
+      STRING    ln4426:     (0xFA6D, 'M', u'Þêÿ'),
+      STRING    ln4428:     (0xFA70, 'M', u'õ©ª'),
+      STRING    ln4429:     (0xFA71, 'M', u'ÕåÁ'),
+      STRING    ln4430:     (0xFA72, 'M', u'Õà¿'),
+      STRING    ln4431:     (0xFA73, 'M', u'õ¥Ç'),
+      STRING    ln4432:     (0xFA74, 'M', u'Õàà'),
+      STRING    ln4433:     (0xFA75, 'M', u'ÕåÇ'),
+      STRING    ln4434:     (0xFA76, 'M', u'Õïç'),
+      STRING    ln4435:     (0xFA77, 'M', u'Õï║'),
+      STRING    ln4436:     (0xFA78, 'M', u'ÕûØ'),
+      STRING    ln4437:     (0xFA79, 'M', u'Õòò'),
+      STRING    ln4438:     (0xFA7A, 'M', u'ÕûÖ'),
+      STRING    ln4439:     (0xFA7B, 'M', u'Õùó'),
+      STRING    ln4440:     (0xFA7C, 'M', u'ÕíÜ'),
+      STRING    ln4441:     (0xFA7D, 'M', u'Õó│'),
+      STRING    ln4442:     (0xFA7E, 'M', u'ÕÑä'),
+      STRING    ln4443:     (0xFA7F, 'M', u'ÕÑö'),
+      STRING    ln4444:     (0xFA80, 'M', u'Õ®ó'),
+      STRING    ln4445:     (0xFA81, 'M', u'Õ¼¿'),
+      STRING    ln4446:     (0xFA82, 'M', u'Õ╗Æ'),
+      STRING    ln4447:     (0xFA83, 'M', u'Õ╗Ö'),
+      STRING    ln4448:     (0xFA84, 'M', u'Õ¢®'),
+      STRING    ln4449:     (0xFA85, 'M', u'Õ¥¡'),
+      STRING    ln4450:     (0xFA86, 'M', u'µâÿ'),
+      STRING    ln4451:     (0xFA87, 'M', u'µàÄ'),
+      STRING    ln4452:     (0xFA88, 'M', u'µäê'),
+      STRING    ln4453:     (0xFA89, 'M', u'µåÄ'),
+      STRING    ln4454:     (0xFA8A, 'M', u'µàá'),
+      STRING    ln4455:     (0xFA8B, 'M', u'µç▓'),
+      STRING    ln4456:     (0xFA8C, 'M', u'µê┤'),
+      STRING    ln4457:     (0xFA8D, 'M', u'µÅä'),
+      STRING    ln4458:     (0xFA8E, 'M', u'µÉ£'),
+      STRING    ln4459:     (0xFA8F, 'M', u'µæÆ'),
+      STRING    ln4460:     (0xFA90, 'M', u'µòû'),
+      STRING    ln4461:     (0xFA91, 'M', u'µÖ┤'),
+      STRING    ln4462:     (0xFA92, 'M', u'µ£ù'),
+      STRING    ln4463:     (0xFA93, 'M', u'µ£ø'),
+      STRING    ln4464:     (0xFA94, 'M', u'µØû'),
+      STRING    ln4465:     (0xFA95, 'M', u'µ¡╣'),
+      STRING    ln4466:     (0xFA96, 'M', u'µ«║'),
+      STRING    ln4467:     (0xFA97, 'M', u'µÁü'),
+      STRING    ln4468:     (0xFA98, 'M', u'µ╗ø'),
+      STRING    ln4469:     (0xFA99, 'M', u'µ╗ï'),
+      STRING    ln4470:     (0xFA9A, 'M', u'µ╝ó'),
+      STRING    ln4471:     (0xFA9B, 'M', u'þÇ×'),
+      STRING    ln4472:     (0xFA9C, 'M', u'þà«'),
+      STRING    ln4473:     (0xFA9D, 'M', u'þ×º'),
+      STRING    ln4474:     (0xFA9E, 'M', u'þêÁ'),
+      STRING    ln4475:     (0xFA9F, 'M', u'þè»'),
+      STRING    ln4476:     (0xFAA0, 'M', u'þî¬'),
+      STRING    ln4477:     (0xFAA1, 'M', u'þæ▒'),
+      STRING    ln4482:     (0xFAA2, 'M', u'þöå'),
+      STRING    ln4483:     (0xFAA3, 'M', u'þö╗'),
+      STRING    ln4484:     (0xFAA4, 'M', u'þÿØ'),
+      STRING    ln4485:     (0xFAA5, 'M', u'þÿƒ'),
+      STRING    ln4486:     (0xFAA6, 'M', u'þøè'),
+      STRING    ln4487:     (0xFAA7, 'M', u'þøø'),
+      STRING    ln4488:     (0xFAA8, 'M', u'þø┤'),
+      STRING    ln4489:     (0xFAA9, 'M', u'þØè'),
+      STRING    ln4490:     (0xFAAA, 'M', u'þØÇ'),
+      STRING    ln4491:     (0xFAAB, 'M', u'þúî'),
+      STRING    ln4492:     (0xFAAC, 'M', u'þ¬▒'),
+      STRING    ln4493:     (0xFAAD, 'M', u'þ»Ç'),
+      STRING    ln4494:     (0xFAAE, 'M', u'þ▒╗'),
+      STRING    ln4495:     (0xFAAF, 'M', u'þÁø'),
+      STRING    ln4496:     (0xFAB0, 'M', u'þÀ┤'),
+      STRING    ln4497:     (0xFAB1, 'M', u'þ╝¥'),
+      STRING    ln4498:     (0xFAB2, 'M', u'ÞÇà'),
+      STRING    ln4499:     (0xFAB3, 'M', u'ÞìÆ'),
+      STRING    ln4500:     (0xFAB4, 'M', u'ÞÅ»'),
+      STRING    ln4501:     (0xFAB5, 'M', u'ÞØ╣'),
+      STRING    ln4502:     (0xFAB6, 'M', u'ÞÑü'),
+      STRING    ln4503:     (0xFAB7, 'M', u'Þªå'),
+      STRING    ln4504:     (0xFAB8, 'M', u'Þªû'),
+      STRING    ln4505:     (0xFAB9, 'M', u'Þ¬┐'),
+      STRING    ln4506:     (0xFABA, 'M', u'Þ½©'),
+      STRING    ln4507:     (0xFABB, 'M', u'Þ½ï'),
+      STRING    ln4508:     (0xFABC, 'M', u'Þ¼ü'),
+      STRING    ln4509:     (0xFABD, 'M', u'Þ½¥'),
+      STRING    ln4510:     (0xFABE, 'M', u'Þ½¡'),
+      STRING    ln4511:     (0xFABF, 'M', u'Þ¼╣'),
+      STRING    ln4512:     (0xFAC0, 'M', u'Þ«è'),
+      STRING    ln4513:     (0xFAC1, 'M', u'Þ┤ê'),
+      STRING    ln4514:     (0xFAC2, 'M', u'Þ╝©'),
+      STRING    ln4515:     (0xFAC3, 'M', u'Úü▓'),
+      STRING    ln4516:     (0xFAC4, 'M', u'ÚåÖ'),
+      STRING    ln4517:     (0xFAC5, 'M', u'ÚëÂ'),
+      STRING    ln4518:     (0xFAC6, 'M', u'ÚÖ╝'),
+      STRING    ln4519:     (0xFAC7, 'M', u'Úøú'),
+      STRING    ln4520:     (0xFAC8, 'M', u'ÚØû'),
+      STRING    ln4521:     (0xFAC9, 'M', u'Úƒø'),
+      STRING    ln4522:     (0xFACA, 'M', u'Úƒ┐'),
+      STRING    ln4523:     (0xFACB, 'M', u'Úáï'),
+      STRING    ln4524:     (0xFACC, 'M', u'Úá╗'),
+      STRING    ln4525:     (0xFACD, 'M', u'Ú¼Æ'),
+      STRING    ln4526:     (0xFACE, 'M', u'Ú¥£'),
+      STRING    ln4536:     (0xFAD8, 'M', u'Ú¢â'),
+      STRING    ln4537:     (0xFAD9, 'M', u'Ú¥Ä'),
+      STRING    ln7435:     (0x1F210, 'M', u'µëï'),
+      STRING    ln7436:     (0x1F211, 'M', u'Õ¡ù'),
+      STRING    ln7437:     (0x1F212, 'M', u'ÕÅî'),
+      STRING    ln7439:     (0x1F214, 'M', u'õ║î'),
+      STRING    ln7440:     (0x1F215, 'M', u'ÕñÜ'),
+      STRING    ln7441:     (0x1F216, 'M', u'Þºú'),
+      STRING    ln7442:     (0x1F217, 'M', u'Õñ®'),
+      STRING    ln7443:     (0x1F218, 'M', u'õ║ñ'),
+      STRING    ln7444:     (0x1F219, 'M', u'µÿá'),
+      STRING    ln7445:     (0x1F21A, 'M', u'þäí'),
+      STRING    ln7446:     (0x1F21B, 'M', u'µûÖ'),
+      STRING    ln7447:     (0x1F21C, 'M', u'Õëì'),
+      STRING    ln7448:     (0x1F21D, 'M', u'Õ¥î'),
+      STRING    ln7449:     (0x1F21E, 'M', u'Õåì'),
+      STRING    ln7450:     (0x1F21F, 'M', u'µû░'),
+      STRING    ln7451:     (0x1F220, 'M', u'ÕêØ'),
+      STRING    ln7452:     (0x1F221, 'M', u'þÁé'),
+      STRING    ln7453:     (0x1F222, 'M', u'þöƒ'),
+      STRING    ln7454:     (0x1F223, 'M', u'Þ▓®'),
+      STRING    ln7455:     (0x1F224, 'M', u'Õú░'),
+      STRING    ln7456:     (0x1F225, 'M', u'ÕÉ╣'),
+      STRING    ln7457:     (0x1F226, 'M', u'µ╝ö'),
+      STRING    ln7458:     (0x1F227, 'M', u'µèò'),
+      STRING    ln7459:     (0x1F228, 'M', u'µìò'),
+      STRING    ln7460:     (0x1F229, 'M', u'õ©Ç'),
+      STRING    ln7461:     (0x1F22A, 'M', u'õ©ë'),
+      STRING    ln7462:     (0x1F22B, 'M', u'Úüè'),
+      STRING    ln7463:     (0x1F22C, 'M', u'ÕÀª'),
+      STRING    ln7464:     (0x1F22D, 'M', u'õ©¡'),
+      STRING    ln7465:     (0x1F22E, 'M', u'ÕÅ│'),
+      STRING    ln7466:     (0x1F22F, 'M', u'µîç'),
+      STRING    ln7467:     (0x1F230, 'M', u'ÞÁ░'),
+      STRING    ln7468:     (0x1F231, 'M', u'µëô'),
+      STRING    ln7469:     (0x1F232, 'M', u'þªü'),
+      STRING    ln7470:     (0x1F233, 'M', u'þ®║'),
+      STRING    ln7471:     (0x1F234, 'M', u'ÕÉê'),
+      STRING    ln7472:     (0x1F235, 'M', u'µ║Ç'),
+      STRING    ln7473:     (0x1F236, 'M', u'µ£ë'),
+      STRING    ln7474:     (0x1F237, 'M', u'µ£ê'),
+      STRING    ln7475:     (0x1F238, 'M', u'þö│'),
+      STRING    ln7476:     (0x1F239, 'M', u'Õë▓'),
+      STRING    ln7477:     (0x1F23A, 'M', u'ÕûÂ'),
+      STRING    ln7478:     (0x1F23B, 'M', u'Úàì'),
+      STRING    ln7480:     (0x1F240, 'M', u'ÒÇöµ£¼ÒÇò'),
+      STRING    ln7481:     (0x1F241, 'M', u'ÒÇöõ©ëÒÇò'),
+      STRING    ln7482:     (0x1F242, 'M', u'ÒÇöõ║îÒÇò'),
+      STRING    ln7483:     (0x1F243, 'M', u'ÒÇöÕ«ëÒÇò'),
+      STRING    ln7484:     (0x1F244, 'M', u'ÒÇöþé╣ÒÇò'),
+      STRING    ln7485:     (0x1F245, 'M', u'ÒÇöµëôÒÇò'),
+      STRING    ln7486:     (0x1F246, 'M', u'ÒÇöþøùÒÇò'),
+      STRING    ln7487:     (0x1F247, 'M', u'ÒÇöÕïØÒÇò'),
+      STRING    ln7488:     (0x1F248, 'M', u'ÒÇöµòùÒÇò'),
+      STRING    ln7490:     (0x1F250, 'M', u'Õ¥ù'),
+      STRING    ln7491:     (0x1F251, 'M', u'ÕÅ»'),
+      STRING    ln7543:     (0x2F800, 'M', u'õ©¢'),
+      STRING    ln7544:     (0x2F801, 'M', u'õ©©'),
+      STRING    ln7545:     (0x2F802, 'M', u'õ╣ü'),
+      STRING    ln7547:     (0x2F804, 'M', u'õ¢á'),
+      STRING    ln7548:     (0x2F805, 'M', u'õ¥«'),
+      STRING    ln7549:     (0x2F806, 'M', u'õ¥╗'),
+      STRING    ln7550:     (0x2F807, 'M', u'ÕÇé'),
+      STRING    ln7551:     (0x2F808, 'M', u'Õü║'),
+      STRING    ln7552:     (0x2F809, 'M', u'ÕéÖ'),
+      STRING    ln7553:     (0x2F80A, 'M', u'Õâº'),
+      STRING    ln7554:     (0x2F80B, 'M', u'ÕâÅ'),
+      STRING    ln7557:     (0x2F80E, 'M', u'Õàì'),
+      STRING    ln7558:     (0x2F80F, 'M', u'Õàö'),
+      STRING    ln7559:     (0x2F810, 'M', u'Õàñ'),
+      STRING    ln7560:     (0x2F811, 'M', u'ÕàÀ'),
+      STRING    ln7563:     (0x2F814, 'M', u'Õàº'),
+      STRING    ln7564:     (0x2F815, 'M', u'Õåì'),
+      STRING    ln7566:     (0x2F817, 'M', u'Õåù'),
+      STRING    ln7567:     (0x2F818, 'M', u'Õåñ'),
+      STRING    ln7568:     (0x2F819, 'M', u'õ╗î'),
+      STRING    ln7569:     (0x2F81A, 'M', u'Õå¼'),
+      STRING    ln7570:     (0x2F81B, 'M', u'ÕåÁ'),
+      STRING    ln7572:     (0x2F81D, 'M', u'ÕçÁ'),
+      STRING    ln7573:     (0x2F81E, 'M', u'Õêâ'),
+      STRING    ln7575:     (0x2F820, 'M', u'Õê╗'),
+      STRING    ln7576:     (0x2F821, 'M', u'Õëå'),
+      STRING    ln7577:     (0x2F822, 'M', u'Õë▓'),
+      STRING    ln7578:     (0x2F823, 'M', u'ÕëÀ'),
+      STRING    ln7580:     (0x2F825, 'M', u'Õïç'),
+      STRING    ln7581:     (0x2F826, 'M', u'Õïë'),
+      STRING    ln7582:     (0x2F827, 'M', u'Õïñ'),
+      STRING    ln7583:     (0x2F828, 'M', u'Õï║'),
+      STRING    ln7584:     (0x2F829, 'M', u'Õîà'),
+      STRING    ln7585:     (0x2F82A, 'M', u'Õîå'),
+      STRING    ln7586:     (0x2F82B, 'M', u'Õîù'),
+      STRING    ln7587:     (0x2F82C, 'M', u'Õìë'),
+      STRING    ln7588:     (0x2F82D, 'M', u'Õìæ'),
+      STRING    ln7589:     (0x2F82E, 'M', u'ÕìÜ'),
+      STRING    ln7590:     (0x2F82F, 'M', u'Õì│'),
+      STRING    ln7591:     (0x2F830, 'M', u'Õì¢'),
+      STRING    ln7592:     (0x2F831, 'M', u'Õì┐'),
+      STRING    ln7594:     (0x2F835, 'M', u'þü░'),
+      STRING    ln7595:     (0x2F836, 'M', u'ÕÅè'),
+      STRING    ln7596:     (0x2F837, 'M', u'ÕÅƒ'),
+      STRING    ln7602:     (0x2F839, 'M', u'ÕÅ½'),
+      STRING    ln7603:     (0x2F83A, 'M', u'ÕÅ▒'),
+      STRING    ln7604:     (0x2F83B, 'M', u'ÕÉå'),
+      STRING    ln7605:     (0x2F83C, 'M', u'ÕÆ×'),
+      STRING    ln7606:     (0x2F83D, 'M', u'ÕÉ©'),
+      STRING    ln7607:     (0x2F83E, 'M', u'Õæê'),
+      STRING    ln7608:     (0x2F83F, 'M', u'Õæ¿'),
+      STRING    ln7609:     (0x2F840, 'M', u'ÕÆó'),
+      STRING    ln7610:     (0x2F841, 'M', u'ÕôÂ'),
+      STRING    ln7611:     (0x2F842, 'M', u'ÕöÉ'),
+      STRING    ln7612:     (0x2F843, 'M', u'Õòô'),
+      STRING    ln7613:     (0x2F844, 'M', u'Õòú'),
+      STRING    ln7614:     (0x2F845, 'M', u'Õûä'),
+      STRING    ln7615:     (0x2F847, 'M', u'ÕûÖ'),
+      STRING    ln7616:     (0x2F848, 'M', u'Õû½'),
+      STRING    ln7617:     (0x2F849, 'M', u'Õû│'),
+      STRING    ln7618:     (0x2F84A, 'M', u'Õùé'),
+      STRING    ln7619:     (0x2F84B, 'M', u'Õ£û'),
+      STRING    ln7620:     (0x2F84C, 'M', u'Õÿå'),
+      STRING    ln7621:     (0x2F84D, 'M', u'Õ£ù'),
+      STRING    ln7622:     (0x2F84E, 'M', u'ÕÖæ'),
+      STRING    ln7623:     (0x2F84F, 'M', u'ÕÖ┤'),
+      STRING    ln7624:     (0x2F850, 'M', u'Õêç'),
+      STRING    ln7625:     (0x2F851, 'M', u'Õú«'),
+      STRING    ln7626:     (0x2F852, 'M', u'ÕƒÄ'),
+      STRING    ln7627:     (0x2F853, 'M', u'Õƒ┤'),
+      STRING    ln7628:     (0x2F854, 'M', u'Õáì'),
+      STRING    ln7629:     (0x2F855, 'M', u'Õ×ï'),
+      STRING    ln7630:     (0x2F856, 'M', u'Õá▓'),
+      STRING    ln7631:     (0x2F857, 'M', u'Õá▒'),
+      STRING    ln7632:     (0x2F858, 'M', u'Õó¼'),
+      STRING    ln7634:     (0x2F85A, 'M', u'Õú▓'),
+      STRING    ln7635:     (0x2F85B, 'M', u'ÕúÀ'),
+      STRING    ln7636:     (0x2F85C, 'M', u'Õñå'),
+      STRING    ln7637:     (0x2F85D, 'M', u'ÕñÜ'),
+      STRING    ln7638:     (0x2F85E, 'M', u'Õñó'),
+      STRING    ln7639:     (0x2F85F, 'M', u'ÕÑó'),
+      STRING    ln7642:     (0x2F862, 'M', u'Õº¼'),
+      STRING    ln7643:     (0x2F863, 'M', u'Õ¿ø'),
+      STRING    ln7644:     (0x2F864, 'M', u'Õ¿º'),
+      STRING    ln7645:     (0x2F865, 'M', u'Õºÿ'),
+      STRING    ln7646:     (0x2F866, 'M', u'Õ®ª'),
+      STRING    ln7649:     (0x2F869, 'M', u'Õ¼ê'),
+      STRING    ln7650:     (0x2F86A, 'M', u'Õ¼¥'),
+      STRING    ln7652:     (0x2F86D, 'M', u'Õ»â'),
+      STRING    ln7653:     (0x2F86E, 'M', u'Õ»ÿ'),
+      STRING    ln7654:     (0x2F86F, 'M', u'Õ»º'),
+      STRING    ln7655:     (0x2F870, 'M', u'Õ»│'),
+      STRING    ln7657:     (0x2F872, 'M', u'Õ»┐'),
+      STRING    ln7658:     (0x2F873, 'M', u'Õ░å'),
+      STRING    ln7660:     (0x2F875, 'M', u'Õ░ó'),
+      STRING    ln7662:     (0x2F877, 'M', u'Õ▒á'),
+      STRING    ln7663:     (0x2F878, 'M', u'Õ▒«'),
+      STRING    ln7664:     (0x2F879, 'M', u'Õ│Ç'),
+      STRING    ln7665:     (0x2F87A, 'M', u'Õ▓ì'),
+      STRING    ln7667:     (0x2F87C, 'M', u'ÕÁâ'),
+      STRING    ln7669:     (0x2F87E, 'M', u'ÕÁ«'),
+      STRING    ln7670:     (0x2F87F, 'M', u'ÕÁ½'),
+      STRING    ln7671:     (0x2F880, 'M', u'ÕÁ╝'),
+      STRING    ln7672:     (0x2F881, 'M', u'ÕÀí'),
+      STRING    ln7673:     (0x2F882, 'M', u'ÕÀó'),
+      STRING    ln7675:     (0x2F884, 'M', u'ÕÀ¢'),
+      STRING    ln7676:     (0x2F885, 'M', u'Õ©¿'),
+      STRING    ln7677:     (0x2F886, 'M', u'Õ©¢'),
+      STRING    ln7678:     (0x2F887, 'M', u'Õ╣®'),
+      STRING    ln7682:     (0x2F88B, 'M', u'Õ║░'),
+      STRING    ln7683:     (0x2F88C, 'M', u'Õ║│'),
+      STRING    ln7684:     (0x2F88D, 'M', u'Õ║Â'),
+      STRING    ln7685:     (0x2F88E, 'M', u'Õ╗è'),
+      STRING    ln7687:     (0x2F890, 'M', u'Õ╗¥'),
+      STRING    ln7689:     (0x2F893, 'M', u'Þêü'),
+      STRING    ln7690:     (0x2F894, 'M', u'Õ╝ó'),
+      STRING    ln7694:     (0x2F899, 'M', u'Õ¢ó'),
+      STRING    ln7695:     (0x2F89A, 'M', u'Õ¢½'),
+      STRING    ln7697:     (0x2F89C, 'M', u'Õ¥Ü'),
+      STRING    ln7698:     (0x2F89D, 'M', u'Õ┐ì'),
+      STRING    ln7699:     (0x2F89E, 'M', u'Õ┐ù'),
+      STRING    ln7700:     (0x2F89F, 'M', u'Õ┐╣'),
+      STRING    ln7701:     (0x2F8A0, 'M', u'µéü'),
+      STRING    ln7708:     (0x2F8A3, 'M', u'µéö'),
+      STRING    ln7710:     (0x2F8A5, 'M', u'µâç'),
+      STRING    ln7711:     (0x2F8A6, 'M', u'µàê'),
+      STRING    ln7712:     (0x2F8A7, 'M', u'µàî'),
+      STRING    ln7713:     (0x2F8A8, 'M', u'µàÄ'),
+      STRING    ln7714:     (0x2F8A9, 'M', u'µàî'),
+      STRING    ln7715:     (0x2F8AA, 'M', u'µà║'),
+      STRING    ln7716:     (0x2F8AB, 'M', u'µåÄ'),
+      STRING    ln7717:     (0x2F8AC, 'M', u'µå▓'),
+      STRING    ln7718:     (0x2F8AD, 'M', u'µåñ'),
+      STRING    ln7719:     (0x2F8AE, 'M', u'µå»'),
+      STRING    ln7720:     (0x2F8AF, 'M', u'µç×'),
+      STRING    ln7721:     (0x2F8B0, 'M', u'µç▓'),
+      STRING    ln7722:     (0x2F8B1, 'M', u'µçÂ'),
+      STRING    ln7723:     (0x2F8B2, 'M', u'µêÉ'),
+      STRING    ln7724:     (0x2F8B3, 'M', u'µêø'),
+      STRING    ln7725:     (0x2F8B4, 'M', u'µëØ'),
+      STRING    ln7726:     (0x2F8B5, 'M', u'µè▒'),
+      STRING    ln7727:     (0x2F8B6, 'M', u'µïö'),
+      STRING    ln7728:     (0x2F8B7, 'M', u'µìÉ'),
+      STRING    ln7730:     (0x2F8B9, 'M', u'µî¢'),
+      STRING    ln7731:     (0x2F8BA, 'M', u'µï╝'),
+      STRING    ln7732:     (0x2F8BB, 'M', u'µì¿'),
+      STRING    ln7733:     (0x2F8BC, 'M', u'µÄâ'),
+      STRING    ln7734:     (0x2F8BD, 'M', u'µÅñ'),
+      STRING    ln7736:     (0x2F8BF, 'M', u'µÉó'),
+      STRING    ln7737:     (0x2F8C0, 'M', u'µÅà'),
+      STRING    ln7738:     (0x2F8C1, 'M', u'µÄ®'),
+      STRING    ln7740:     (0x2F8C3, 'M', u'µæ®'),
+      STRING    ln7741:     (0x2F8C4, 'M', u'µæ¥'),
+      STRING    ln7742:     (0x2F8C5, 'M', u'µÆØ'),
+      STRING    ln7743:     (0x2F8C6, 'M', u'µæÀ'),
+      STRING    ln7745:     (0x2F8C8, 'M', u'µòÅ'),
+      STRING    ln7746:     (0x2F8C9, 'M', u'µò¼'),
+      STRING    ln7748:     (0x2F8CB, 'M', u'µùú'),
+      STRING    ln7749:     (0x2F8CC, 'M', u'µø©'),
+      STRING    ln7750:     (0x2F8CD, 'M', u'µÖë'),
+      STRING    ln7752:     (0x2F8CF, 'M', u'µÜæ'),
+      STRING    ln7755:     (0x2F8D2, 'M', u'ÕåÆ'),
+      STRING    ln7756:     (0x2F8D3, 'M', u'Õåò'),
+      STRING    ln7757:     (0x2F8D4, 'M', u'µ£Ç'),
+      STRING    ln7758:     (0x2F8D5, 'M', u'µÜ£'),
+      STRING    ln7759:     (0x2F8D6, 'M', u'Þé¡'),
+      STRING    ln7761:     (0x2F8D8, 'M', u'µ£ù'),
+      STRING    ln7762:     (0x2F8D9, 'M', u'µ£ø'),
+      STRING    ln7763:     (0x2F8DA, 'M', u'µ£í'),
+      STRING    ln7764:     (0x2F8DB, 'M', u'µØ×'),
+      STRING    ln7765:     (0x2F8DC, 'M', u'µØô'),
+      STRING    ln7768:     (0x2F8DF, 'M', u'µƒ║'),
+      STRING    ln7769:     (0x2F8E0, 'M', u'µ×à'),
+      STRING    ln7770:     (0x2F8E1, 'M', u'µíÆ'),
+      STRING    ln7771:     (0x2F8E2, 'M', u'µóà'),
+      STRING    ln7773:     (0x2F8E4, 'M', u'µóÄ'),
+      STRING    ln7774:     (0x2F8E5, 'M', u'µáƒ'),
+      STRING    ln7775:     (0x2F8E6, 'M', u'µñö'),
+      STRING    ln7777:     (0x2F8E8, 'M', u'µÑé'),
+      STRING    ln7778:     (0x2F8E9, 'M', u'µªú'),
+      STRING    ln7779:     (0x2F8EA, 'M', u'µº¬'),
+      STRING    ln7780:     (0x2F8EB, 'M', u'µ¬¿'),
+      STRING    ln7782:     (0x2F8ED, 'M', u'µ½ø'),
+      STRING    ln7784:     (0x2F8EF, 'M', u'µ¼í'),
+      STRING    ln7786:     (0x2F8F1, 'M', u'µ¡ö'),
+      STRING    ln7788:     (0x2F8F3, 'M', u'µ¡▓'),
+      STRING    ln7789:     (0x2F8F4, 'M', u'µ«ƒ'),
+      STRING    ln7790:     (0x2F8F5, 'M', u'µ«║'),
+      STRING    ln7791:     (0x2F8F6, 'M', u'µ«╗'),
+      STRING    ln7795:     (0x2F8FA, 'M', u'µ▒Ä'),
+      STRING    ln7797:     (0x2F8FC, 'M', u'µ▓┐'),
+      STRING    ln7798:     (0x2F8FD, 'M', u'µ│ì'),
+      STRING    ln7799:     (0x2F8FE, 'M', u'µ▒º'),
+      STRING    ln7800:     (0x2F8FF, 'M', u'µ┤û'),
+      STRING    ln7801:     (0x2F900, 'M', u'µ┤¥'),
+      STRING    ln7802:     (0x2F901, 'M', u'µÁÀ'),
+      STRING    ln7803:     (0x2F902, 'M', u'µÁü'),
+      STRING    ln7804:     (0x2F903, 'M', u'µÁ®'),
+      STRING    ln7805:     (0x2F904, 'M', u'µÁ©'),
+      STRING    ln7810:     (0x2F905, 'M', u'µÂà'),
+      STRING    ln7812:     (0x2F907, 'M', u'µ┤┤'),
+      STRING    ln7813:     (0x2F908, 'M', u'µ©»'),
+      STRING    ln7814:     (0x2F909, 'M', u'µ╣«'),
+      STRING    ln7816:     (0x2F90B, 'M', u'µ╗ï'),
+      STRING    ln7817:     (0x2F90C, 'M', u'µ╗ç'),
+      STRING    ln7819:     (0x2F90E, 'M', u'µÀ╣'),
+      STRING    ln7820:     (0x2F90F, 'M', u'µ¢«'),
+      STRING    ln7823:     (0x2F912, 'M', u'µ┐å'),
+      STRING    ln7824:     (0x2F913, 'M', u'þÇ╣'),
+      STRING    ln7825:     (0x2F914, 'M', u'þÇ×'),
+      STRING    ln7826:     (0x2F915, 'M', u'þÇø'),
+      STRING    ln7828:     (0x2F917, 'M', u'þüè'),
+      STRING    ln7829:     (0x2F918, 'M', u'þü¢'),
+      STRING    ln7830:     (0x2F919, 'M', u'þüÀ'),
+      STRING    ln7831:     (0x2F91A, 'M', u'þé¡'),
+      STRING    ln7833:     (0x2F91C, 'M', u'þàà'),
+      STRING    ln7835:     (0x2F91E, 'M', u'þå£'),
+      STRING    ln7837:     (0x2F920, 'M', u'þê¿'),
+      STRING    ln7838:     (0x2F921, 'M', u'þêÁ'),
+      STRING    ln7839:     (0x2F922, 'M', u'þëÉ'),
+      STRING    ln7841:     (0x2F924, 'M', u'þèÇ'),
+      STRING    ln7842:     (0x2F925, 'M', u'þèò'),
+      STRING    ln7845:     (0x2F928, 'M', u'þì║'),
+      STRING    ln7846:     (0x2F929, 'M', u'þÄï'),
+      STRING    ln7848:     (0x2F92B, 'M', u'þÄÑ'),
+      STRING    ln7850:     (0x2F92E, 'M', u'þæç'),
+      STRING    ln7851:     (0x2F92F, 'M', u'þæ£'),
+      STRING    ln7852:     (0x2F930, 'M', u'þæ▒'),
+      STRING    ln7853:     (0x2F931, 'M', u'þÆà'),
+      STRING    ln7854:     (0x2F932, 'M', u'þôè'),
+      STRING    ln7856:     (0x2F934, 'M', u'þöñ'),
+      STRING    ln7858:     (0x2F936, 'M', u'þö¥'),
+      STRING    ln7860:     (0x2F938, 'M', u'þò░'),
+      STRING    ln7862:     (0x2F93A, 'M', u'þÿÉ'),
+      STRING    ln7868:     (0x2F940, 'M', u'þø┤'),
+      STRING    ln7873:     (0x2F945, 'M', u'þ£×'),
+      STRING    ln7874:     (0x2F946, 'M', u'þ£ƒ'),
+      STRING    ln7875:     (0x2F948, 'M', u'þØè'),
+      STRING    ln7877:     (0x2F94A, 'M', u'þ×ï'),
+      STRING    ln7881:     (0x2F94E, 'M', u'þíÄ'),
+      STRING    ln7882:     (0x2F94F, 'M', u'þóî'),
+      STRING    ln7883:     (0x2F950, 'M', u'þúî'),
+      STRING    ln7886:     (0x2F953, 'M', u'þÑû'),
+      STRING    ln7889:     (0x2F956, 'M', u'þªÅ'),
+      STRING    ln7890:     (0x2F957, 'M', u'þº½'),
+      STRING    ln7892:     (0x2F959, 'M', u'þ®Ç'),
+      STRING    ln7893:     (0x2F95A, 'M', u'þ®è'),
+      STRING    ln7894:     (0x2F95B, 'M', u'þ®Å'),
+      STRING    ln7900:     (0x2F962, 'M', u'þ»å'),
+      STRING    ln7901:     (0x2F963, 'M', u'þ»ë'),
+      STRING    ln7904:     (0x2F966, 'M', u'þ│Æ'),
+      STRING    ln7906:     (0x2F968, 'M', u'þ│¿'),
+      STRING    ln7907:     (0x2F969, 'M', u'þ│ú'),
+      STRING    ln7908:     (0x2F96A, 'M', u'þ┤Ç'),
+      STRING    ln7914:     (0x2F96C, 'M', u'þÁú'),
+      STRING    ln7916:     (0x2F96E, 'M', u'þÀç'),
+      STRING    ln7917:     (0x2F96F, 'M', u'þ©é'),
+      STRING    ln7918:     (0x2F970, 'M', u'þ╣à'),
+      STRING    ln7924:     (0x2F976, 'M', u'þ¢║'),
+      STRING    ln7926:     (0x2F978, 'M', u'þ¥ò'),
+      STRING    ln7927:     (0x2F979, 'M', u'þ┐║'),
+      STRING    ln7928:     (0x2F97A, 'M', u'ÞÇà'),
+      STRING    ln7931:     (0x2F97D, 'M', u'Þüá'),
+      STRING    ln7933:     (0x2F97F, 'M', u'Þü░'),
+      STRING    ln7936:     (0x2F982, 'M', u'Þé▓'),
+      STRING    ln7937:     (0x2F983, 'M', u'Þäâ'),
+      STRING    ln7939:     (0x2F985, 'M', u'Þä¥'),
+      STRING    ln7940:     (0x2F986, 'M', u'Õ¬Á'),
+      STRING    ln7945:     (0x2F98B, 'M', u'Þêü'),
+      STRING    ln7946:     (0x2F98C, 'M', u'Þêä'),
+      STRING    ln7947:     (0x2F98D, 'M', u'Þ¥×'),
+      STRING    ln7949:     (0x2F98F, 'M', u'Þèæ'),
+      STRING    ln7950:     (0x2F990, 'M', u'Þèï'),
+      STRING    ln7951:     (0x2F991, 'M', u'ÞèØ'),
+      STRING    ln7952:     (0x2F992, 'M', u'Õè│'),
+      STRING    ln7953:     (0x2F993, 'M', u'Þè▒'),
+      STRING    ln7954:     (0x2F994, 'M', u'Þè│'),
+      STRING    ln7955:     (0x2F995, 'M', u'Þè¢'),
+      STRING    ln7956:     (0x2F996, 'M', u'Þïª'),
+      STRING    ln7958:     (0x2F998, 'M', u'ÞïÑ'),
+      STRING    ln7959:     (0x2F999, 'M', u'ÞîØ'),
+      STRING    ln7960:     (0x2F99A, 'M', u'Þìú'),
+      STRING    ln7961:     (0x2F99B, 'M', u'ÞÄ¡'),
+      STRING    ln7962:     (0x2F99C, 'M', u'Þîú'),
+      STRING    ln7963:     (0x2F99D, 'M', u'ÞÄ¢'),
+      STRING    ln7964:     (0x2F99E, 'M', u'ÞÅº'),
+      STRING    ln7965:     (0x2F99F, 'M', u'Þæù'),
+      STRING    ln7966:     (0x2F9A0, 'M', u'Þìô'),
+      STRING    ln7967:     (0x2F9A1, 'M', u'ÞÅè'),
+      STRING    ln7968:     (0x2F9A2, 'M', u'ÞÅî'),
+      STRING    ln7969:     (0x2F9A3, 'M', u'ÞÅ£'),
+      STRING    ln7974:     (0x2F9A8, 'M', u'Þô▒'),
+      STRING    ln7975:     (0x2F9A9, 'M', u'Þô│'),
+      STRING    ln7976:     (0x2F9AA, 'M', u'Þöû'),
+      STRING    ln7978:     (0x2F9AC, 'M', u'Þòñ'),
+      STRING    ln7985:     (0x2F9B3, 'M', u'ÞÖÉ'),
+      STRING    ln7986:     (0x2F9B4, 'M', u'ÞÖ£'),
+      STRING    ln7987:     (0x2F9B5, 'M', u'ÞÖº'),
+      STRING    ln7988:     (0x2F9B6, 'M', u'ÞÖ®'),
+      STRING    ln7989:     (0x2F9B7, 'M', u'ÞÜ®'),
+      STRING    ln7990:     (0x2F9B8, 'M', u'ÞÜê'),
+      STRING    ln7991:     (0x2F9B9, 'M', u'Þ£Ä'),
+      STRING    ln7992:     (0x2F9BA, 'M', u'Þøó'),
+      STRING    ln7993:     (0x2F9BB, 'M', u'ÞØ╣'),
+      STRING    ln7994:     (0x2F9BC, 'M', u'Þ£¿'),
+      STRING    ln7995:     (0x2F9BD, 'M', u'ÞØ½'),
+      STRING    ln7996:     (0x2F9BE, 'M', u'Þ×å'),
+      STRING    ln7998:     (0x2F9C0, 'M', u'Þƒí'),
+      STRING    ln7999:     (0x2F9C1, 'M', u'Þáü'),
+      STRING    ln8001:     (0x2F9C3, 'M', u'Þíá'),
+      STRING    ln8002:     (0x2F9C4, 'M', u'Þíú'),
+      STRING    ln8004:     (0x2F9C6, 'M', u'Þúù'),
+      STRING    ln8005:     (0x2F9C7, 'M', u'Þú×'),
+      STRING    ln8007:     (0x2F9C9, 'M', u'Þú║'),
+      STRING    ln8013:     (0x2F9CF, 'M', u'Þ¬á'),
+      STRING    ln8018:     (0x2F9D0, 'M', u'Þ½¡'),
+      STRING    ln8019:     (0x2F9D1, 'M', u'Þ«è'),
+      STRING    ln8020:     (0x2F9D2, 'M', u'Þ▒ò'),
+      STRING    ln8022:     (0x2F9D4, 'M', u'Þ▓½'),
+      STRING    ln8023:     (0x2F9D5, 'M', u'Þ│ü'),
+      STRING    ln8024:     (0x2F9D6, 'M', u'Þ┤ø'),
+      STRING    ln8025:     (0x2F9D7, 'M', u'ÞÁÀ'),
+      STRING    ln8028:     (0x2F9DA, 'M', u'ÞÀï'),
+      STRING    ln8029:     (0x2F9DB, 'M', u'ÞÂ╝'),
+      STRING    ln8030:     (0x2F9DC, 'M', u'ÞÀ░'),
+      STRING    ln8032:     (0x2F9DE, 'M', u'Þ╗ö'),
+      STRING    ln8033:     (0x2F9DF, 'M', u'Þ╝©'),
+      STRING    ln8036:     (0x2F9E2, 'M', u'Úéö'),
+      STRING    ln8037:     (0x2F9E3, 'M', u'Úâ▒'),
+      STRING    ln8038:     (0x2F9E4, 'M', u'Úäæ'),
+      STRING    ln8040:     (0x2F9E6, 'M', u'Úäø'),
+      STRING    ln8041:     (0x2F9E7, 'M', u'Úê©'),
+      STRING    ln8042:     (0x2F9E8, 'M', u'Úïù'),
+      STRING    ln8043:     (0x2F9E9, 'M', u'Úïÿ'),
+      STRING    ln8044:     (0x2F9EA, 'M', u'Úë╝'),
+      STRING    ln8045:     (0x2F9EB, 'M', u'ÚÅ╣'),
+      STRING    ln8046:     (0x2F9EC, 'M', u'ÚÉò'),
+      STRING    ln8048:     (0x2F9EE, 'M', u'Úûï'),
+      STRING    ln8050:     (0x2F9F0, 'M', u'ÚûÀ'),
+      STRING    ln8053:     (0x2F9F3, 'M', u'Úøâ'),
+      STRING    ln8054:     (0x2F9F4, 'M', u'ÕÂ▓'),
+      STRING    ln8055:     (0x2F9F5, 'M', u'Ú£ú'),
+      STRING    ln8060:     (0x2F9FA, 'M', u'Úƒá'),
+      STRING    ln8064:     (0x2F9FE, 'M', u'Úáï'),
+      STRING    ln8065:     (0x2FA00, 'M', u'Úá®'),
+      STRING    ln8067:     (0x2FA02, 'M', u'Úúó'),
+      STRING    ln8069:     (0x2FA04, 'M', u'Úñ®'),
+      STRING    ln8070:     (0x2FA05, 'M', u'Úªº'),
+      STRING    ln8071:     (0x2FA06, 'M', u'Úºé'),
+      STRING    ln8072:     (0x2FA07, 'M', u'Úº¥'),
+      STRING    ln8075:     (0x2FA0A, 'M', u'Ú¼Æ'),
+      STRING    ln8076:     (0x2FA0B, 'M', u'Ú▒Ç'),
+      STRING    ln8077:     (0x2FA0C, 'M', u'Ú│¢'),
+      STRING    ln8080:     (0x2FA0F, 'M', u'ÚÁº'),
+      STRING    ln8086:     (0x2FA15, 'M', u'Ú║╗'),
+      STRING    ln8088:     (0x2FA17, 'M', u'Ú╗╣'),
+      STRING    ln8089:     (0x2FA18, 'M', u'Ú╗¥'),
+      STRING    ln8090:     (0x2FA19, 'M', u'Ú╝à'),
+      STRING    ln8091:     (0x2FA1A, 'M', u'Ú╝Å'),
+      STRING    ln8092:     (0x2FA1B, 'M', u'Ú╝û'),
+      STRING    ln8093:     (0x2FA1C, 'M', u'Ú╝╗'),
+
+[PY]  07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\image_license.py
+      hits: string=1
+      STRING    ln  29: image = cv2.imread("ÞÁúB11D33.png")
+
+[PY]  07.AI_Visual_Recognition\mediapipe\16.Finger_control\FingerCtrl_USB.py
+      hits: comment=1
+      COMMENT   ln 122:         # Þ░âÞèéÕ»╣µ»öÕ║ª
+
+[PY]  08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\nets\yolo4_tiny.py
+      hits: comment=1
+      COMMENT   ln  38: #   þë╣Õ¥üÕ▒é->µ£ÇÕÉÄþÜäÞ¥ôÕç║
+
+[PY]  09.AI_Big_Model\AI_CarAgent\Car_agent_Online.py
+      hits: string=2
+      STRING    ln  48:     if "µ£ëÚ£ÇÞªüÕåìµë¥µêæÕûö" not in assistant_output:
+      STRING    ln  72:             if "µ£ëÚ£ÇÞªüÕåìµë¥µêæÕûö" in assistant_output: # The response will be refreshed before the next question
+
+[PY]  09.AI_Big_Model\AI_CarAgent\Car_tongyi_tts.py
+      hits: string=1
+      STRING    ln  25: def tonyi_tts(strtts="õ╗èÕñ®Õñ®µ░öµÇÄõ╣êµáÀ´╝ƒ"):
+
+[PY]  09.AI_Big_Model\AI_CarAgent_en\Car_agent_Image.py
+      hits: string=1
+      STRING    ln   4: AGENT_SYS_PROMPT = '''
+
+[PY]  09.AI_Big_Model\Car_Choreography\Car_agent_en.py
+      hits: string=1
+      STRING    ln   4: AGENT_SYS_PROMPT = '''
+
+[PY]  09.AI_Big_Model\Car_Choreography\Car_Online_API.py
+      hits: string=1
+      STRING    ln  39: def QwenVL_api_action(PROMPT='Õ░ÅÞ¢ªµÖ║Þâ¢õ¢ô'):
+
+[PY]  09.AI_Big_Model\Car_Choreography\Car_tongyi_tts.py
+      hits: string=1
+      STRING    ln  25: def tonyi_tts(strtts="õ╗èÕñ®Õñ®µ░öµÇÄõ╣êµáÀ´╝ƒ"):
+
+[PY]  09.AI_Big_Model\Image_create\creat_img_tongyi.py
+      hits: string=1
+      STRING    ln  19: def tongyi_image_creat(prompt = "õ©ÇÚù┤µ£ëþØÇþ▓¥Þç┤þ¬ùµêÀþÜäÞè▒Õ║ù´╝îµ╝éõ║«þÜäµ£¿Þ┤¿Úù¿´╝îµæåµö¥þØÇÞè▒µ£Á"):
+
+[PY]  10.Basic_voice_control\1.Speech_contorl_sport\speech_bash_control.py
+      hits: comment=1
+      COMMENT   ln  65:             if num <= 3 and num > 0:#Õü£Þ¢ª
+
+[PY]  10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py
+      hits: comment=1
+      COMMENT   ln  33:                     # ÚóØÕñûÕî║ÕêåÚ½ÿÚÑ▒ÕÆîÕ║ªþ╗┐Þë▓
+
+[PY]  10.Basic_voice_control\5.Speech_Track_color_Face\HSV_Config_Two.py
+      hits: comment=4
+      COMMENT   ln  61:             # Þ«íþ«ùÞ¢«Õ╗ôþÜä?þº»
+      COMMENT   ln  63:             # ?þº»?õ║Ä10000
+      COMMENT   ln  65:                 # þ╗ÿÕêÂõ©¡?
+      COMMENT   ln  69:                 # ÞÄÀÕÅûþøÆ?ÚíÂþé╣
+
+[NB]  03.Basic_car_course\1.Buzzer driver.ipynb
+      hits: comment=1
+      COMMENT   cell[5] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  03.Basic_car_course\2.Read the key value.ipynb
+      hits: comment=4
+      COMMENT   cell[3] ln 10:             # ÕÅ¬µ£ëÕ¢ôµîëÚö«õ╗Äµ£¬µîëõ©ïÕÅÿõ©║µîëõ©ïµùÂµëìµëôÕì░
+      COMMENT   cell[3] ln 29:             # õ©║Úü┐ÕàìÞ¥ôÕç║Þ┐çÕ┐½´╝îÕÅ»õ╗ÑµÀ╗Õèáþƒ¡µÜéÕ╗ÂÞ┐ƒ
+      COMMENT   cell[3] ln 31:             time.sleep(0.05)  # µ»Å0.05þºÆÞ»╗ÕÅûõ©Çµ¼íµò░µì«
+      COMMENT   cell[4] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  03.Basic_car_course\3.RGB Light bar test.ipynb
+      hits: comment=22
+      COMMENT   cell[4] ln  2: current_color = 0  # Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò
+      COMMENT   cell[6] ln  1: # µîëÚÆ«õ║ïõ╗ÂÕñäþÉå´╝îµîëõ©ïõ©ìÕÉîµîëÚÆ«µÿ¥þñ║õ©ìÕÉîÚó£Þë▓
+      COMMENT   cell[6] ln  7:         bot.Ctrl_WQ2812_ALL(1,0)#þ║óÞë▓
+      COMMENT   cell[6] ln  9:         bot.Ctrl_WQ2812_ALL(1,1)#þ╗┐Þë▓
+      COMMENT   cell[6] ln 11:         bot.Ctrl_WQ2812_ALL(1,2)#ÞôØÞë▓
+      COMMENT   cell[6] ln 13:         bot.Ctrl_WQ2812_ALL(1,3)#Ú╗äÞë▓
+      COMMENT   cell[6] ln 15:         bot.Ctrl_WQ2812_ALL(1,4)#þ┤½Þë▓
+      COMMENT   cell[6] ln 17:         bot.Ctrl_WQ2812_ALL(1,5)#ÚØÆÞë▓
+      COMMENT   cell[6] ln 19:         bot.Ctrl_WQ2812_ALL(1,6)#þÖ¢Þë▓
+      COMMENT   cell[6] ln 25: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ║óÞë▓
+      COMMENT   cell[6] ln 30: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ╗┐Þë▓
+      COMMENT   cell[6] ln 35: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║ÞôØÞë▓
+      COMMENT   cell[6] ln 40: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║Ú╗äÞë▓
+      COMMENT   cell[6] ln 45: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ┤½Þë▓
+      COMMENT   cell[6] ln 50: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║ÚØÆÞë▓
+      COMMENT   cell[6] ln 55: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þÖ¢Þë▓
+      COMMENT   cell[6] ln 60: # ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝ÜÕà│Úù¡µÿ¥þñ║
+      COMMENT   cell[9] ln  7: # ÕñäþÉåõ©ïµïëÞÅ£ÕìòÚÇëµï®þÜäÕåàÕ«╣´╝îÕ╣ÂµëºÞíîþø©Õ║öþÜäþë╣µòêÒÇé
+      COMMENT   cell[10] ln  2: #ÕÅéµò░2´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║5,þü»µòêµîüþ╗¡µùÂÚù┤
+      COMMENT   cell[10] ln  3: #ÕÅéµò░3´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║0.01, þü»µòêµ×£ÚÇƒÕ║ª
+      COMMENT   cell[10] ln  4: #ÕÅéµò░4´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║0, 0þ║ó 1þ╗┐ 2ÞôØ 3Ú╗ä 4þ┤½ 5ÚØÆ 6þÖ¢
+      COMMENT   cell[12] ln  1: del bot                #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  03.Basic_car_course\4.Servo control.ipynb
+      hits: markdown=1, comment=1
+      MARKDOWN  cell[3] ln  1: @ÞêÁµ£║Õìòþï¼µÄºÕêÂ
+      COMMENT   cell[5] ln  4: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  04.Car_motion_control\1.The car moves forward and backward.ipynb
+      hits: comment=1
+      COMMENT   cell[3] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  04.Car_motion_control\2.The car moves diagonally.ipynb
+      hits: comment=1
+      COMMENT   cell[3] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  04.Car_motion_control\3.Translational motion of the car.ipynb
+      hits: comment=1
+      COMMENT   cell[3] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  04.Car_motion_control\4.Rotational motion of the car.ipynb
+      hits: comment=1
+      COMMENT   cell[3] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  04.Car_motion_control\5.Car patrol.ipynb
+      hits: comment=1
+      COMMENT   cell[3] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb
+      hits: comment=14
+      COMMENT   cell[1] ln 13: # þ║óÕñûÚö«ÕÇ╝Õ»╣Õ║öþÜäþ║óÕñûµò░µì«
+      COMMENT   cell[1] ln 37: # ÞÄÀÕÅûþ║óÕñûÕÇ╝
+      COMMENT   cell[1] ln 46: # µÄºÕêÂÞ£éÚ©úÕÖ¿
+      COMMENT   cell[1] ln 47: buzzer_flag = False # Þ£éÚ©úÕÖ¿µáçÕ┐ùõ¢ì
+      COMMENT   cell[1] ln 56: colors = [0, 1, 2, 3, 4, 5, 6, 7]  # þ║óÞë▓ÒÇüþ╗┐Þë▓ÒÇüÞôØÞë▓ÒÇüÚ╗äÞë▓ÒÇüþ┤½Þë▓ÒÇüÚØÆÞë▓ÒÇüþÖ¢Þë▓ÒÇüÕà│Úù¡
+      COMMENT   cell[1] ln 57: current_color = 0  # Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò
+      COMMENT   cell[1] ln 76: # þ║óÕñûÚüÑµÄºÕ░ÅÞ¢ª
+      COMMENT   cell[1] ln 96:     if(ir_value!=value_temp):#þƒ¡µîë
+      COMMENT   cell[1] ln104:             buzzer_flag = not buzzer_flag  # Þ«¥þ¢«µáçÕ┐ùõ¢ì
+      COMMENT   cell[1] ln116:             # ÕñäþÉåµò░Õ¡ùÚö«
+      COMMENT   cell[1] ln126: # õ©╗Õ¥¬þÄ»
+      COMMENT   cell[1] ln129:         # µëôÕ╝Çþ║óÕñûÚüÑµÄºµÄÑµöÂ
+      COMMENT   cell[1] ln144:         # µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║
+      COMMENT   cell[2] ln  1: # µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\01_TF_Const_Var.ipynb
+      hits: comment=1, string=1
+      COMMENT   cell[0] ln  3: #Õƒ║þíÇµò░µì«þ▒╗Õ×ï Þ┐Éþ«ùþ¼ª µÁüþ¿ï Õ¡ùÕà© µò░þ╗ä
+      STRING    cell[0] ln 11: '''
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb
+      hits: comment=3
+      COMMENT   cell[1] ln 13: print(data4.shape)# þ╗┤Õ║ª
+      COMMENT   cell[1] ln 15:     print(sess.run(data4)) #µëôÕì░µò┤õ¢ô
+      COMMENT   cell[1] ln 16:     print(sess.run(data4[0]))# µëôÕì░µƒÉõ©ÇÞíî
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\04_TF_Mat_Fund_2.ipynb
+      hits: comment=1
+      COMMENT   cell[0] ln 16:     print(sess.run(matAdd))#1Þíî2Õêù
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_Nonlin_Pred.ipynb
+      hits: comment=2
+      COMMENT   cell[0] ln 48:     #ÕÅÿÚçÅÕêØÕºïÕîû
+      COMMENT   cell[0] ln 53:     #ÞÄÀÕ¥ùÚóäµÁïÕÇ╝
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb
+      hits: comment=5
+      COMMENT   cell[0] ln  8: #þ╗┤Õ║ª
+      COMMENT   cell[0] ln 12: # µö╣µƒÑ
+      COMMENT   cell[0] ln 16: # Õƒ║µ£¼Þ┐Éþ«ù
+      COMMENT   cell[0] ln 18: print(data3*2)#Õ»╣Õ║öþø©õ╣ÿ
+      COMMENT   cell[0] ln 21: # þƒ®ÚÿÁ+*
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\07_TF_Matplotlib.ipynb
+      hits: comment=1
+      COMMENT   cell[0] ln  7: # µèÿþ║┐ ÚÑ╝þèÂ µƒ▒þèÂ
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price.ipynb
+      hits: comment=1
+      COMMENT   cell[0] ln 13:     # 1 µƒ▒þèÂÕø¥
+
+[NB]  06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price_2.ipynb
+      hits: comment=2
+      COMMENT   cell[0] ln 14:     # 1 µƒ▒þèÂÕø¥
+      COMMENT   cell[0] ln 40: layer1 = tf.nn.relu(wb1) # µ┐ÇÕè▒Õç¢µò░
+
+[NB]  06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\07_Perspective_Transformation.ipynb
+      hits: comment=1
+      COMMENT   cell[1] ln 13: #þ╗äÕÉê
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb
+      hits: comment=2
+      COMMENT   cell[1] ln  2: #µ│¿µäÅ´╝Üµ£ëµùÂþ¼¼õ©Çµ¼íÞ┐ÉÞíîÕø¥þëçõ©ìõ╝Üµÿ¥þñ║Õç║µØÑ´╝îþ¼¼õ║îµ¼íµëìõ╝Üµÿ¥þñ║Õç║µØÑ
+      COMMENT   cell[2] ln  2: #µ│¿µäÅ´╝Üµ£ëµùÂþ¼¼õ©Çµ¼íÞ┐ÉÞíîÕø¥þëçõ©ìõ╝Üµÿ¥þñ║Õç║µØÑ´╝îþ¼¼õ║îµ¼íµëìõ╝Üµÿ¥þñ║Õç║µØÑ
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb
+      hits: comment=6
+      COMMENT   cell[1] ln  1: #0-255 255-Õ¢ôÕëì
+      COMMENT   cell[1] ln 18: #ÕÄƒÕºïÕø¥ÕâÅ
+      COMMENT   cell[1] ln 22: #ÕÅìÞ¢¼Õø¥ÕâÅ
+      COMMENT   cell[2] ln  2: #0-255 255-Õ¢ôÕëì
+      COMMENT   cell[2] ln 16: #ÕÄƒÕºïÕø¥ÕâÅ
+      COMMENT   cell[2] ln 20: #ÕÅìÞ¢¼Õø¥ÕâÅ
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\02_Mosaic_Effect.ipynb
+      hits: comment=2
+      COMMENT   cell[2] ln  1: #ÕÄƒÕºïÕø¥ÕâÅ
+      COMMENT   cell[3] ln  1: #Ú®¼ÞÁøÕàïÕø¥ÕâÅ
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\03_Frosted_Glass_Effect.ipynb
+      hits: markdown=2
+      MARKDOWN  cell[2] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ
+      MARKDOWN  cell[4] ln  1: # µ»øþÄ╗þÆâÕø¥ÕâÅ
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\04_Image_Blending.ipynb
+      hits: markdown=3
+      MARKDOWN  cell[2] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ0
+      MARKDOWN  cell[4] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ1
+      MARKDOWN  cell[6] ln  1: # Þ×ìÕÉêÕÉÄÕø¥ÕâÅ
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\05_Raised_Etching_Effect.ipynb
+      hits: markdown=2
+      MARKDOWN  cell[2] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ
+      MARKDOWN  cell[4] ln  1: # µÁ«Úøòµòêµ×£
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\06_Color_Style_Adjustment.ipynb
+      hits: markdown=2
+      MARKDOWN  cell[2] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ
+      MARKDOWN  cell[4] ln  1: # Úó£Þë▓ÚúÄµá╝
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\07_Oil_Painting_Effect.ipynb
+      hits: markdown=2, comment=1
+      MARKDOWN  cell[2] ln  1: # ÕÄƒÕºïÕø¥ÕâÅ
+      MARKDOWN  cell[4] ln  1: # µ▓╣þö╗þë╣µòê
+      COMMENT   cell[1] ln 29:         # þ«ÇÕîû ÕØçÕÇ╝
+
+[NB]  06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\08_Image_Drawing_Process.ipynb
+      hits: markdown=2
+      MARKDOWN  cell[1] ln  1: # Õø¥þëçþ╗ÿÕêÂ
+      MARKDOWN  cell[3] ln  1: # µÿ¥þñ║
+
+[NB]  06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb
+      hits: string=1
+      STRING    cell[5] ln  4: """
+
+[NB]  06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb
+      hits: comment=10, string=1
+      COMMENT   cell[2] ln 17: # *************** µ×äÕ╗║ÕñÜÕ▒éÕìÀþº»þ¢æþ╗£ *************** #
+      COMMENT   cell[2] ln 20: # µØâÚçìÒÇüÕüÅþ¢«ÒÇüÕìÀþº»ÕÅèµ▒áÕîûµôìõ¢£ÕêØÕºïÕîû,õ╗ÑÚü┐ÕàìÕ£¿Õ╗║þ½ïµ¿íÕ×ïþÜäµùÂÕÇÖÕÅìÕñìÕüÜÕêØÕºïÕîûµôìõ¢£
+      COMMENT   cell[2] ln 87: # *************** Þ«¡þ╗âÕÆîÞ»äõ╝░µ¿íÕ×ï *************** #
+      COMMENT   cell[2] ln 90: # õ©║Þ«¡þ╗âÞ┐çþ¿ïµîçÕ«Üµ£ÇÕ░ÅÕîûÞ»»ÕÀ«þö¿þÜäµìƒÕñ▒Õç¢µò░´╝îÕì│þø«µáçþ▒╗Õê½ÕÆîÚóäµÁïþ▒╗Õê½õ╣ïÚù┤þÜäõ║ñÕÅëþåÁ
+      COMMENT   cell[2] ln 94: # õ¢┐þö¿ÕÅìÕÉæõ╝áµÆ¡´╝îÕê®þö¿õ╝ÿÕîûÕÖ¿õ¢┐µìƒÕñ▒Õç¢µò░µ£ÇÕ░ÅÕîû
+      COMMENT   cell[2] ln 98: # µúÇµÁïµêæõ╗¼þÜäÚóäµÁïµÿ»ÕÉªþ£ƒÕ«×µáçþ¡¥Õî╣Úàì(þ┤óÕ╝òõ¢ìþ¢«õ©ÇµáÀÞí¿þñ║Õî╣Úàì)
+      COMMENT   cell[2] ln112: # *************** Õ╝ÇÕºïÞ«¡þ╗âµ¿íÕ×ï *************** #
+      COMMENT   cell[6] ln 18: # *************** µ×äÕ╗║ÕñÜÕ▒éÕìÀþº»þ¢æþ╗£ *************** #
+      COMMENT   cell[6] ln 59: # Þ¥ôÕç║Õ▒é Þ¥ôÕç║Õ▒é
+      COMMENT   cell[6] ln 65: # *************** Õ╝ÇÕºïÞ»åÕê½ *************** #
+      STRING    cell[4] ln  1: '''
+
+[NB]  06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb
+      hits: comment=1
+      COMMENT   cell[2] ln 27: # µëÇµ£ëµò░þ╗äµêÉÕæÿÚâ¢Õ┐àÚí╗µÿ»ÕÉîõ©Çþºìþ▒╗Õ×ï´╝îÕ£¿ÕêøÕ╗║µò░þ╗äµùÂÕ░▒ÕÀ▓þ╗ÅÞºäÕ«Ü
+
+[NB]  06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb
+      hits: string=1
+      STRING    cell[2] ln 78: '''
+
+[NB]  07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb
+      hits: comment=1
+      COMMENT   cell[5] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb
+      hits: comment=1
+      COMMENT   cell[27] ln  3: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb
+      hits: comment=20
+      COMMENT   cell[6] ln  1: # Úó£Þë▓Õê░þü»þÅáÚó£Þë▓þ╝ûÕÅÀþÜäµÿáÕ░ä
+      COMMENT   cell[6] ln  9:     # ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+      COMMENT   cell[6] ln 13:     # ÕêåÚàìþü»þÅá
+      COMMENT   cell[6] ln 14:     for i in range(1, 6):  # Õëì 5 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 16:     for i in range(6, 11):  # ÕÉÄ 5 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 20:     # ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+      COMMENT   cell[6] ln 25:     # ÕêåÚàìþü»þÅá
+      COMMENT   cell[6] ln 26:     for i in range(1, 4):  # Õëì 3 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 28:     for i in range(4, 8):  # õ©¡ 4 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 30:     for i in range(8, 11):  # ÕÉÄ 3 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 34:     # ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+      COMMENT   cell[6] ln 40:     # ÕêåÚàìþü»þÅá
+      COMMENT   cell[6] ln 41:     for i in range(1, 4):  # Õëì 3 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 43:     for i in range(4, 6):  # ÕÉÄ 2 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 45:     for i in range(6, 8):  # ÕÉÄ 2 õ©¬þü»þÅá
+      COMMENT   cell[6] ln 47:     for i in range(9, 11):  # ÕÉÄ 3 õ©¬þü»þÅá
+      COMMENT   cell[9] ln  2:     detected_colors = []  # þö¿õ║ÄÕ¡ÿÕé¿µúÇµÁïÕê░þÜäÚó£Þë▓ÕÉìþº░
+      COMMENT   cell[9] ln 14:         # Õªéµ×£ÕêùÞí¿õ©¡µ£ë4õ©¬Õàâþ┤á
+      COMMENT   cell[9] ln 40:         # µúÇµƒÑµÿ»ÕÉªµ£ëÞÂ│ÕñƒþÜäÚó£Þë▓µíåÞó½µúÇµÁïÕê░
+      COMMENT   cell[12] ln  2: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb
+      hits: markdown=1, comment=5
+      MARKDOWN  cell[1] ln  1: # ÚØ×µ×üÕñºÕÇ╝µèæÕêÂÕ║öþö¿(Õ©ºþÄçµ£ëµëÇÚÖìõ¢Ä)
+      COMMENT   cell[9] ln 30:             # Õ║öþö¿ÚØ×µ×üÕñºÕÇ╝µèæÕêÂ
+      COMMENT   cell[9] ln 34:                 max_output_size=100,  # µá╣µì«Ú£ÇÞªüÞ«¥þ¢«µ£ÇÕñºÞ¥ôÕç║µò░ÚçÅ
+      COMMENT   cell[9] ln 35:                 iou_threshold=0.7)  # Þ░âµò┤ÚçìÕÅáÚÿêÕÇ╝
+      COMMENT   cell[9] ln 42:             # Õ£¿õ╝ÜÞ»Øõ©¡Þ┐ÉÞíîÞ┐çµ╗ñµôìõ¢£
+      COMMENT   cell[9] ln 49:             # ÕÅ»ÞºåÕîû
+
+[NB]  07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb
+      hits: comment=2
+      COMMENT   cell[6] ln 32:             cv2.rectangle(frame, (face_x, face_y), (face_x+face_w, face_y+face_h), (0,255,0), 2)   #þ╗┐Þë▓þ║┐µíåµíåÕç║µúÇµÁïÕê░þÜäõ║║Þä©
+      COMMENT   cell[6] ln 36:             cv2.rectangle(frame, (eye_x,eye_y), (eye_x+eye_w, eye_y+eye_h), (255,0,0), 2)    #ÞôØÞë▓þ║┐µíåµíåÕç║µúÇµÁïÕê░þÜäµê┤þ£╝Úò£þÜäþ£╝þØø
+
+[NB]  07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb
+      hits: comment=2, string=1
+      COMMENT   cell[3] ln 20:         # µëºÞíîÞ»åÕê½þ«ùµ│ò
+      COMMENT   cell[3] ln 22:         # Þ«íþ«ùÕ©ºþÄç
+      STRING    cell[3] ln 41:             oled.add_cnline('carcher : þ▓ñB',1)
+
+[NB]  07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb
+      hits: string=1
+      STRING    cell[2] ln 32: image = cv2.imread("µ▓¬AE97033.png")
+
+[NB]  07.AI_Visual_Recognition\mediapipe\12.Face_detection\12_Face_detection.ipynb
+      hits: comment=1
+      COMMENT   cell[7] ln  1: #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  07.AI_Visual_Recognition\mediapipe\13.Face_effects\13_Face_effects.ipynb
+      hits: comment=1
+      COMMENT   cell[7] ln  2: capture.release()             #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+
+[NB]  08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb
+      hits: comment=7
+      COMMENT   cell[8] ln  6: # Õ»╣Õ║öµÄºÕêÂÞºÆÕ║ª 0~180┬░, 1500õ©║Õ▒àõ©¡þèÂµÇü
+      COMMENT   cell[16] ln 54:                         # 1500õ©║Õ▒àõ©¡þèÂµÇüµùÂÞêÁµ£║þÜäµÄºÕêÂõ┐íÕÅÀÕÇ╝,µ¡ñÕñäõ¢£õ©║þº╗Õè¿þÜäÕƒ║ÕçåÕÇ╝
+      COMMENT   cell[16] ln 59:                         # Þ«íþ«ùþ╗ôµØƒÕÉÄ´╝îÕ░å500~2500þÜäÕî║Úù┤µÿáÕ░äÕê░0~180þÜäÕî║Úù┤
+      COMMENT   cell[16] ln 79:                         # Õ»╣Õ║öþÜäµÄºÕêÂõ┐íÕÅÀÞîâÕø┤õ©║ 0~1600, Õì│õ©¡Õ┐âþé╣õ©║800
+      COMMENT   cell[18] ln 56:                         # 1500õ©║Õ▒àõ©¡þèÂµÇüµùÂÞêÁµ£║þÜäµÄºÕêÂõ┐íÕÅÀÕÇ╝,µ¡ñÕñäõ¢£õ©║þº╗Õè¿þÜäÕƒ║ÕçåÕÇ╝
+      COMMENT   cell[18] ln 61:                         # Þ«íþ«ùþ╗ôµØƒÕÉÄ´╝îÕ░å500~2500þÜäÕî║Úù┤µÿáÕ░äÕê░0~180þÜäÕî║Úù┤
+      COMMENT   cell[18] ln 82:                         # Õ»╣Õ║öþÜäµÄºÕêÂõ┐íÕÅÀÞîâÕø┤õ©║ 0~1700, Õì│õ©¡Õ┐âþé╣õ©║850
+
+[NB]  08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb
+      hits: comment=1
+      COMMENT   cell[10] ln103:         bot.Ctrl_WQ2812_ALL(1,2)#ÞôØÞë▓
+
+[NB]  08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb
+      hits: markdown=1, comment=1
+      MARKDOWN  cell[5] ln  1: # Õ«Üõ╣ëÞ»åÕê½Þ┐ÉÕè¿Õç¢µò░
+      COMMENT   cell[8] ln 11:         # þö╗Õç║µØÑ´╝îÕ░▒Ú£ÇÞªüÕàêÕ░åÕ«âÞ¢¼µìóµêÉÕ¡ùþ¼ªõ©▓
+
+[NB]  08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb
+      hits: comment=3
+      COMMENT   cell[16] ln 34:             # µëôÕì░µûçµ£¼Õê░Õø¥ÕâÅ
+      COMMENT   cell[16] ln 38:             color = (255, 0, 0)  # þÖ¢Þë▓
+      COMMENT   cell[16] ln 40:             text_position = (10, 60)  # µûçµ£¼õ¢ìþ¢«
+
+[NB]  08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb
+      hits: comment=4
+      COMMENT   cell[11] ln  1: #Õ¢Æõ©ÇÕîûÕø¥+ÕÀªþ║┐´╝êµÀíþ╗┐Þë▓´╝ë Õø¥ÕâÅõ©¡þ║┐´╝êþ┤½Þë▓´╝ëÕ«×ÚÖàõ©¡þ║┐´╝êÞôØÞë▓´╝ë ÕÅ│þ║┐´╝êþ╗┐Þë▓´╝ë
+      COMMENT   cell[15] ln 29:         #þö╗ÞôØÞë▓þÜäþƒ®Õ¢óµíå´╝îÚççÚøåµò░µì«þÜäµùÂÕÇÖÚççÚøåþÜäÕ░▒µÿ»Õ¢ôÕëìÞôØÞë▓þƒ®Õ¢óµíåõ©¡þÜäµò░µì«
+      COMMENT   cell[15] ln 34:         # ÚíÂþé╣õ©¬µò░´╝Ü4´╝îþƒ®ÚÿÁÕÅÿµêÉ4*1*2þ╗┤
+      COMMENT   cell[15] ln 54:         histogram = np.sum(dst_binaryzation[dst_binaryzation.shape[0]//2:, :], axis=0)  #µêæõ╗¼Þ┐ÖÚçîµÿ»õ©Çþ╗┤µò░þ╗ä
+
+[NB]  08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb
+      hits: comment=3
+      COMMENT   cell[4] ln  3: # ÚÇÇÕç║
+      COMMENT   cell[6] ln  7:         # Õ¢ôµæäÕâÅÕñ┤µ¡úÕ©©µëôÕ╝ÇþÜäµâàÕåÁõ©ïÕ¥¬þÄ»µëºÞíî
+      COMMENT   cell[7] ln  2: # Þ»ÀÕ░åþº»µ£¿ÕØùµ¡úµö¥Õ£¿õ©¡Õ┐â
+
+[NB]  08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb
+      hits: markdown=1
+      MARKDOWN  cell[7] ln  1: # Õ«Üõ╣ëÕø¥ÕâÅÞ»åÕê½þ║┐þ¿ï
+
+[NB]  08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb
+      hits: comment=1, string=14
+      COMMENT   cell[10] ln244:                     rotate_right(int(speed)) #ÕÅ│Þ¢¼
+      STRING    cell[10] ln 36:                 '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+      STRING    cell[10] ln 39:                 '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+      STRING    cell[10] ln 58:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln 64:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln 73:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln 79:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln112:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln126:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln135:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln149:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª´╝îÕ╗ÂµùÂ-----
+      STRING    cell[10] ln197:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+      STRING    cell[10] ln200:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+      STRING    cell[10] ln249:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+      STRING    cell[10] ln252:                         '''-----µá╣µì«Õ«×ÚÖàµâàÕåÁÞ░âµò┤ÚÇƒÕ║ª-----
+
+[NB]  08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb
+      hits: comment=1
+      COMMENT   cell[12] ln  9:                 # Þ¢¼ÕÉæµÄºÕêÂÚâ¿Õêå
+
+======================================================================
+SCANNED   914 .py files  +  94 .ipynb files
+FILES WITH CHINESE : 64
+
+LINES BY CATEGORY:
+  comment  (# comments)        :   148
+  string   (string literals)   :  1287
+  markdown (notebook doc cells):    17
+  other    (identifiers, etc.) :     0
+  TOTAL                        :  1452
+======================================================================

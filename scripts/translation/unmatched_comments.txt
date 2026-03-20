@@ -1,0 +1,1075 @@
+﻿SKIP (indentation error) 07.AI_Visual_Recognition\02.Color_Recog\HSV_Config.py: unindent does not match any outer indentation level (<string>, line 68)
+WOULD_UPDATE	09.AI_Big_Model\AI_CarAgent\Car_tongyi_speak_iat.py	1
+WOULD_UPDATE	09.AI_Big_Model\Car_Choreography\Car_tongyi_speak_iat.py	1
+WOULD_UPDATE	09.AI_Big_Model\Free_QA\tongyi_speak_iat.py	1
+WOULD_UPDATE	09.AI_Big_Model\Image_create\tongyi_speak_iat.py	1
+WOULD_UPDATE	09.AI_Big_Model\SceneDescription\tongyi_speak_iat.py	1
+WOULD_UPDATE	09.AI_Big_Model\VideoDescription\tongyi_speak_iat.py	1
+SUMMARY	files=6	replacements=6	mode=report
+UNMATCHED
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\camera_license.py:9	# image = cv2.imread("µ▓¬AE97033.png")
+07.AI_Visual_Recognition\mediapipe\16.Finger_control\FingerCtrl_USB.py:110	# Þ┐øÞíîÚÿêÕÇ╝õ║îÕÇ╝Õîûµôìõ¢£´╝îÕñºõ║ÄÚÿêÕÇ╝valueþÜä´╝îõ¢┐þö¿255Þí¿þñ║´╝îÕ░Åõ║ÄÚÿêÕÇ╝valueþÜä´╝îõ¢┐þö¿0Þí¿þñ║
+07.AI_Visual_Recognition\mediapipe\16.Finger_control\FingerCtrl_USB.py:114	# Þ┐øÞíîÚ½ÿµû»µ╗ñµ│ó,(21, 21)Þí¿þñ║Ú½ÿµû»þƒ®ÚÿÁþÜäÚò┐õ©ÄÕ«¢Úâ¢µÿ»21´╝îµáçÕçåÕÀ«ÕÅûvalue
+07.AI_Visual_Recognition\mediapipe\16.Finger_control\FingerCtrl_USB.py:117	# Þë▓Õ¢®þ®║Úù┤þÜäÞ¢¼Õîû,HSVÞ¢¼µìóõ©║BGR
+07.AI_Visual_Recognition\mediapipe\16.Finger_control\FingerCtrl_USB.py:122	# Þ░âÞèéÕ»╣µ»öÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\nets\yolo4_tiny.py:38	#   þë╣Õ¥üÕ▒é->µ£ÇÕÉÄþÜäÞ¥ôÕç║
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\models\common.py:814	# Þ┐ÖÚçîõ¢┐þö¿Þ¢╗ÚçÅÕîûþÜäC3 Blockµ¿íÕØù,õ¢┐þö¿addµôìõ¢£µø┐µìócat
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:398	#Þ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿Õ£░ÕØÇ ,µ¡ñÕÇ╝ÕÅ¬µ£ë1õ¢ì
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:408	# Þ»╗ÕÅûÞÂàÕú░õ╝áµäƒÕÖ¿Õ£░ÕØÇ,µ¡ñÕÇ╝ÕÅ¬µ£ë2õ¢ì
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:417	#Þ»╗ÕÅûþ║óÕñûÚüÑµÄºþÜäÕÇ╝
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:425	#Þ£éÚ©úÕÖ¿µÁïÞ»ò
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:432	#þöÁµ£║µÁïÞ»ò
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:433	# car.Ctrl_Car(0,0,150) #L1þöÁµ£║ Move forward 150ÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:434	# car.Ctrl_Car(1,0,150) #L2þöÁµ£║ Move forward 150ÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:435	# car.Ctrl_Car(2,0,150) #R1þöÁµ£║ Move forward 150ÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:436	# car.Ctrl_Car(3,0,150) #R2þöÁµ£║ Move forward 150ÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:438	# car.Ctrl_Car(0,1,50) #L1þöÁµ£║ Move backward 50ÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:440	# car.Ctrl_Car(0,0,0) #L1þöÁµ£║ Õü£µ¡ó
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:441	# car.Ctrl_Car(1,0,0) #L2þöÁµ£║ Õü£µ¡ó
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:442	# car.Ctrl_Car(2,0,0) #R1þöÁµ£║ Õü£µ¡ó
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:443	# car.Ctrl_Car(3,0,0) #R2þöÁµ£║ Õü£µ¡ó
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:446	#ÞêÁµ£║µÁïÞ»ò
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:447	# car.Ctrl_Servo(1,0) #s1 0Õ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:448	# car.Ctrl_Servo(2,180) #s2 180Õ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:450	# car.Ctrl_Servo(1,180) #s1 180Õ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:451	# car.Ctrl_Servo(2,0) #s2 0Õ║ª
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:454	#þü»µØíµÁïÞ»ò
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:455	# car.Ctrl_WQ2812_ALL(1,0)#þ║óÞë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:457	# car.Ctrl_WQ2812_ALL(1,1)#þ╗┐Þë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:459	# car.Ctrl_WQ2812_ALL(1,2)#ÞôØÞë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:461	# car.Ctrl_WQ2812_ALL(1,3)#Ú╗äÞë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:463	# car.Ctrl_WQ2812_ALL(0,0) #Õà│Úù¡
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:465	#Õìòõ©¬þü»µÁïÞ»ò
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:466	# car.Ctrl_WQ2812_Alone(1,1,0)#1ÕÅÀþ║óÞë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:468	# car.Ctrl_WQ2812_Alone(2,1,3)#1ÕÅÀÚ╗äÞë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:470	# car.Ctrl_WQ2812_Alone(1,0,3)#1ÕÅÀÕà│
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:472	# car.Ctrl_WQ2812_Alone(10,1,2)#10ÕÅÀþ╗┐Þë▓
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:474	# car.Ctrl_WQ2812_ALL(0,0) #Õà│Úù¡
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\Raspbot_Lib.py:476	#µÄºÕêÂõ║«Õ║ªµÁïÞ»ò Õà¿Úâ¿
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\models\common.py:814	# Þ┐ÖÚçîõ¢┐þö¿Þ¢╗ÚçÅÕîûþÜäC3 Blockµ¿íÕØù,õ¢┐þö¿addµôìõ¢£µø┐µìócat
+09.AI_Big_Model\AI_CarAgent\Car_tts.py:123	#print("------>Õ╝ÇÕºïÕÅæÚÇüµûçµ£¼µò░µì«")
+09.AI_Big_Model\AI_CarAgent\Track_color_Follow_api.py:27	# µÄºÕêÂþöÁµ£║Þ┐ÉÕè¿ Control motor movement
+09.AI_Big_Model\AI_CarAgent\Track_color_Follow_api.py:150	#µá╣µì«ÚØóþº»Þ┐øÞíîMove forwardMove backward
+09.AI_Big_Model\AI_CarAgent_en\Car_decision_agent.py:1	#Õå│þ¡ûµÖ║Þâ¢õ¢ô Decision making agent
+09.AI_Big_Model\AI_CarAgent_en\Car_decision_agent.py:42	#Decision_plan = Decision_plan.replace('\\','') #ÕàÂÕ«×Õ░▒µÿ»ÔÇÿ\ÔÇÖ
+09.AI_Big_Model\AI_CarAgent_en\Car_image_api_en.py:32	#µÆ¡µö¥Úƒ│Úóæ PLAY AUDIO
+09.AI_Big_Model\AI_CarAgent_en\Car_Online_API.py:11	#  base 64 þ╝ûþáüµá╝Õ╝Å
+09.AI_Big_Model\Car_Choreography\Car_tts.py:123	#print("------>Õ╝ÇÕºïÕÅæÚÇüµûçµ£¼µò░µì«")
+09.AI_Big_Model\Free_QA\xinghou_tts.py:123	#print("------>Õ╝ÇÕºïÕÅæÚÇüµûçµ£¼µò░µì«")
+09.AI_Big_Model\SceneDescription\tongyi_api_image.py:36	# tongyi_Image("Þ┐ÖÕø¥þëçµ£ëõ╗Çõ╣ê")
+09.AI_Big_Model\SceneDescription\xinghou_tts.py:123	#print("------>Õ╝ÇÕºïÕÅæÚÇüµûçµ£¼µò░µì«")
+09.AI_Big_Model\VideoDescription\A_video_main.py:52	#content ='þ║óÞë▓Õ░ÅþÉâµ£ëµ▓íµ£ëÞó½õ║║µï┐ÞÁ░'
+09.AI_Big_Model\VideoDescription\A_video_main_en.py:18	#µÆ¡µö¥Úƒ│Úóæ PLAY AUDIO
+09.AI_Big_Model\VideoDescription\recode_video.py:22	#Õ¢òÕêÂµùÂÚò┐ Recording duration
+09.AI_Big_Model\VideoDescription\xinghou_tts.py:123	#print("------>Õ╝ÇÕºïÕÅæÚÇüµûçµ£¼µò░µì«")
+10.Basic_voice_control\1.Speech_contorl_sport\speech_bash_control.py:4	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+10.Basic_voice_control\1.Speech_contorl_sport\speech_bash_control.py:65	#Õü£Þ¢ª
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:4	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:10	#Õà│þü»µáçÕ┐ù close flag
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:32	#µ©ÉÕÅÿþü» gradient_light
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:70	#µÁüµ░┤þü» run_river_light
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:102	#Õæ╝ÕÉ©þü» breathing_light
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:149	#þ║óÞë▓ red
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:152	#þ╗┐Þë▓  green
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:155	#ÞôØÞë▓ blue
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:158	#Ú╗äÞë▓ yellow
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:164	#µÁüµ░┤ run_river_light
+10.Basic_voice_control\2.Speech_control_RGB\speech_control_RGB.py:177	#Õæ╝ÕÉ© breath
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:23	# þ║óÞë▓µúÇµÁï red
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:27	# Ú╗äÞë▓µúÇµÁï yellow
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:31	# þ╗┐Þë▓µúÇµÁï green
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:33	# ÚóØÕñûÕî║ÕêåÚ½ÿÚÑ▒ÕÆîÕ║ªþ╗┐Þë▓
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:37	# ÞôØÞë▓µúÇµÁï blue
+10.Basic_voice_control\3.Speech_color_identify\voice_Ctrl_color_identify.py:109	#ÕÉ»Õè¿Þ»¡Úƒ│Þ»åÕê½þ║┐þ¿ï start voice thread
+10.Basic_voice_control\4.Speech_Car_line_patrol\HSV_Config_Two.py:61	# Þ«íþ«ùÞ¢«Õ╗ôþÜä?þº»
+10.Basic_voice_control\4.Speech_Car_line_patrol\HSV_Config_Two.py:63	# ?þº»?õ║Ä10000
+10.Basic_voice_control\4.Speech_Car_line_patrol\HSV_Config_Two.py:65	# þ╗ÿÕêÂõ©¡?
+10.Basic_voice_control\4.Speech_Car_line_patrol\HSV_Config_Two.py:69	# ÞÄÀÕÅûþøÆ?ÚíÂþé╣
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:17	# Õªéµ×£ÕÀ▓µ£ëÞ┐øþ¿ïÕ£¿Þ┐ÉÞíî´╝îÕàêÕü£µ¡ó If there is already a process running, stop it first
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:20	# Úçìþ¢«Õü£µ¡óõ║ïõ╗Â Reset stop event
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:23	# ÕÉ»Õè¿Õ¡ÉÞ┐øþ¿ï Start monitoring thread
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:26	# ÕÉ»Õè¿þøæµÄºþ║┐þ¿ï Start monitoring thread
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:34	# µø┤Úóæþ╣üÕ£░µúÇµƒÑþèÂµÇü Check the status more frequently
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:36	# µúÇµƒÑÞ┐øþ¿ïµÿ»ÕÉªÕÀ▓þ╗ôµØƒ Check if the process has ended
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:41	# Õªéµ×£µöÂÕê░Õü£µ¡óõ┐íÕÅÀ´╝îTerminate process If a stop signal is received, terminate the process
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:60	# ÚÇÜþƒÑþøæµÄºþ║┐þ¿ïÕü£µ¡ó Notify the monitoring thread to stop
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:61	# þ¡ëÕ¥àþ║┐þ¿ïþ╗ôµØƒ Waiting for thread to end
+10.Basic_voice_control\4.Speech_Car_line_patrol\Speech_Auto_line.py:63	# þí«õ┐ØÞ┐øþ¿ïÕÀ▓Þó½þ╗êµ¡ó Ensure that the process has been terminated
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:62	#µ▓íµë¥Õê░ no find
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:65	#µë¥Õê░õ║å find!
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:66	#µ▓íµë¥Õê░ no find
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:69	# µÄºÕêÂþöÁµ£║Þ┐ÉÕè¿ Control motor movement
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:112	#ÕêØÕºïÕîûpid Init pid
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:116	#Õø¥ÕâÅXÞ¢┤õ©¡Õ┐â  Image X-axis center
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:129	#ÞªüÞ»åÕê½þÜäÚó£Þë▓ÚÿêÕÇ╝ Color threshold to be recognized
+10.Basic_voice_control\4.Speech_Car_line_patrol\Track_color_line_api.py:150	# µá╣µì«ÕêùÞí¿þÜäÚò┐Õ║ªµØÑÕå│Õ«ÜÕªéõ¢òÕêåÕë▓Õ¡ùþ¼ªõ©▓  Determine how to split the string based on the length of the list
+10.Basic_voice_control\5.Speech_Track_color_Face\HSV_Config_Two.py:61	# Þ«íþ«ùÞ¢«Õ╗ôþÜä?þº»
+10.Basic_voice_control\5.Speech_Track_color_Face\HSV_Config_Two.py:63	# ?þº»?õ║Ä10000
+10.Basic_voice_control\5.Speech_Track_color_Face\HSV_Config_Two.py:65	# þ╗ÿÕêÂõ©¡?
+10.Basic_voice_control\5.Speech_Track_color_Face\HSV_Config_Two.py:69	# ÞÄÀÕÅûþøÆ?ÚíÂþé╣
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:16	# Õªéµ×£ÕÀ▓µ£ëÞ┐øþ¿ïÕ£¿Þ┐ÉÞíî´╝îÕàêÕü£µ¡ó If there is already a process running, stop it first
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:19	# Úçìþ¢«Õü£µ¡óõ║ïõ╗Â Reset stop event
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:22	# ÕÉ»Õè¿Õ¡ÉÞ┐øþ¿ï Start monitoring thread
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:25	# ÕÉ»Õè¿þøæµÄºþ║┐þ¿ï Start monitoring thread
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:32	# Õªéµ×£ÕÀ▓µ£ëÞ┐øþ¿ïÕ£¿Þ┐ÉÞíî´╝îÕàêÕü£µ¡ó If there is already a process running, stop it first
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:35	# Úçìþ¢«Õü£µ¡óõ║ïõ╗Â Reset stop event
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:38	# ÕÉ»Õè¿Õ¡ÉÞ┐øþ¿ï Start monitoring thread
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:41	# ÕÉ»Õè¿þøæµÄºþ║┐þ¿ï Start monitoring thread
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:49	# µø┤Úóæþ╣üÕ£░µúÇµƒÑþèÂµÇü Check the status more frequently
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:51	# µúÇµƒÑÞ┐øþ¿ïµÿ»ÕÉªÕÀ▓þ╗ôµØƒ Check if the process has ended
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:56	# Õªéµ×£µöÂÕê░Õü£µ¡óõ┐íÕÅÀ´╝îTerminate process If a stop signal is received, terminate the process
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:77	# ÚÇÜþƒÑþøæµÄºþ║┐þ¿ïÕü£µ¡ó Notify the monitoring thread to stop
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:78	# þ¡ëÕ¥àþ║┐þ¿ïþ╗ôµØƒ Waiting for thread to end
+10.Basic_voice_control\5.Speech_Track_color_Face\Speech_Auto_Track.py:80	# þí«õ┐ØÞ┐øþ¿ïÕÀ▓Þó½þ╗êµ¡ó Ensure that the process has been terminated
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_color_Follow_api.py:27	# µÄºÕêÂþöÁµ£║Þ┐ÉÕè¿ Control motor movement
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_color_Follow_api.py:150	#µá╣µì«ÚØóþº»Þ┐øÞíîMove forwardMove backward
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_Face_Follow_api.py:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô Import the Raspbot library
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_Face_Follow_api.py:3	# ÕêøÕ╗║RosmasterÕ»╣Þ▒í Facebot Create the Rosmaster object Facebot
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_Face_Follow_api.py:19	# µÄºÕêÂþöÁµ£║Þ┐ÉÕè¿ Control motor movement
+10.Basic_voice_control\5.Speech_Track_color_Face\Track_Face_Follow_api.py:155	#µá╣µì«ÚØóþº»Þ┐øÞíîMove forwardMove backward
+03.Basic_car_course\1.Buzzer driver.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô
+03.Basic_car_course\1.Buzzer driver.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í
+03.Basic_car_course\1.Buzzer driver.ipynb:cell3:1	#Þ£éÚ©úÕÖ¿Õ╝Ç  Buzzer on
+03.Basic_car_course\1.Buzzer driver.ipynb:cell4:1	#Þ£éÚ©úÕÖ¿Õà│ Buzzer off
+03.Basic_car_course\1.Buzzer driver.ipynb:cell5:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+03.Basic_car_course\2.Read the key value.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô Import Raspbot  library
+03.Basic_car_course\2.Read the key value.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í Create the Raspbot object bot
+03.Basic_car_course\2.Read the key value.ipynb:cell3:10	# ÕÅ¬µ£ëÕ¢ôµîëÚö«õ╗Äµ£¬µîëõ©ïÕÅÿõ©║µîëõ©ïµùÂµëìµëôÕì░
+03.Basic_car_course\2.Read the key value.ipynb:cell3:29	# õ©║Úü┐ÕàìÞ¥ôÕç║Þ┐çÕ┐½´╝îÕÅ»õ╗ÑµÀ╗Õèáþƒ¡µÜéÕ╗ÂÞ┐ƒ
+03.Basic_car_course\2.Read the key value.ipynb:cell3:31	# µ»Å0.05þºÆÞ»╗ÕÅûõ©Çµ¼íµò░µì«
+03.Basic_car_course\2.Read the key value.ipynb:cell3:33	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+03.Basic_car_course\2.Read the key value.ipynb:cell4:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell2:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèþø©Õà│Õ║ô Import the Raspbot library and related libraries
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell4:1	# þ║óÞë▓ÒÇüþ╗┐Þë▓ÒÇüÞôØÞë▓ÒÇüÚ╗äÞë▓ÒÇüþ┤½Þë▓ÒÇüÚØÆÞë▓ÒÇüþÖ¢Þë▓ÒÇüÕà│Úù¡ ÒÇéRed, Green, Blue, Yellow, Purple, Cyan, White, Off
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell4:2	# Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell4:8	# ÕÅ¬µ£ëÕ¢ôµîëÚö«õ╗Äµ£¬µîëõ©ïÕÅÿõ©║µîëõ©ïµùÂµëìÕêçµìóÚó£Þë▓ Switch color only when the key changes from unpressed to pressed
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:1	# µîëÚÆ«õ║ïõ╗ÂÕñäþÉå´╝îµîëõ©ïõ©ìÕÉîµîëÚÆ«µÿ¥þñ║õ©ìÕÉîÚó£Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:7	#þ║óÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:9	#þ╗┐Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:11	#ÞôØÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:13	#Ú╗äÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:15	#þ┤½Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:17	#ÚØÆÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:19	#þÖ¢Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:25	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ║óÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:30	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ╗┐Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:35	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║ÞôØÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:40	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║Ú╗äÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:45	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þ┤½Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:50	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║ÚØÆÞë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:55	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝Üµÿ¥þñ║þÖ¢Þë▓
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:60	# ÕêøÕ╗║õ©Çõ©¬µîëÚÆ«´╝îÕèƒÞâ¢´╝ÜÕà│Úù¡µÿ¥þñ║
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell6:74	# ÕêøÕ╗║õ©ëõ©¬õ©¬µ╗æÕØùµØÑµÄºÕêÂRGBÕÇ╝  Create three sliders to control the RGB values
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell9:7	# ÕñäþÉåõ©ïµïëÞÅ£ÕìòÚÇëµï®þÜäÕåàÕ«╣´╝îÕ╣ÂµëºÞíîþø©Õ║öþÜäþë╣µòêÒÇé
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell9:46	# ÕêøÕ╗║õ©Çõ©¬õ©ïµïëÞÅ£Õìò Create a drop-down menu
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell9:50	# µÄºÕêÂþü»µòêµùÂÚò┐,ÚÇƒÕ║ª time=1õ©║µ£Çþƒ¡´╝î20õ©║µ£ÇÚò┐,speed=0.01õ©║µ£ÇÕ┐½,0.5õ©║µ£Çµàó
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell9:61	# ÕêøÕ╗║õ©Çõ©¬µ╗æÕØù´╝îµÄºÕêÂþü»µòêµùÂÚò┐ Create a slider to control the duration of the lighting effect
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell10:2	#ÕÅéµò░2´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║5,þü»µòêµîüþ╗¡µùÂÚù┤
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell10:3	#ÕÅéµò░3´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║0.01, þü»µòêµ×£ÚÇƒÕ║ª
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell10:4	#ÕÅéµò░4´╝ÜÚ╗ÿÞ«ñÕÇ╝õ©║0, 0þ║ó 1þ╗┐ 2ÞôØ 3Ú╗ä 4þ┤½ 5ÚØÆ 6þÖ¢
+03.Basic_car_course\3.RGB Light bar test.ipynb:cell12:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+03.Basic_car_course\4.Servo control.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô Import the Raspbot library
+03.Basic_car_course\4.Servo control.ipynb:cell2:1	# ÕêøÕ╗║RosmasterÕ»╣Þ▒í bot Create the Rosmaster object bot
+03.Basic_car_course\4.Servo control.ipynb:cell4:7	# ÕêøÕ╗║õ©ñõ©¬µ╗æÕØùµØÑµÄºÕêÂPWMÞêÁµ£║ Create four sliders to control PWM steering gear
+03.Basic_car_course\4.Servo control.ipynb:cell5:4	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+03.Basic_car_course\5.Motor control.ipynb:cell1:1	##Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèÕàÂõ╗ûþø©Õà│Õ║ô Import the Raspbot library And other related libraries
+03.Basic_car_course\5.Motor control.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í bot Create the Raspbot object bot
+03.Basic_car_course\5.Motor control.ipynb:cell3:1	# µÄºÕêÂþöÁµ£║Þ┐ÉÕè¿ Control motor movement
+03.Basic_car_course\5.Motor control.ipynb:cell3:10	# ÕêøÕ╗║Õøøõ©¬µ╗æÕØùµØÑµÄºÕêÂþöÁµ£║ Create four sliders to control the motor
+03.Basic_car_course\5.Motor control.ipynb:cell4:1	# Õü£µ¡óÞ┐ÉÕè¿ stop motion
+03.Basic_car_course\5.Motor control.ipynb:cell4:2	#L1þöÁµ£║ Move backward 0ÚÇƒÕ║ª
+03.Basic_car_course\5.Motor control.ipynb:cell4:3	#L2þöÁµ£║ Move backward 0ÚÇƒÕ║ª
+03.Basic_car_course\5.Motor control.ipynb:cell4:4	#R1þöÁµ£║ Move backward 0ÚÇƒÕ║ª
+03.Basic_car_course\5.Motor control.ipynb:cell4:5	#R2þöÁµ£║ Move backward 0ÚÇƒÕ║ª
+03.Basic_car_course\5.Motor control.ipynb:cell5:1	# þ¿ïÕ║Åþ╗ôµØƒÕÉÄÞ»ÀÕêáÚÖñÕ»╣Þ▒í´╝îÚü┐ÕàìÕ£¿ÕàÂõ╗ûþ¿ïÕ║Åõ©¡õ¢┐þö¿RaspbotÕ║ôÚÇáµêÉÕå▓þ¬ü
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèÕàÂõ╗ûþø©Õà│Õ║ô Import the Raspbot library And other related libraries
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í bot Create the Raspbot object bot
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:3	# µëôÕ╝ÇÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Turn on the ultrasonic ranging function
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:5	# þ╗ÖÞÂàÕú░µ│óõ╝áµäƒÕÖ¿õ©Çþé╣µùÂÚù┤µØÑµÁïÚçÅ Give the ultrasonic sensor some time to measure
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:8	# Þ»╗ÕÅûÞÂàÕú░µ│óõ╝áµäƒÕÖ¿þÜäÞÀØþª╗ Reading distance from ultrasonic sensor
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:12	# µëôÕì░ÞÀØþª╗ Print distance
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:20	# Õà│Úù¡ÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢´╝îÞèéþ£üÞÁäµ║É Disable the ultrasonic ranging function to save resources
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:22	# µ»ÅÚÜö0.05þºÆÞ»╗ÕÅûõ©Çµ¼íÞÀØþª╗ Read the distance every 1 second
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:25	# Õ¢ôþ¿ïÕ║Åþ╗ôµØƒµùÂ´╝îÕà│Úù¡ÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ When the program ends, turn off the ultrasonic ranging function
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell3:27	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell4:1	# Õà│Úù¡ÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Disable ultrasonic ranging function
+03.Basic_car_course\6.Ultrasonic distance measurement.ipynb:cell4:3	# þ¿ïÕ║Åþ╗ôµØƒÕÉÄÞ»ÀÕêáÚÖñÕ»╣Þ▒í´╝îÚü┐ÕàìÕ£¿ÕàÂõ╗ûþ¿ïÕ║Åõ©¡õ¢┐þö¿RaspbotÕ║ôÚÇáµêÉÕå▓þ¬ü
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèÕàÂõ╗ûþø©Õà│Õ║ô Import the Raspbot library And other related libraries
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í bot Create the Raspbot object bot
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:5	# Þ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Read the status of the line patrol sensor
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:9	# Þºúµ×ÉÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü  Analyze the status of the line patrol sensor
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:15	# µëôÕì░ÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Print the status of the line-following sensor
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:25	# µÜéÕü£õ©ÇÕ░Åµ«ÁµùÂÚù┤´╝îõ╗Ñõ¥┐Õåìµ¼íÞ»╗ÕÅûµò░µì« Pause for a short time to read the data again
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:29	# Õ¢ôþö¿µêÀµîëõ©ï Ctrl+C µùÂ´╝îþ¿ïÕ║ÅÕ░åþ╗ôµØƒ When the user presses Ctrl+C, the program will end
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell3:30	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+03.Basic_car_course\7.Status of four-way line patrol module.ipynb:cell4:1	# þ¿ïÕ║Åþ╗ôµØƒÕÉÄÞ»ÀÕêáÚÖñÕ»╣Þ▒í´╝îÚü┐ÕàìÕ£¿ÕàÂõ╗ûþ¿ïÕ║Åõ©¡õ¢┐þö¿RaspbotÕ║ôÚÇáµêÉÕå▓þ¬ü
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèÕàÂõ╗ûþø©Õà│Õ║ô Import the Raspbot library And other related libraries
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell2:1	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í bot Create the Raspbot object bot
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:1	# µëôÕ╝Çþ║óÕñûÚüÑµÄºµÄÑµöÂ Turn on infrared remote control reception
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:6	# Þ»╗ÕÅûþ║óÕñûÚüÑµÄºþÜäÕÇ╝ Read the value of infrared remote control
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:9	# µëôÕì░µÄÑµöÂÕê░þÜäþ║óÕñûµò░µì« Print received infrared data
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:17	# õ©║Úü┐ÕàìÞ¥ôÕç║Þ┐çÕ┐½´╝îÕÅ»õ╗ÑµÀ╗Õèáþƒ¡µÜéÕ╗ÂÞ┐ƒ To avoid outputting too quickly, you can add a short delay
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:18	# µ»Å0.2þºÆÞ»╗ÕÅûõ©Çµ¼íµò░µì« Read data every 0.5 seconds
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:21	# Õ¢ôþ¿ïÕ║Åþ╗ôµØƒµùÂ´╝îÕà│Úù¡þ║óÕñûÚüÑµÄºµÄÑµöÂ When the program ends, turn off the infrared remote control receiver
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell3:23	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell4:1	#Õà│Úù¡þ║óÕñûÚüÑµÄºµÄÑµöÂ Turn off infrared remote control reception
+03.Basic_car_course\8.Infrared remote control key values.ipynb:cell4:3	# þ¿ïÕ║Åþ╗ôµØƒÕÉÄÞ»ÀÕêáÚÖñÕ»╣Þ▒í´╝îÚü┐ÕàìÕ£¿ÕàÂõ╗ûþ¿ïÕ║Åõ©¡õ¢┐þö¿RaspbotÕ║ôÚÇáµêÉÕå▓þ¬ü
+04.Car_motion_control\1.The car moves forward and backward.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+04.Car_motion_control\1.The car moves forward and backward.ipynb:cell2:2	# Õ«Üõ╣ëþº╗Õè¿ÚÇƒÕ║ªÕÆîµîüþ╗¡µùÂÚù┤ Define movement speed and duration
+04.Car_motion_control\1.The car moves forward and backward.ipynb:cell2:15	# Õ¢ôþö¿µêÀµîëõ©ïÕü£µ¡óµùÂ´╝îÕü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ÕèƒÞâ¢ When the user presses the stop button, the car stops moving.
+04.Car_motion_control\1.The car moves forward and backward.ipynb:cell3:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+04.Car_motion_control\2.The car moves diagonally.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+04.Car_motion_control\2.The car moves diagonally.ipynb:cell2:2	# Õ«Üõ╣ëþº╗Õè¿ÚÇƒÕ║ªÕÆîµîüþ╗¡µùÂÚù┤ Define movement speed and duration
+04.Car_motion_control\2.The car moves diagonally.ipynb:cell2:23	# Õ¢ôþö¿µêÀµîëõ©ïÕü£µ¡óµùÂ´╝îÕü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ÕèƒÞâ¢ When the user presses the stop button, the car stops moving.
+04.Car_motion_control\2.The car moves diagonally.ipynb:cell3:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+04.Car_motion_control\3.Translational motion of the car.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+04.Car_motion_control\3.Translational motion of the car.ipynb:cell2:2	# Õ«Üõ╣ëþº╗Õè¿ÚÇƒÕ║ªÕÆîµîüþ╗¡µùÂÚù┤ Define movement speed and duration
+04.Car_motion_control\3.Translational motion of the car.ipynb:cell2:17	# Õ¢ôþö¿µêÀµîëõ©ïÕü£µ¡óµùÂ´╝îÕü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ÕèƒÞâ¢ When the user presses the stop button, the car stops moving.
+04.Car_motion_control\3.Translational motion of the car.ipynb:cell3:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+04.Car_motion_control\4.Rotational motion of the car.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+04.Car_motion_control\4.Rotational motion of the car.ipynb:cell2:2	# Õ«Üõ╣ëþº╗Õè¿ÚÇƒÕ║ªÕÆîµîüþ╗¡µùÂÚù┤ Define movement speed and duration
+04.Car_motion_control\4.Rotational motion of the car.ipynb:cell2:16	# Õ¢ôþö¿µêÀµîëõ©ïÕü£µ¡óµùÂ´╝îÕü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ÕèƒÞâ¢ When the user presses the stop button, the car stops moving.
+04.Car_motion_control\4.Rotational motion of the car.ipynb:cell3:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+04.Car_motion_control\5.Car patrol.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+04.Car_motion_control\5.Car patrol.ipynb:cell2:2	# Õ«Üõ╣ëþº╗Õè¿ÚÇƒÕ║ªÕÆîµîüþ╗¡µùÂÚù┤ Define movement speed and duration
+04.Car_motion_control\5.Car patrol.ipynb:cell2:24	# Õ¢ôþö¿µêÀµîëõ©ïÕü£µ¡óµùÂ´╝îÕü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ÕèƒÞâ¢ Define movement speed and duration
+04.Car_motion_control\5.Car patrol.ipynb:cell3:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:9	# õ╗ÄI2CÞ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿µò░µì« Read line sensor data from I2C
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:13	# Þºúµ×ÉÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Analyze the status of the line patrol sensor
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:28	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:32	#ÕÅ│ÚöÉÞºÆ´╝ÜÕÅ│ÕñºÕ╝»,0Þí¿þñ║µúÇµÁïÕê░Ú╗æþ║┐ Right acute angle: right big bend, 0 means black line is detected
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:37	# ÕÀªÚöÉÞºÆµêûÕÀªÕñºÕ╝» Left sharp angle or left sharp bend
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:40	# ÕÀªµÇÑÞ¢¼Õ╝» Sharp left turn
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:42	# ÕÀªµ£ÇÕñûõ¥ºµúÇµÁï Left outermost detection
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:45	# ÕÀªµÇÑÞ¢¼Õ╝» Sharp left turn
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:47	# ÕÅ│µ£ÇÕñûõ¥ºµúÇµÁï Right outermost detection
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:52	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÀªÞ¢¼ The sensor on the middle black line fine-tunes the car to turn left
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:55	# ÕÀªÞ¢¼ Turn left
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:56	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÅ│Þ¢¼ The sensor on the middle black line fine-tunes the car to turn right
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:59	#ÕÅ│Þ¢¼ Turn right
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:60	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:65	# þ¡ëÕ¥àõ©Çµ«ÁµùÂÚù┤ÕåìÞ┐øÞíîõ©ïõ©Çµ¼íµúÇµÁï Wait for a while before the next test
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell1:69	# Õ¢ôþö¿µêÀõ©¡µû¡þ¿ïÕ║ÅµùÂ´╝îþí«õ┐ØµëÇµ£ëþöÁµ£║Õü£µ¡ó Ensure that all motors stop when the user interrupts the program
+05.Comprehensive_gameplay\1.infrared_patrol_line.ipynb:cell2:1	# µ©àþÉåÞÁäµ║É Release resources
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:5	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:15	# Þ»╗ÕÅûÞÂàÕú░µ│óõ╝áµäƒÕÖ¿þÜäÞÀØþª╗ Reading distance from ultrasonic sensor
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:20	# µëôÕì░ÞÀØþª╗ Printing distance
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:22	# µ»ÅÚÜö1þºÆÞ»╗ÕÅûõ©Çµ¼íÞÀØþª╗ Read the distance every 1 second
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:46	# µëôÕ╝ÇÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Turn on the ultrasonic ranging function
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell1:48	# þ╗ÖÞÂàÕú░µ│óõ╝áµäƒÕÖ¿õ©Çþé╣µùÂÚù┤µØÑµÁïÚçÅ Give the ultrasonic sensor some time to measure
+05.Comprehensive_gameplay\2.ultrasonic_obstacle_avoidance.ipynb:cell2:1	# µ©àþÉåÞÁäµ║É Cleaning up resources
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:5	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:9	# Õ«Üõ╣ëÞ┐æÞÀØþª╗ÚÿêÕÇ╝´╝êµ»½þ▒│´╝ë Define near distance threshold (millimeters)
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:10	# Õ«Üõ╣ëõ©¡Úù┤ÞÀØþª╗ÚÿêÕÇ╝´╝êµ»½þ▒│´╝ë Define mid distance threshold (millimeters)
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:11	# Õ«Üõ╣ëÞ┐£ÞÀØþª╗ÚÿêÕÇ╝´╝êµ»½þ▒│´╝ë Define far distance threshold (millimeters)
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:39	# Þ«¥Õ«ÜÞ¢ªÚÇƒ Set vehicle speed
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:42	# Õ╝ÇÕÉ»ÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Turn on ultrasonic ranging function
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:44	# þ╗ÖÞÂàÕú░µ│óõ╝áµäƒÕÖ¿õ©Çõ║øµùÂÚù┤µØÑµÁïÚçÅ Give the ultrasonic sensor some time to measure
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:47	# µ»ÅþºÆµúÇµƒÑõ©Çµ¼í Check once every second
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell1:50	# Õ¢ôþö¿µêÀõ©¡µû¡þ¿ïÕ║ÅµùÂ´╝îþí«õ┐ØµëÇµ£ëþöÁµ£║Õü£µ¡ó When the user interrupts the program, ensure all motors stop
+05.Comprehensive_gameplay\3.ultrasonic_followup.ipynb:cell2:1	# µ©àþÉåÞÁäµ║É Cleaning up resources
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:8	# µëôÕ╝ÇÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Turn on the ultrasonic ranging function
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:11	# õ╗ÄI2CÞ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿µò░µì« Read line sensor data from I2C
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:15	# Þºúµ×ÉÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Analyze the status of the line patrol sensor
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:30	# Þ»╗ÕÅûÞÂàÕú░µ│óõ╝áµäƒÕÖ¿þÜäÞÀØþª╗ Reading distance from ultrasonic sensor
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:36	#Þ£éÚ©úÕÖ¿Õ╝Ç Buzzer on
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:40	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:44	#ÕÅ│ÚöÉÞºÆ´╝ÜÕÅ│ÕñºÕ╝»,0Þí¿þñ║µúÇµÁïÕê░Ú╗æþ║┐ Right acute angle: right big bend, 0 means black line is detected
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:49	# ÕÀªÚöÉÞºÆµêûÕÀªÕñºÕ╝» Left sharp angle or left sharp bend
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:52	# ÕÀªµÇÑÞ¢¼Õ╝» Sharp left turn
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:54	# ÕÀªµ£ÇÕñûõ¥ºµúÇµÁï Left outermost detection
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:57	# ÕÀªµÇÑÞ¢¼Õ╝» Sharp left turn
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:59	# ÕÅ│µ£ÇÕñûõ¥ºµúÇµÁï Right outermost detection
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:64	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÀªÞ¢¼ The sensor on the middle black line fine-tunes the car to turn left
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:67	# ÕÀªÞ¢¼ Turn left
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:68	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÅ│Þ¢¼ The sensor on the middle black line fine-tunes the car to turn right
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:71	#ÕÅ│Þ¢¼ Turn right
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:72	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:79	# þ¡ëÕ¥àõ©Çµ«ÁµùÂÚù┤ÕåìÞ┐øÞíîõ©ïõ©Çµ¼íµúÇµÁï Wait for a while before the next test
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:83	# Õ¢ôþö¿µêÀµîëõ©ï Ctrl+C µùÂ´╝îÕà│Úù¡ÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ When the user presses Ctrl+C, the ultrasonic ranging function is turned off
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell1:85	# Õ¢ôþö¿µêÀõ©¡µû¡þ¿ïÕ║ÅµùÂ´╝îþí«õ┐ØµëÇµ£ëþöÁµ£║Õü£µ¡ó Ensure that all motors stop when the user interrupts the program
+05.Comprehensive_gameplay\4.linetrack_ultraavoid.ipynb:cell2:1	# µ©àþÉåÞÁäµ║É Cleaning up resources
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell1:5	# Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell1:12	# õ╗ÄI2CÞ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿µò░µì« Read line sensor data from I2C
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell1:16	# Þºúµ×ÉÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Analyze the status of the line patrol sensor
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell1:67	# þ¡ëÕ¥àõ©Çµ«ÁµùÂÚù┤ÕåìÞ┐øÞíîõ©ïõ©Çµ¼íµúÇµÁï Wait for a while before the next test
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell1:71	# Õ¢ôþö¿µêÀõ©¡µû¡þ¿ïÕ║ÅµùÂ´╝îþí«õ┐ØµëÇµ£ëþöÁµ£║Õü£µ¡ó Ensure that all motors stop when the user interrupts the program
+05.Comprehensive_gameplay\5.car_geofencing.ipynb:cell2:2	# µ©àþÉåÞÁäµ║É Cleaning up resources
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:6	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô,oledÕ║ô
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:13	# þ║óÕñûÚö«ÕÇ╝Õ»╣Õ║öþÜäþ║óÕñûµò░µì«
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:37	# ÞÄÀÕÅûþ║óÕñûÕÇ╝
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:39	# Þ»╗ÕÅûþ║óÕñûÚüÑµÄºþÜäÕÇ╝
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:46	# µÄºÕêÂÞ£éÚ©úÕÖ¿
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:47	# Þ£éÚ©úÕÖ¿µáçÕ┐ùõ¢ì
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:55	# µÄºÕêÂrgbþü»
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:56	# þ║óÞë▓ÒÇüþ╗┐Þë▓ÒÇüÞôØÞë▓ÒÇüÚ╗äÞë▓ÒÇüþ┤½Þë▓ÒÇüÚØÆÞë▓ÒÇüþÖ¢Þë▓ÒÇüÕà│Úù¡
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:57	# Õ¢ôÕëìÚó£Þë▓þ┤óÕ╝ò
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:76	# þ║óÕñûÚüÑµÄºÕ░ÅÞ¢ª
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:96	#þƒ¡µîë
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:101	# µÄºÕêÂRGBþü»ÕÅÿÕîû
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:104	# Þ«¥þ¢«µáçÕ┐ùõ¢ì
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:116	# ÕñäþÉåµò░Õ¡ùÚö«
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:126	# õ©╗Õ¥¬þÄ»
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:129	# µëôÕ╝Çþ║óÕñûÚüÑµÄºµÄÑµöÂ
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell1:144	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║
+05.Comprehensive_gameplay\6.ir_controlled_miniature_car.ipynb:cell2:1	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\02_OpenCV_Img_Read_Display.ipynb:cell1:4	#cv2.imshow('image', img)  #µ¡ñÞíîÕÅ¬Þâ¢Õæ¢õ╗ñÞíîÕñäpyµûçõ╗ÂµëºÞíî´╝îõ╝ÜÕ╝╣Õç║õ©Çõ©¬ÞºåÚóæþ¬ùÕÅú This line can only be executed by the command line py file, and a video window will pop up
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\02_OpenCV_Img_Read_Display.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å #bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\03_OpenCV_Img_Write.ipynb:cell1:3	# 1 µûçõ╗ÂþÜäÞ»╗ÕÅû 2 Õ░üÞúàµá╝Õ╝ÅÞºúµ×É 3 µò░µì«Þºúþáü 4 µò░µì«ÕèáÞ¢¢ 1 File reading 2 Packaging format analysis 3 Data decoding 4 Data loading
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\03_OpenCV_Img_Write.ipynb:cell1:5	# cv2.imshow('image', img)  #Þ┐Öµ«ÁÚ£ÇÞªüÕ£¿µáæÞÄôµ┤¥Õø¥Õ¢óÕîûþòîÚØóÕæ¢õ╗ñÞíîµëºÞíî´╝îõ╝Üµÿ¥þñ║õ©Çõ©¬Õø¥ÕâÅþÜäþ¬ùÕÅú This section needs to be executed in the Raspberry Pi graphical interface command line, and a window with an image will be displayed.
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\03_OpenCV_Img_Write.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\04_OpenCV_Img_Quality.ipynb:cell1:4	#1M 100k 10k 0-100 µ£ëµìƒÕÄïþ╝® Lossy Compression
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\04_OpenCV_Img_Quality.ipynb:cell2:1	# 1 µùáµìƒ 2 ÚÇÅµÿÄÕ║ªÕ▒×µÇº 1 Lossless 2 Transparency properties
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\04_OpenCV_Img_Quality.ipynb:cell2:5	# jpg 0 ÕÄïþ╝®µ»öÚ½ÿ0-100     png 0 ÕÄïþ╝®µ»öõ¢Ä0-9 jpg 0 high compression ratio 0-100 png 0 low compression ratio 0-9
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\04_OpenCV_Img_Quality.ipynb:cell4:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\05_OpenCV_Pixel_Ops.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\05_OpenCV_Pixel_Ops.ipynb:cell4:13	#ÕÄƒÕºïþÜä original
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_OpenCV\05_OpenCV_Pixel_Ops.ipynb:cell4:14	#þ╗ÅÞ┐çÕâÅþ┤áµôìõ¢£þÜä After pixel manipulation
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\01_TF_Const_Var.ipynb:cell0:2	#þ▒╗µ»ö Þ»¡µ│ò api ÕÄƒþÉå
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\01_TF_Const_Var.ipynb:cell0:3	#Õƒ║þíÇµò░µì«þ▒╗Õ×ï Þ┐Éþ«ùþ¼ª µÁüþ¿ï Õ¡ùÕà© µò░þ╗ä
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb:cell1:1	#þ▒╗µ»ö µò░þ╗ä MÞíîNÕêù []   ÕåàÚâ¿[]  [ÚçîÚØó Õêùµò░µì«]   [] õ©¡µï¼ÕÅÀµò┤õ¢ô Þíîµò░
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb:cell1:13	# þ╗┤Õ║ª
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb:cell1:15	#µëôÕì░µò┤õ¢ô
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb:cell1:16	# µëôÕì░µƒÉõ©ÇÞíî
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\03_TF_Mat_Fund_1.ipynb:cell1:17	#MN Õêù
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\04_TF_Mat_Fund_2.ipynb:cell0:15	#1 þ╗┤ M=1 N2. 1X2(MK) 2X1(KN) = 1
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\04_TF_Mat_Fund_2.ipynb:cell0:16	#1Þíî2Õêù
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_Nonlin_Pred.ipynb:cell0:48	#ÕÅÿÚçÅÕêØÕºïÕîû
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_Nonlin_Pred.ipynb:cell0:53	#ÞÄÀÕ¥ùÚóäµÁïÕÇ╝
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb:cell0:8	#þ╗┤Õ║ª
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb:cell0:12	# µö╣µƒÑ
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb:cell0:16	# Õƒ║µ£¼Þ┐Éþ«ù
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb:cell0:18	#Õ»╣Õ║öþø©õ╣ÿ
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\06_TF_Numpy.ipynb:cell0:21	# þƒ®ÚÿÁ+*
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\07_TF_Matplotlib.ipynb:cell0:5	# µèÿþ║┐ 1 x 2 y 3 color
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\07_TF_Matplotlib.ipynb:cell0:7	# µèÿþ║┐ ÚÑ╝þèÂ µƒ▒þèÂ
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\07_TF_Matplotlib.ipynb:cell0:10	# 5 color 4 ÚÇÅµÿÄÕ║ª 3 0.9
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price.ipynb:cell0:13	# 1 µƒ▒þèÂÕø¥
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price_2.ipynb:cell0:1	# layer1´╝Üµ┐ÇÕè▒Õç¢µò░+õ╣ÿÕèáÞ┐Éþ«ù
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price_2.ipynb:cell0:14	# 1 µƒ▒þèÂÕø¥
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price_2.ipynb:cell0:40	# µ┐ÇÕè▒Õç¢µò░
+06.Open_source_cv_fundamentals_course\A.introduction\Introduction_to_Tensorflow\08_NN_Stock_Price_2.ipynb:cell0:46	#y þ£ƒÕ«× layer2 Þ«íþ«ù
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:2	# Python þÜä 2Dþ╗ÿÕø¥Õ║ô 2D plotting library for Python
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:4	# Þ»╗ÕàÑÕÄƒÕø¥þëç Read in the original image
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:6	# µëôÕì░Õç║Õø¥þëçÕ░║Õ»© Print image size
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:8	# Õ░åÕø¥þëçÚ½ÿÕÆîÕ«¢ÕêåÕê½ÞÁïÕÇ╝þ╗Öx´╝îy Assign the image height and width to x and y respectively
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:11	# µÿ¥þñ║ÕÄƒÕø¥ Show original image
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:14	# þ╝®µö¥Õê░ÕÄƒµØÑþÜäõ║îÕêåõ╣ïõ©Ç´╝îÞ¥ôÕç║Õ░║Õ»©µá╝Õ╝Åõ©║´╝êÕ«¢´╝îÚ½ÿ´╝ë Scale to half of the original size, output size format is (width, height)
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:19	# µ£ÇÞ┐æÚé╗µÅÆÕÇ╝µ│òþ╝®µö¥ Nearest Neighbor Scaling
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:20	# þ╝®µö¥Õê░ÕÄƒµØÑþÜäÕøøÕêåõ╣ïõ©Ç Zoom to one-quarter of its original size
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell1:29	# µÿ¥þñ║ÕÄƒÕºïÕø¥ÕâÅ Display original image
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell2:1	# µÿ¥þñ║þ╝®µö¥1/2 Display Zoom 1/2
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\01_Image_Scaling.ipynb:cell3:1	# µÿ¥þñ║þ╝®µö¥1/4 Úé╗µÅÆÕÇ╝µ│òþ╝®µö¥ Display zoom 1/4 neighbor interpolation zoom
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\02_Image_Cropping.ipynb:cell1:5	#Þ┐ÖÚçîÚÇëÕÅûþƒ®Õ¢óÕî║ÕƒƒX´╝Ü300-500  Y´╝Ü500-700 Here we select a rectangular area X: 300-500 Y: 500-700
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\02_Image_Cropping.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\02_Image_Cropping.ipynb:cell4:12	#ÕÄƒÕºïÕø¥ÕâÅ The original image
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\02_Image_Cropping.ipynb:cell4:13	#Õë¬ÕêçþÜäÕø¥ÕâÅ cropped image
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\03_Image_Translation.ipynb:cell1:11	# þº╗õ¢ì þƒ®ÚÿÁ Shift Matrix
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\03_Image_Translation.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\04_Image_Mirroring.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\05_Affine_Transformation.ipynb:cell2:4	#src 3->dst 3 (ÕÀªõ©èÞºÆ´╝îÕÀªõ©ïÞºÆ´╝îÕÅ│õ©èÞºÆ Top left, bottom left, top right)
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\05_Affine_Transformation.ipynb:cell2:7	#þ╗äÕÉê combination
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\06_Image_Rotation.ipynb:cell1:10	# center: µùïÞ¢¼õ©¡Õ┐âþé╣ Rotation center point
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\06_Image_Rotation.ipynb:cell1:11	# angle´╝ÜµùïÞ¢¼ÞºÆÕ║ªµ¡úµò░Þí¿þñ║ÚÇåµùÂÚÆê´╝îÞ┤ƒµò░Þí¿þñ║Úí║µùÂÚÆê Rotation angle, positive number means counterclockwise, negative number means clockwise
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\06_Image_Rotation.ipynb:cell1:12	# scale´╝ÜÕÅÿµìóÕ░║Õ║ª Change scale
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\06_Image_Rotation.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\07_Perspective_Transformation.ipynb:cell1:10	#src 4->dst 4 (ÕÀªõ©èÞºÆ´╝îÕÀªõ©ïÞºÆ´╝îÕÅ│õ©èÞºÆ´╝îÕÅ│õ©ïÞºÆ Top left, bottom left, top right, bottom right)
+06.Open_source_cv_fundamentals_course\B.Geometric_Transformations\07_Perspective_Transformation.ipynb:cell1:13	#þ╗äÕÉê
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell1:1	#µû╣µ│ò1 imread  Method 1: imread
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell1:2	#µ│¿µäÅ´╝Üµ£ëµùÂþ¼¼õ©Çµ¼íÞ┐ÉÞíîÕø¥þëçõ©ìõ╝Üµÿ¥þñ║Õç║µØÑ´╝îþ¼¼õ║îµ¼íµëìõ╝Üµÿ¥þñ║Õç║µØÑ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell1:14	#ÕÄƒÕºïÕø¥ÕâÅ The original image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell1:18	#þü░Þë▓Õø¥ÕâÅ Gray Image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell2:1	#µû╣µ│ò2 cvtColor Method 2 cvtColor
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell2:2	#µ│¿µäÅ´╝Üµ£ëµùÂþ¼¼õ©Çµ¼íÞ┐ÉÞíîÕø¥þëçõ©ìõ╝Üµÿ¥þñ║Õç║µØÑ´╝îþ¼¼õ║îµ¼íµëìõ╝Üµÿ¥þñ║Õç║µØÑ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell2:8	# Úó£Þë▓þ®║Úù┤Þ¢¼µìó 1 data 2 BGR gray. Color space conversion 1 data 2 BGR gray
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell2:12	#ÕÄƒÕºïÕø¥ÕâÅ The original image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell2:16	#þü░Þë▓Õø¥ÕâÅ Gray Image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell3:1	#µû╣µ│ò3 Õ╣│ÕØçÕÇ╝µ│ò Method 3: Average value method
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell3:20	#ÕÄƒÕºïÕø¥ÕâÅ original image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell3:24	#þü░Þë▓Õø¥ÕâÅ Gray Image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell4:1	#µû╣µ│ò4 ÕèáµØâÕ╣│ÕØçÕÇ╝µû╣µ│ò Method 4: Weighted average method
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell4:22	#ÕÄƒÕºïÕø¥ÕâÅ original image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\01_Grayscale_Processing.ipynb:cell4:26	#þü░Þë▓Õø¥ÕâÅ Gray Image
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\03_Edge_Detection1.ipynb:cell1:11	#canny 1 gray 2 Ú½ÿµû» 3 canny  canny 1 gray 2 gauss 3 canny
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\03_Edge_Detection1.ipynb:cell1:14	#Õø¥þëçÕìÀþº»ÔÇöÔÇöÒÇïth Image convolutionÔÇöÔÇöÒÇïth
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\03_Edge_Detection2.ipynb:cell1:10	# sobel 1 þ«ùÕ¡Éµ¿íþëê 2 Õø¥þëçÕìÀþº» 3 ÚÿêÕÇ╝ÕêñÕå│  sobel 1 operator template 2 image convolution 3 threshold decision
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\04_Line_Drawing.ipynb:cell1:9	# þ╗ÿÕêÂþ║┐µ«Á 1 dst 2 begin 3 end 4 color. Draw line segment 1 dst 2 begin 3 end 4 color.
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\05_Rectangle_and_Circle_Drawing.ipynb:cell1:5	#  1 2 ÕÀªõ©èÞºÆ 3 ÕÅ│õ©ïÞºÆ 4 5 fill -1 >0 line w.  1 2 upper left corner 3 lower right corner 4 5 fill -1 >0 line w.
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\05_Rectangle_and_Circle_Drawing.ipynb:cell1:9	# 2 center 3 Þ¢┤ 4 angle 5 begin 6 end 7
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\06_Text_on_Image_Drawing.ipynb:cell2:8	# 1 dst 2 µûçÕ¡ùÕåàÕ«╣ 3 ÕØÉµáç 4 5 Õ¡ùõ¢ôÕñºÕ░Å 6 color 7 þ▓ùþ╗å 8 line type 1 dst 2 text content 3 coordinates 4 5 font size 6 color 7 thickness 8 line type
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell1:1	#0-255 255-Õ¢ôÕëì
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell1:18	#ÕÄƒÕºïÕø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell1:22	#ÕÅìÞ¢¼Õø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell2:2	#0-255 255-Õ¢ôÕëì
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell2:16	#ÕÄƒÕºïÕø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\01_Color_Inversion.ipynb:cell2:20	#ÕÅìÞ¢¼Õø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\02_Mosaic_Effect.ipynb:cell2:1	#ÕÄƒÕºïÕø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\02_Mosaic_Effect.ipynb:cell3:1	#Ú®¼ÞÁøÕàïÕø¥ÕâÅ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\06_Color_Style_Adjustment.ipynb:cell1:10	#rgb -ÒÇïRGB new ÔÇ£ÞôØÞë▓ÔÇØ
+06.Open_source_cv_fundamentals_course\C.Image_Processing_Text_Drawing\Additional_gameplay\07_Oil_Painting_Effect.ipynb:cell1:29	# þ«ÇÕîû ÕØçÕÇ╝
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\01_Color_Image_Histogram.ipynb:cell3:1	#ravel() õ║îþ╗┤ÚÖìõ©Çþ╗┤  256þü░Õ║ªþ║ºþÜäÕêåþ╗äµâàÕåÁ 2D to 1D Grouping of 256 gray levels
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:17	#pltþ╗ÿÕêÂÕëìÕÉÄõ©ñÕ╝áÕø¥þëçµÿ¥þñ║µòêµ×£ Display effect of two pictures before and after plt drawing
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:18	#µ║ÉÕø¥µÿ¥þñ║ Display source image
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:19	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:20	# õ©ÇÞíîõ©ñÕêùþ¼¼õ©Çõ©¬ The first one of two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:23	#þü░Õ║ª þø┤µû╣Õø¥ÕØçÞííÕîû Grayscale Histogram Equalization
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell2:24	# õ©ÇÞíîõ©ñÕêùþ¼¼õ║îõ©¬ The second one in one row and two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:6	#ÚÇÜÚüôÕêåÞºú Channel decomposition
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:10	# ÚÇÜÚüôÕÉêµêÉ Channel synthesis
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:16	#pltþ╗ÿÕêÂÕëìÕÉÄõ©ñÕ╝áÕø¥þëçµÿ¥þñ║µòêµ×£
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:17	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:18	# õ©ÇÞíîõ©ñÕêùþ¼¼õ©Çõ©¬ The first one of two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:20	# õ©ÇÞíîõ©ñÕêùþ¼¼õ║îõ©¬ The second one in one row and two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell4:21	#Õ¢®Þë▓ þø┤µû╣Õø¥ÕØçÞííÕîû Color Histogram Equalization
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell6:19	#pltþ╗ÿÕêÂÕëìÕÉÄõ©ñÕ╝áÕø¥þëçµÿ¥þñ║µòêµ×£ Display effect of two pictures before and after plt drawing
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell6:20	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell6:21	# õ©ÇÞíîõ©ñÕêùþ¼¼õ©Çõ©¬ The first one of two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell6:23	# õ©ÇÞíîõ©ñÕêùþ¼¼õ║îõ©¬ The second one in one row and two columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\02_Histogram_Equalization.ipynb:cell6:24	#Õ¢®Þë▓ þø┤µû╣Õø¥ÕØçÞííÕîû Color Histogram Equalization
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell2:1	#Õ░ØÞ»òÕÉæÕÄƒÕø¥µÀ╗Õèáþá┤µìƒ Try adding damage to the original image
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell4:1	#1 ÕØÅÕø¥ 2 µÄ®Þå£ 3 inpaint  1 Bad image 2 Mask 3 Inpaint
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell4:32	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell4:33	# õ©ÇÞíîõ©ëÕêùþ¼¼õ©Çõ©¬  The first one in a row and three columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell4:35	# õ©ÇÞíîõ©ëÕêùþ¼¼õ║îõ©¬ The second one in the third column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\03_Image_Restoration.ipynb:cell4:37	# õ©ÇÞíîõ©ëÕêùþ¼¼õ©ëõ©¬ The third one in a row and three columns
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\04_Brightness_Enhancement.ipynb:cell1:29	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\04_Brightness_Enhancement.ipynb:cell1:30	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬ The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\04_Brightness_Enhancement.ipynb:cell1:32	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell1:1	#Õø¥þëçþÜäþ¥ÄþÖ¢Õà¼Õ╝Å´╝Üp = P*1.4(a)+ b; Image whitening formula: p = P*1.4(a)+ b;
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell1:28	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell1:29	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬  The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell1:31	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell3:12	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell3:13	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬ The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\05_Skin_Smoothing_and_Whitening.ipynb:cell3:15	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell2:12	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell2:13	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬ The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell2:15	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell4:32	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell4:33	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬ The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\06_Gaussian_Blur .ipynb:cell4:35	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\07_Median_Filter.ipynb:cell2:36	#Þ«¥þ¢«þ╗ÿÕø¥Õî║ÕƒƒþÜäÕñºÕ░ÅÕÆîÕâÅþ┤á Set the size and pixels of the drawing area
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\07_Median_Filter.ipynb:cell2:37	# õ©ÇÞíîõ║îÕêùþ¼¼õ©Çõ©¬ The first row and second column
+06.Open_source_cv_fundamentals_course\D.Image_Enhancement\07_Median_Filter.ipynb:cell2:39	# õ©ÇÞíîõ║îÕêùþ¼¼õ║îõ©¬ The second row, second column
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell2:1	# Õ░åÕø¥ÕâÅµò░µì«Þ¢¼µìóõ©║´╝ê1´╝î1024´╝ëÕÉæÚçÅ Convert the image data to a (1, 1024) vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:1	# kNNÕêåþ▒╗ÕÖ¿ kNN Classifier
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:3	#numpyõ©¡shape[0]Þ┐öÕø×µò░þ╗äþÜäÞíîµò░´╝îshape[1]Þ┐öÕø×Õêùµò░ In numpy, shape[0] returns the number of rows in the array, and shape[1] returns the number of columns
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:4	#MDSÚÖìþ╗┤µôìõ¢£ MDS Dimensionality Reduction Operation
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:6	#ÕÄ╗ÚÇåþƒ®ÚÿÁ De-invert matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:8	#õ║îþ╗┤þë╣Õ¥üþø©ÕçÅÕÉÄõ╣ÿµû╣ Subtract two-dimensional features and then square them
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:10	#Þ«íþ«ùÞÀØþª╗ Calculating distance
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:14	#Þ┐öÕø×distanceõ©¡Õàâþ┤áõ╗ÄÕ░ÅÕê░ÕñºµÄÆÕ║ÅÕÉÄþÜäþ┤óÕ╝ò Returns the index of the elements in distance sorted from small to large
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:19	#ÕÅûÕç║Õëìkõ©¬Õàâþ┤áþÜäþ▒╗Õê½ Take out the categories of the first k elements
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell3:22	#reverseÚÖìÕ║ÅµÄÆÕ║ÅÕ¡ùÕà© reverse sort dictionary in descending order
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell4:1	# µÁïÞ»òµëïÕåÖµò░Õ¡ùÞ»åÕê½õ╗úþáü Test the handwritten digit recognition code
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell4:3	#Þ«¡þ╗âÚâ¿Õêå Training
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell4:19	#µÁïÞ»òµò░µì«Õêåþ▒╗þ╗ôµ×£ Test data classification results
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell5:1	# Þ┐ÖÚçîµÿ»õ©║õ║åµÁïÞ»òÕÅûõ©ìÕÉîþÜäkÕÇ╝´╝îÞ»åÕê½þÜäµòêµ×£Õªéõ¢ò Here we want to test the recognition effect with different k values.
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\01_K_in_KNN_Digits.ipynb:cell6:1	# Õ╝ÇÕºïµÁïÞ»ò´╝îõ╝ÜþöƒµêÉµèÿþ║┐Õø¥ Start the test and a line chart will be generated
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell2:1	# Õ░åÕø¥ÕâÅµò░µì«Þ¢¼µìóõ©║´╝ê1´╝î1024´╝ëÕÉæÚçÅ Convert the image data to a (1, 1024) vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:1	# KNNÕêåþ▒╗ÕÖ¿ KNN Classifier
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:4	#numpyõ©¡shape[0]Þ┐öÕø×µò░þ╗äþÜäÞíîµò░´╝îshape[1]Þ┐öÕø×Õêùµò░ In numpy, shape[0] returns the number of rows in the array, and shape[1] returns the number of columns
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:5	#MDSÚÖìþ╗┤µôìõ¢£ MDS Dimensionality Reduction Operation
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:7	#ÕÄ╗ÚÇåþƒ®ÚÿÁ De-invert matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:9	#õ║îþ╗┤þë╣Õ¥üþø©ÕçÅÕÉÄõ╣ÿµû╣ Subtract two-dimensional features and then square them
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:11	#Þ«íþ«ùÞÀØþª╗ Calculating distance
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:15	#Þ┐öÕø×distanceõ©¡Õàâþ┤áõ╗ÄÕ░ÅÕê░ÕñºµÄÆÕ║ÅÕÉÄþÜäþ┤óÕ╝ò Returns the index of the elements in distance sorted from small to large
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:20	#ÕÅûÕç║Õëìkõ©¬Õàâþ┤áþÜäþ▒╗Õê½ Take out the categories of the first k elements
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell3:23	#reverseÚÖìÕ║ÅµÄÆÕ║ÅÕ¡ùÕà© reverse sort dictionary in descending order
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell5:1	#Õø¥ÕâÅµò░µì«Þ¢¼µìóõ©║txtµûçõ╗Â Convert image data to txt file
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell6:1	#Þ¢¼µìóÕø¥þëçÞ¢¼ÕîûµêÉ32*32µò░þ╗ä Convert the image into a 32*32 array
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell7:1	#Þ«¡þ╗âÚâ¿Õêå Training
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\01_KNN_Digit_Recog\02_KNN_Personal_Handwriting.ipynb:cell8:1	#µÁïÞ»òµò░µì«Õêåþ▒╗þ╗ôµ×£ Test data classification results
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:1	# õ¢┐þö¿LeNet5þÜäõ©âÕ▒éÕìÀþº»þÑ×þ╗Åþ¢æþ╗£þö¿õ║ÄMNISTµëïÕåÖµò░Õ¡ùÞ»åÕê½
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:9	#Þ»╗ÕÅûÞ«¡þ╗âµò░µì«Õê░mnistÕÅÿÚçÅÚçî Read training data into the mnist variable
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:12	# õ©║Þ¥ôÕàÑÕø¥ÕâÅÕÆîþø«µáçÞ¥ôÕç║þ▒╗Õê½ÕêøÕ╗║Þèéþé╣ Create nodes for input images and target output categories
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:13	# Þ«¡þ╗âµëÇÚ£Çµò░µì«  Õìáõ¢ìþ¼ª Data required for training Placeholder
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:14	# Þ«¡þ╗âµëÇÚ£Çµáçþ¡¥µò░µì«  Õìáõ¢ìþ¼ª Placeholder for label data required for training
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:17	# *************** µ×äÕ╗║ÕñÜÕ▒éÕìÀþº»þ¢æþ╗£ *************** #
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:20	# µØâÚçìÒÇüÕüÅþ¢«ÒÇüÕìÀþº»ÕÅèµ▒áÕîûµôìõ¢£ÕêØÕºïÕîû,õ╗ÑÚü┐ÕàìÕ£¿Õ╗║þ½ïµ¿íÕ×ïþÜäµùÂÕÇÖÕÅìÕñìÕüÜÕêØÕºïÕîûµôìõ¢£
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:24	# ÕÅûÚÜÅµ£║ÕÇ╝´╝îþ¼ªÕÉêÕØçÕÇ╝õ©║0´╝îµáçÕçåÕÀ«stddevõ©║0.1 Take a random value with a mean of 0 and a standard deviation of 0.1
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:31	# x þÜäþ¼¼õ©Çõ©¬ÕÅéµò░õ©║Õø¥þëçþÜäµò░ÚçÅ´╝îþ¼¼õ║îÒÇüõ©ëõ©¬ÕÅéµò░ÕêåÕê½õ©║Õø¥þëçÚ½ÿÕ║ªÕÆîÕ«¢Õ║ª´╝îþ¼¼Õøøõ©¬ÕÅéµò░õ©║Õø¥þëçÚÇÜÚüôµò░ÒÇé
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:32	# W þÜäÕëìõ©ñõ©¬ÕÅéµò░õ©║ÕìÀþº»µá©Õ░║Õ»©´╝îþ¼¼õ©ëõ©¬ÕÅéµò░õ©║Õø¥ÕâÅÚÇÜÚüôµò░´╝îþ¼¼Õøøõ©¬ÕÅéµò░õ©║ÕìÀþº»µá©µò░ÚçÅ
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:33	# stridesõ©║ÕìÀþº»µ¡ÑÚò┐´╝îÕàÂþ¼¼õ©ÇÒÇüÕøøõ©¬ÕÅéµò░Õ┐àÚí╗õ©║1´╝îÕøáõ©║ÕìÀþº»Õ▒éþÜäµ¡ÑÚò┐ÕÅ¬Õ»╣þƒ®ÚÿÁþÜäÚò┐ÕÆîÕ«¢µ£ëµòê
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:34	# paddingÞí¿þñ║ÕìÀþº»þÜäÕ¢óÕ╝Å´╝îÕì│µÿ»ÕÉªÞÇâÞÖæÞ¥╣þòîÒÇé"SAME"µÿ»ÞÇâÞÖæÞ¥╣þòî´╝îõ©ìÞÂ│þÜäµùÂÕÇÖþö¿0ÕÄ╗Õí½ÕààÕæ¿Õø┤´╝î"VALID"ÕêÖõ©ìÞÇâÞÖæ
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:42	# x ÕÅéµò░þÜäµá╝Õ╝ÅÕÉîtf.nn.conv2dõ©¡þÜäx´╝îksizeõ©║µ▒áÕîûÕ▒éÞ┐çµ╗ñÕÖ¿þÜäÕ░║Õ║ª´╝îstridesõ©║Þ┐çµ╗ñÕÖ¿µ¡ÑÚò┐
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:47	#µèèxµø┤µö╣õ©║4þ╗┤Õ╝áÚçÅ´╝îþ¼¼1þ╗┤õ╗úÞí¿µáÀµ£¼µò░ÚçÅ´╝îþ¼¼2þ╗┤ÕÆîþ¼¼3þ╗┤õ╗úÞí¿Õø¥ÕâÅÚò┐Õ«¢´╝î þ¼¼4þ╗┤õ╗úÞí¿Õø¥ÕâÅÚÇÜÚüôµò░
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:49	# -1Þí¿þñ║õ╗╗µäÅµò░ÚçÅþÜäµáÀµ£¼µò░,ÕñºÕ░Åõ©║28x28´╝îµÀ▒Õ║ªõ©║1þÜäÕ╝áÚçÅ -1 represents any number of samples, a tensor of size 28x28 and depth 1
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:51	# þ¼¼õ©ÇÕ▒é´╝ÜÕìÀþº» First layer: convolution
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:52	# ÕìÀþº»Õ£¿µ»Åõ©¬5x5þÜäpatchõ©¡þ«ùÕç║32õ©¬þë╣Õ¥üÒÇé The convolution computes 32 features in each 5x5 patch.
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:57	# þ¼¼õ║îÕ▒é´╝Üµ▒áÕîû Second layer: pooling
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:60	# þ¼¼õ©ëÕ▒é´╝ÜÕìÀþº» The third layer: convolution
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:66	# þ¼¼ÕøøÕ▒é´╝Üµ▒áÕîû Fourth layer: pooling
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:69	# þ¼¼õ║öÕ▒é´╝ÜÕà¿ConcatenateÕ▒é Layer 5: Fully connected layer
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:76	# Õ£¿Þ¥ôÕç║Õ▒éõ╣ïÕëìÕèáÕàÑdropoutõ╗ÑÕçÅÕ░æÞ┐çµïƒÕÉê Add dropout before the output layer to reduce overfitting
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:80	# þ¼¼Õà¡Õ▒é´╝ÜÕà¿ConcatenateÕ▒é Layer 6: Fully connected layer
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:84	# þ¼¼õ©âÕ▒é´╝ÜÞ¥ôÕç║Õ▒é Layer 7: Output layer
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:87	# *************** Þ«¡þ╗âÕÆîÞ»äõ╝░µ¿íÕ×ï *************** #
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:90	# õ©║Þ«¡þ╗âÞ┐çþ¿ïµîçÕ«Üµ£ÇÕ░ÅÕîûÞ»»ÕÀ«þö¿þÜäµìƒÕñ▒Õç¢µò░´╝îÕì│þø«µáçþ▒╗Õê½ÕÆîÚóäµÁïþ▒╗Õê½õ╣ïÚù┤þÜäõ║ñÕÅëþåÁ
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:94	# õ¢┐þö¿ÕÅìÕÉæõ╝áµÆ¡´╝îÕê®þö¿õ╝ÿÕîûÕÖ¿õ¢┐µìƒÕñ▒Õç¢µò░µ£ÇÕ░ÅÕîû
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:98	# µúÇµÁïµêæõ╗¼þÜäÚóäµÁïµÿ»ÕÉªþ£ƒÕ«×µáçþ¡¥Õî╣Úàì(þ┤óÕ╝òõ¢ìþ¢«õ©ÇµáÀÞí¿þñ║Õî╣Úàì)
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:99	# tf_v1.argmax(y_conv,dimension), Þ┐öÕø×µ£ÇÕñºµò░ÕÇ╝þÜäõ©ïµáç ÚÇÜÕ©©ÕÆîtf.equal()õ©ÇÞÁÀõ¢┐þö¿´╝îÞ«íþ«ùµ¿íÕ×ïÕçåþí«Õ║ª
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:100	# dimension=0 µîëÕêùµë¥  dimension=1 µîëÞíîµë¥
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:106	# þ╗ƒÞ«íµÁïÞ»òÕçåþí«þÄç´╝î Õ░åcorrect_predictionþÜäÕ©âÕ░öÕÇ╝Þ¢¼µìóõ©║µÁ«þé╣µò░µØÑõ╗úÞí¿Õ»╣ÒÇüÚöÖ´╝îÕ╣ÂÕÅûÕ╣│ÕØçÕÇ╝ÒÇé
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:110	# Õ«Üõ╣ësaver Defining saver
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:112	# *************** Õ╝ÇÕºïÞ«¡þ╗âµ¿íÕ×ï *************** #
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:120	# Þ»äõ╝░µ¿íÕ×ïÕçåþí«Õ║ª´╝îµ¡ñÚÿÂµ«Áõ©ìõ¢┐þö¿Dropout Evaluate model accuracy. Dropout is not used at this stage.
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:124	# Þ«¡þ╗âµ¿íÕ×ï´╝îµ¡ñÚÿÂµ«Áõ¢┐þö¿50%þÜäDropout Train the model, using 50% Dropout at this stage
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell2:127	#µ¿íÕ×ïÕé¿Õ¡ÿõ¢ìþ¢« Model storage location
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:15	# õ©║Þ¥ôÕàÑÕø¥ÕâÅÕÆîþø«µáçÞ¥ôÕç║þ▒╗Õê½ÕêøÕ╗║Þèéþé╣ Create nodes for input images and target output categories
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:16	# Þ«¡þ╗âµëÇÚ£Çµò░µì«  Õìáõ¢ìþ¼ª Data required for training Placeholder
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:18	# *************** µ×äÕ╗║ÕñÜÕ▒éÕìÀþº»þ¢æþ╗£ *************** #
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:21	# ÕÅûÚÜÅµ£║ÕÇ╝´╝îþ¼ªÕÉêÕØçÕÇ╝õ©║0´╝îµáçÕçåÕÀ«stddevõ©║0.1 Take a random value with a mean of 0 and a standard deviation of 0.1
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:34	# -1Þí¿þñ║õ╗╗µäÅµò░ÚçÅþÜäµáÀµ£¼µò░,ÕñºÕ░Åõ©║28x28´╝îµÀ▒Õ║ªõ©║1þÜäÕ╝áÚçÅ -1 represents any number of samples, a tensor of size 28x28 and depth 1
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:36	# ÕìÀþº»Õ£¿µ»Åõ©¬5x5þÜäpatchõ©¡þ«ùÕç║32õ©¬þë╣Õ¥üÒÇé The convolution computes 32 features in each 5x5 patch.
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:51	# Õ£¿Þ¥ôÕç║Õ▒éõ╣ïÕëìÕèáÕàÑdropoutõ╗ÑÕçÅÕ░æÞ┐çµïƒÕÉê Add dropout before the output layer to reduce overfitting
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:55	# Õà¿ConcatenateÕ▒é Fully connected layer
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:59	# Þ¥ôÕç║Õ▒é Þ¥ôÕç║Õ▒é
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:60	# tf_v1.nn.softmax()Õ░åþÑ×þ╗Åþ¢æþ╗£þÜäÞ¥ôÕ▒éÕÅÿµêÉõ©Çõ©¬µªéþÄçÕêåÕ©â Convert the input layer of the neural network into a probability distribution
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:63	# Õ«Üõ╣ësaver Defining saver
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:65	# *************** Õ╝ÇÕºïÞ»åÕê½ *************** #
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\02_CNN_LeNet5_Digit_Recog\02CNN.ipynb:cell6:69	#Þ┐ÖÚçîõ¢┐þö¿õ║åõ╣ïÕëìõ┐ØÕ¡ÿþÜäµ¿íÕ×ïÕÅéµò░ The previously saved model parameters are used here
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:15	# open(µûçõ╗ÂÞÀ»Õ¥ä´╝îÞ»╗ÕåÖµá╝Õ╝Å)´╝îþö¿õ║ÄµëôÕ╝Çõ©Çõ©¬µûçõ╗Â´╝îÞ┐öÕø×õ©Çõ©¬µûçõ╗ÂÕ»╣Þ▒í open(file path, read-write format), used to open a file and return a file object
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:16	# rbÞí¿þñ║õ╗Ñõ║îÞ┐øÕêÂÞ»╗µ¿íÕ╝ÅµëôÕ╝Çµûçõ╗Â rb means opening the file in binary read mode
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:21	# structþÜäþö¿µ│òÞ┐ÖÚçîõ©ìÞ»ªÞ┐░ The usage of struct is not described in detail here
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:26	# arrayµ¿íÕØùµÿ»Pythonõ©¡Õ«×þÄ░þÜäõ©ÇþºìÚ½ÿµòêþÜäµò░þ╗äÕ¡ÿÕé¿þ▒╗Õ×ï
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:27	# µëÇµ£ëµò░þ╗äµêÉÕæÿÚâ¢Õ┐àÚí╗µÿ»ÕÉîõ©Çþºìþ▒╗Õ×ï´╝îÕ£¿ÕêøÕ╗║µò░þ╗äµùÂÕ░▒ÕÀ▓þ╗ÅÞºäÕ«Ü
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:28	# BÞí¿þñ║µùáþ¼ªÕÅÀÕ¡ùÞèéÕ×ï´╝îbÞí¿þñ║µ£ëþ¼ªÕÅÀÕ¡ùÞèéÕ×ï
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:36	# closeµû╣µ│òþö¿õ║ÄÕà│Úù¡õ©Çõ©¬ÕÀ▓µëôÕ╝ÇþÜäµûçõ╗Â´╝îÕà│Úù¡ÕÉÄµûçõ╗Âõ©ìÞâ¢ÕåìÞ┐øÞíîÞ»╗ÕåÖµôìõ¢£ The close method is used to close an open file. After closing, the file can no longer be read or written.
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:41	# õ©║Þ«¡þ╗âÚøåÕÆîµÁïÞ»òÚøåÕÉäÕ«Üõ╣ë10õ©¬Õ¡Éµûçõ╗ÂÕñ╣´╝îþö¿õ║ÄÕ¡ÿµö¥õ╗Ä0Õê░9þÜäµëÇµ£ëµò░Õ¡ù´╝îµûçõ╗ÂÕñ╣ÕÉìÕêåÕê½õ©║0-9 # Define 10 subfolders for each training set and test set to store all numbers from 0 to 9, with the folder names 0-9
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:50	# Õ╝ÇÕºïõ┐ØÕ¡ÿÞ«¡þ╗âÕø¥ÕâÅµò░µì« Start saving training image data
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_1.MNIST_Preproc.ipynb:cell2:60	# Õ╝ÇÕºïõ┐ØÕ¡ÿµÁïÞ»òÕø¥ÕâÅµò░µì« Start saving test image data
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:9	# ÞÄÀÕÅûµîçÕ«ÜÞÀ»Õ¥äõ©ïþÜäµëÇµ£ë .png µûçõ╗Â Get all .png files in the specified path
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:13	# Þºúµ×ÉÕç║ .png Õø¥þëçµûçõ╗ÂþÜäÕÉìþº░ Parse the name of the .png image file
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:18	# Õ░å 28px * 28px þÜäÕø¥ÕâÅµò░µì«Þ¢¼µìóµêÉ 1*784 þÜä numpy ÕÉæÚçÅ Convert 28px * 28px image data into 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:19	# ÕÅéµò░´╝ÜimgFile--Õø¥ÕâÅÕÉì  Õªé´╝Ü1.png Parameter: imgFile--image name, such as: 1.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:20	# Þ┐öÕø×´╝Ü1*784 þÜä numpy ÕÉæÚçÅ Returns: 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:24	# 28px * 28px þü░Õ║ªÕø¥ÕâÅ 28px * 28px grayscale image
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:25	# Õ»╣þü░Õ║ªÕÇ╝Þ┐øÞíîÕ¢Æõ©ÇÕîû Normalize the grayscale value
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:26	# 1 * 784 þƒ®ÚÿÁ 1 * 784 matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:30	# Þ»╗ÕÅûõ©Çõ©¬þ▒╗Õê½þÜäµëÇµ£ëµò░µì«Õ╣ÂÞ¢¼µìóµêÉþƒ®ÚÿÁ Read all the data of a category and convert it into a matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:31	# ÕÅéµò░´╝Üparameter:
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:32	#    basePath: Õø¥ÕâÅµò░µì«µëÇÕ£¿þÜäÕƒ║µ£¼ÞÀ»Õ¥ä basePath: The base path where the image data is located
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:35	#    cla´╝Üþ▒╗Õê½ÕÉìþº░ cla: Category name
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:37	# Þ┐öÕø×´╝ÜµƒÉõ©Çþ▒╗Õê½þÜäµëÇµ£ëµò░µì«----[µáÀµ£¼µò░ÚçÅ*(Õø¥ÕâÅÕ«¢xÕø¥ÕâÅÚ½ÿ)] þƒ®ÚÿÁ Returns: All data of a certain category----[sample number*(image width x image height)] matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:39	# Õ¡ÿµö¥þ▒╗µáçþ¡¥ Storage label
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:41	# dataNum * 784 þÜäþƒ®ÚÿÁ Matrix of dataNum * 784
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:44	# Õ¥ùÕê░ Õ¢ôÕëìµò░Õ¡ùþÜäµò░Õ¡ùþ╝ûÕÅÀ.png Get the digital number of the current number.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:47	# classTag = imgName.split(".")[0].split("_")[0]  # Õ¥ùÕê░ þ▒╗µáçþ¡¥(µò░Õ¡ù) Get class label (number)
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:55	# Þ»╗ÕÅûÞ«¡þ╗âµò░µì« Reading training data
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_2.SVM_Digits.ipynb:cell2:159	# ÕêøÕ╗║µ¿íÕ×ï Creating the Model
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:8	#Õ┐¢þòÑÞ¡ªÕæè Ignore warnings
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:12	# ÞÄÀÕÅûµîçÕ«ÜÞÀ»Õ¥äõ©ïþÜäµëÇµ£ë .png µûçõ╗Â Get all .png files in the specified path
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:16	# Þºúµ×ÉÕç║ .png Õø¥þëçµûçõ╗ÂþÜäÕÉìþº░ Parse the name of the .png image file
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:20	# Õ░å 28px * 28px þÜäÕø¥ÕâÅµò░µì«Þ¢¼µìóµêÉ 1*784 þÜä numpy ÕÉæÚçÅ Convert 28px * 28px image data into 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:21	# ÕÅéµò░´╝ÜimgFile--Õø¥ÕâÅÕÉì  Õªé´╝Ü0_1.png Parameter: imgFile--image name, such as: 0_1.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:22	# Þ┐öÕø×´╝Ü1*784 þÜä numpy ÕÉæÚçÅ Returns: 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:26	# 28px * 28px þü░Õ║ªÕø¥ÕâÅ 28px * 28px grayscale image
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:27	# Õ»╣þü░Õ║ªÕÇ╝Þ┐øÞíîÕ¢Æõ©ÇÕîû Normalize the grayscale value
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:28	# 1 * 400 þƒ®ÚÿÁ 1 * 400 matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:31	# Þ»╗ÕÅûõ©Çõ©¬þ▒╗Õê½þÜäµëÇµ£ëµò░µì«Õ╣ÂÞ¢¼µìóµêÉþƒ®ÚÿÁ Read all the data of a category and convert it into a matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:32	# ÕÅéµò░´╝Ü parameter:
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:33	#    basePath: Õø¥ÕâÅµò░µì«µëÇÕ£¿þÜäÕƒ║µ£¼ÞÀ»Õ¥ä basePath: The base path where the image data is located
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:36	#    cla´╝Üþ▒╗Õê½ÕÉìþº░ cla: Category name
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:38	# Þ┐öÕø×´╝ÜµƒÉõ©Çþ▒╗Õê½þÜäµëÇµ£ëµò░µì«----[µáÀµ£¼µò░ÚçÅ*(Õø¥ÕâÅÕ«¢xÕø¥ÕâÅÚ½ÿ)] þƒ®ÚÿÁ Returns: All data of a certain category----[sample number*(image width x image height)] matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:40	# Õ¡ÿµö¥þ▒╗µáçþ¡¥ Storage label
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:42	# dataNum * 784 þÜäþƒ®ÚÿÁ Matrix of dataNum * 784
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:45	# Õ¥ùÕê░ Õ¢ôÕëìµò░Õ¡ùþÜäµò░Õ¡ùþ╝ûÕÅÀ.png Get the digital number of the current number.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:48	# classTag = imgName.split(".")[0].split("_")[0]  # Õ¥ùÕê░ þ▒╗µáçþ¡¥(µò░Õ¡ù) Get class label (number)
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:65	#ÕèáÞ¢¢µ¿íÕ×ï Loading the model
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:106	# Õ░åµ¡úþí«þÜäµò░ÚçÅÞ«¥þ¢«õ©║þ╗┐Þë▓ Set the correct amount to green
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:107	# Õ░åÚöÖÞ»»þÜäµò░ÚçÅõ©║þ║óÞë▓  The wrong number is colored red
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:108	# µÿ¥þñ║Õø¥õ¥ïþÜäõ¢ìþ¢«´╝îÞ┐ÖÚçîõ©║ÕÅ│õ©ïµû╣ Displays the location of the legend, here is the lower right
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:110	# xÞ¢┤µáçþ¡¥ x-axis label
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_3.SVM_MNIST.ipynb:cell2:111	# yÞ¢┤µáçþ¡¥ y-axis label
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:9	# ÞÄÀÕÅûµîçÕ«ÜÞÀ»Õ¥äõ©ïþÜäµëÇµ£ë .png µûçõ╗Â Get all .png files in the specified path
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:13	# Þºúµ×ÉÕç║ .png Õø¥þëçµûçõ╗ÂþÜäÕÉìþº░ Parse the name of the .png image file
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:18	# Õ░å 28px * 28px þÜäÕø¥ÕâÅµò░µì«Þ¢¼µìóµêÉ 1*784 þÜä numpy ÕÉæÚçÅ Convert 28px * 28px image data into 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:19	# ÕÅéµò░´╝ÜimgFile--Õø¥ÕâÅÕÉì  Õªé´╝Ü0_1.png Parameter: imgFile--image name, such as: 0_1.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:20	# Þ┐öÕø×´╝Ü1*784 þÜä numpy ÕÉæÚçÅ Returns: 1*784 numpy vector
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:24	# 28px * 28px þü░Õ║ªÕø¥ÕâÅ 28px * 28px grayscale image
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:25	# Õ»╣þü░Õ║ªÕÇ╝Þ┐øÞíîÕ¢Æõ©ÇÕîû Normalize the grayscale value
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:26	# 1 * 400 þƒ®ÚÿÁ 1 * 400 matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:30	# Þ»╗ÕÅûõ©Çõ©¬þ▒╗Õê½þÜäµëÇµ£ëµò░µì«Õ╣ÂÞ¢¼µìóµêÉþƒ®ÚÿÁ Read all the data of a category and convert it into a matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:31	# ÕÅéµò░´╝Ü parameter:
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:32	#    basePath: Õø¥ÕâÅµò░µì«µëÇÕ£¿þÜäÕƒ║µ£¼ÞÀ»Õ¥ä basePath: The base path where the image data is located
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:35	#    cla´╝Üþ▒╗Õê½ÕÉìþº░ cla: Category name
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:37	# Þ┐öÕø×´╝ÜµƒÉõ©Çþ▒╗Õê½þÜäµëÇµ£ëµò░µì«----[µáÀµ£¼µò░ÚçÅ*(Õø¥ÕâÅÕ«¢xÕø¥ÕâÅÚ½ÿ)] þƒ®ÚÿÁ Returns: All data of a certain category----[sample number*(image width x image height)] matrix
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:39	# Õ¡ÿµö¥þ▒╗µáçþ¡¥ Storage label
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:41	# dataNum * 784 þÜäþƒ®ÚÿÁ Matrix of dataNum * 784
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:44	# Õ¥ùÕê░ Õ¢ôÕëìµò░Õ¡ùþÜäµò░Õ¡ùþ╝ûÕÅÀ.png Get the digital number of the current number.png
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:47	# classTag = imgName.split(".")[0].split("_")[0]  # Õ¥ùÕê░ þ▒╗µáçþ¡¥(µò░Õ¡ù) Get class label (number)
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:56	#Õø¥þëçÞÀ»Õ¥ä Image Path
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:59	#ÕèáÞ¢¢µ¿íÕ×ï Loading the model
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:61	#ÞÄÀÕÅûµûçõ╗ÂÕêùÞí¿ Get a list of files
+06.Open_source_cv_fundamentals_course\E.Machine_Learning\03_SVM_Digit_Recog\03_4.SVM_Personal.ipynb:cell2:67	#ÚóäµÁïþ╗ôµ×£ forecast result
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell1:6	#Þ«¥þ¢«µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â Set up the camera display component
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell2:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:1	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0 Open the camera /dev/video0
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:4	#Þ«¥þ¢«Õø¥ÕâÅÕ«¢Õ║ª Set the image width
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:5	#Þ«¥þ¢«Õø¥ÕâÅÚ½ÿÕ║ª Set the image height
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:9	# image.set(5, 30)  #Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:11	# image.set(cv2.CAP_PROP_BRIGHTNESS, 40) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:12	# image.set(cv2.CAP_PROP_CONTRAST, 50)   #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:13	# image.set(cv2.CAP_PROP_EXPOSURE, 156)  #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell3:15	#Þ»╗ÕÅûµæäÕâÅÕñ┤µò░µì« Reading camera data
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell4:2	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+07.AI_Visual_Recognition\01.Camera_Driving\01_Camera_Driving.ipynb:cell5:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell2:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell2:7	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:1	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0 Open the camera /dev/video0
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:4	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:6	#Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:7	#Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:8	#Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell5:11	#CSIµæäÕâÅÕñ┤µëôÕ╝Çµû╣Õ╝Å CSI camera opening method
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:2	# Ú╗ÿÞ«ñÚÇëµï®þ║óÞë▓þÜä´╝îµâ│Þ»åÕê½ÕàÂõ╗ûÞ»Àµ│¿Úçèõ©ïÚØóþ║óÞë▓Õî║Úù┤õ╗úþáü´╝îµö¥Õ╝ÇÕÉÄÚØóÕàÂõ╗ûÕî║Úù┤õ╗úþáüµ«Á The red one is selected by default. If you want to identify other codes, please comment the red code section below and release the other code sections below.
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:3	# þ║óÞë▓Õî║Õƒƒ Red Zone
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:8	# #þ╗┐Þë▓Õî║Úù┤ Green Zone
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:12	# #ÞôØÞë▓Õî║Úù┤ Blue Zone
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:16	# #Ú╗äÞë▓Õî║Úù┤ Yellow Zone
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell7:20	# #µ®ÖÞë▓Õî║Úù┤ Orange Zone
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell9:5	#USBµæäÕâÅÕñ┤ USB Camera
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell9:6	#frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell9:20	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell13:2	#USBµæäÕâÅÕñ┤  USB Camera            #õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿ Remember to release the object after using it, otherwise the object module will be occupied by the next program, making it unusable.
+07.AI_Visual_Recognition\02.Color_Recog\02_color_recognition+circle.ipynb:cell13:4	#CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell1:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ôÕÅèþø©Õà│Õ║ô Import the Raspbot library and related libraries
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell1:6	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í bot Create the Raspbot object bot
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell1:10	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell2:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell2:7	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell4:10	# """if it returns a number greater than one, you're in trouble, Õªéµ×£Õ«âÞ┐öÕø×õ©Çõ©¬Õñºõ║Ä 1 þÜäµò░Õ¡ù´╝îõ¢áÕ░▒µ£ëÚ║╗þâªõ║å´╝î
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell4:11	# and you should call it again with exc=NULL to revert the effect õ¢áÕ║öÞ»ÑÕåìµ¼íÞ░âþö¿Õ«âÕ╣ÂÞ«¥þ¢« exc=NULL µØÑµüóÕñìµòêµ×£"""
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell7:1	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0 Open the camera /dev/video0
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell7:5	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell7:7	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell7:8	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell7:9	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell10:1	#Þ¢¼ÕÉæPIDÞ¥ôÕç║ÕÇ╝ Steering PID output value
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell13:3	#USBµæäÕâÅÕñ┤ USB Camera
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell13:4	# frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell13:15	# µîëÚÆ«ÕêçµìóÕ╝ÇÕà│ Push button switch
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell13:20	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell20:64	#þ║óÞë▓ red
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell20:81	#þ╗┐Þë▓ green
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell20:98	#ÞôØÞë▓ blue
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell20:115	#Ú╗äÞë▓ yellow
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell22:7	#USBµæäÕâÅÕñ┤ USB Camera
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell22:8	# frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell22:17	# µîëÚÆ«ÕêçµìóÕ╝ÇÕà│ Push button switch
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell22:22	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell26:2	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell27:3	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+07.AI_Visual_Recognition\02.Color_Recog\03_color_recognition+hsv.ipynb:cell27:6	#CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell1:1	# Õ»╝ÕàÑÕ║ô Importing libraries
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell1:7	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell1:10	# ÕêøÕ╗║RaspbotÕ»╣Þ▒í
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell1:18	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell1:23	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell2:1	#bgr8Þ¢¼jpegµá╝Õ╝Å  bgr8 to jpeg format
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:1	#USBµæäÕâÅÕñ┤µëôÕ╝Çµû╣Õ╝Å USB camera opening method
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:3	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0 Open the camera /dev/video0
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:6	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:8	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:9	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:10	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell4:17	#CSIµæäÕâÅÕñ┤µëôÕ╝Çµû╣Õ╝Å CSI camera opening method
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:1	# Úó£Þë▓Õê░þü»þÅáÚó£Þë▓þ╝ûÕÅÀþÜäµÿáÕ░ä
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:9	# ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:13	# ÕêåÚàìþü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:14	# Õëì 5 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:16	# ÕÉÄ 5 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:20	# ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:25	# ÕêåÚàìþü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:26	# Õëì 3 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:28	# õ©¡ 4 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:30	# ÕÉÄ 3 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:34	# ÞÄÀÕÅûÚó£Þë▓Õ»╣Õ║öþÜäþü»þÅáÚó£Þë▓þ╝ûÕÅÀ
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:40	# ÕêåÚàìþü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:41	# Õëì 3 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:43	# ÕÉÄ 2 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:45	# ÕÉÄ 2 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell6:47	# ÕÉÄ 3 õ©¬þü»þÅá
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell9:2	# þö¿õ║ÄÕ¡ÿÕé¿µúÇµÁïÕê░þÜäÚó£Þë▓ÕÉìþº░
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell9:9	# frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell9:14	# Õªéµ×£ÕêùÞí¿õ©¡µ£ë4õ©¬Õàâþ┤á
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell9:35	# µëôÕì░Õê░OLEDÕ▒ÅÕ╣òõ©è
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell9:40	# µúÇµƒÑµÿ»ÕÉªµ£ëÞÂ│ÕñƒþÜäÚó£Þë▓µíåÞó½µúÇµÁïÕê░
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell12:2	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell12:6	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\02.Color_Recog\color_detection.ipynb:cell12:9	#CSIµæäÕâÅÕñ┤ CSI Camera
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell1:1	#Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell2:2	# Õ«Üõ╣ëµæäÕâÅÕñ┤Õ»╣Þ▒í´╝îÕÅéµò░0Þí¿þñ║þ¼¼õ©Çõ©¬µæäÕâÅÕñ┤ Define the camera object, parameter 0 represents the first camera
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell2:5	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell2:7	# cap.set(cv2.CAP_PROP_BRIGHTNESS, 60) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell2:8	# cap.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell2:9	# cap.set(cv2.CAP_PROP_EXPOSURE, 156)  #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell8:56	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell9:2	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition.ipynb:cell9:6	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell2:1	#Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell3:2	# Õ«Üõ╣ëµæäÕâÅÕñ┤Õ»╣Þ▒í´╝îÕÅéµò░0Þí¿þñ║þ¼¼õ©Çõ©¬µæäÕâÅÕñ┤ Define the camera object, parameter 0 represents the first camera
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell3:5	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell3:7	# cap.set(cv2.CAP_PROP_BRIGHTNESS, 60) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell3:8	# cap.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell3:9	# cap.set(cv2.CAP_PROP_EXPOSURE, 156)  #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:30	# Õ║öþö¿ÚØ×µ×üÕñºÕÇ╝µèæÕêÂ
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:34	# µá╣µì«Ú£ÇÞªüÞ«¥þ¢«µ£ÇÕñºÞ¥ôÕç║µò░ÚçÅ
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:35	# Þ░âµò┤ÚçìÕÅáÚÿêÕÇ╝
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:37	# õ¢┐þö¿ tf.gather µØÑÚ½ÿµòêÕ£░Õ║öþö¿þ┤óÕ╝ò
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:42	# Õ£¿õ╝ÜÞ»Øõ©¡Þ┐ÉÞíîÞ┐çµ╗ñµôìõ¢£
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:49	# ÕÅ»ÞºåÕîû
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell9:76	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell10:2	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\04.Tensorflow_object_recognition\04_object_recognition_nms.ipynb:cell10:6	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell1:1	#Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell1:7	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell3:11	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:6	# µÅÉÕÅûõ║îþ╗┤þáüþÜäÞ¥╣þòîµíåþÜäõ¢ìþ¢« Extract the position of the bounding box of the QR code
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:7	# þö╗Õç║Õø¥ÕâÅõ©¡µØíÕ¢óþáüþÜäÞ¥╣þòîµíå Draw the bounding box of the barcode in the image
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:11	# µÅÉÕÅûõ║îþ╗┤þáüµò░µì«õ©║Õ¡ùÞèéÕ»╣Þ▒í´╝îµëÇõ╗ÑÕªéµ×£µêæõ╗¼µâ│Õ£¿Þ¥ôÕç║Õø¥ÕâÅõ©è Extract the QR code data as a bytes object, so if we want to output it on the image
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:12	# þö╗Õç║µØÑ´╝îÕ░▒Ú£ÇÞªüÕàêÕ░åÕ«âÞ¢¼µìóµêÉÕ¡ùþ¼ªõ©▓ To draw it, you need to convert it into a string first
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:17	# þ╗ÿÕç║Õø¥ÕâÅõ©èµØíÕ¢óþáüþÜäµò░µì«ÕÆîµØíÕ¢óþáüþ▒╗Õ×ï Draw the barcode data and barcode type on the image
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:21	# ÕÉæþ╗êþ½»µëôÕì░µØíÕ¢óþáüµò░µì«ÕÆîµØíÕ¢óþáüþ▒╗Õ×ï Print barcode data and barcode type to the terminal
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:36	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:39	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:42	# camera.set(cv2.CAP_PROP_BRIGHTNESS, 40) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:43	# camera.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:44	# camera.set(cv2.CAP_PROP_EXPOSURE, 156) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:57	# Þ»╗ÕÅûÕ¢ôÕëìÕ©º Read the current frame
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:60	# Þ¢¼õ©║þü░Õ║ªÕø¥ÕâÅ Convert to grayscale image
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:66	# Õªéµ×£µîëÚö«qÕêÖÞÀ│Õç║µ£¼µ¼íÕ¥¬þÄ» If you press the q key, you will exit this loop.
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell5:72	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell8:1	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell8:4	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\05.QR_code_recognition\05_QR_code_recognition.ipynb:cell8:8	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell2:1	#µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â Camera display assembly
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell3:1	#µëôÕ╝ÇµæäÕâÅÕñ┤/dev/video0 Open the camera /dev/video0
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell3:4	#Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0  Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell3:5	#Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell3:6	#Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell4:1	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:2	#µúÇµÁïõ║║Þä© Detecting faces
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:3	#µúÇµÁïµê┤þ£╝Úò£þÜäþ£╝þØø Detecting eyes with glasses
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:8	# µèèÕø¥ÕâÅÞ¢¼õ©║Ú╗æþÖ¢Õø¥ÕâÅ Convert the image to black and white
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:10	#         # µúÇµÁïÕø¥ÕâÅõ©¡þÜäµëÇµ£ëÞíîõ║║ Detect all pedestrians in the image
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:16	# 1. imageõ©║Þ¥ôÕàÑþÜäþü░Õ║ªÕø¥ÕâÅ
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:17	# 2. objectsõ©║Õ¥ùÕê░Þó½µúÇµÁïþë®õ¢ôþÜäþƒ®Õ¢óµíåÕÉæÚçÅþ╗ä
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:18	# 3. scaleFactorõ©║µ»Åõ©Çõ©¬Õø¥ÕâÅÕ░║Õ║ªõ©¡þÜäÕ░║Õ║ªÕÅéµò░´╝îÚ╗ÿÞ«ñÕÇ╝õ©║1.1ÒÇéscale_factorÕÅéµò░ÕÅ»õ╗ÑÕå│Õ«Üõ©ñõ©¬õ©ìÕÉîÕñºÕ░ÅþÜäþ¬ùÕÅúµë½µÅÅõ╣ïÚù┤µ£ëÕñÜÕñºþÜäÞÀ│ÞÀâ´╝îÞ┐Öõ©¬ÕÅéµò░Þ«¥þ¢«þÜäÕñº´╝îÕêÖµäÅÕæ│þØÇÞ«íþ«ùõ╝ÜÕÅÿÕ┐½´╝îõ¢åÕªéµ×£þ¬ùÕÅúÚöÖÞ┐çõ║åµƒÉõ©¬ÕñºÕ░ÅþÜäõ║║Þä©´╝îÕêÖÕÅ»Þâ¢õ©óÕñ▒þë®õ¢ôÒÇé
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:19	# 4. minNeighborsÕÅéµò░õ©║µ»Åõ©Çõ©¬þ║ºÞüöþƒ®Õ¢óÕ║öÞ»Ñõ┐ØþòÖþÜäÚé╗Þ┐æõ©¬µò░´╝êµ▓íÞâ¢þÉåÞºúÞ┐Öõ©¬ÕÅéµò░´╝î-_-|||´╝ë´╝îÚ╗ÿÞ«ñõ©║3ÒÇéminNeighborsµÄºÕêÂþØÇÞ»»µúÇµÁï´╝îÚ╗ÿÞ«ñÕÇ╝õ©║3Þí¿µÿÄÞç│Õ░æµ£ë3µ¼íÚçìÕÅáµúÇµÁï´╝îµêæõ╗¼µëìÞ«ñõ©║õ║║Þä©þí«Õ«×Õ¡ÿÒÇé
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:20	# 5. minSizeõ©║þø«µáçþÜäµ£ÇÕ░ÅÕ░║Õ»©
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:21	# 6. minSizeõ©║þø«µáçþÜäµ£ÇÕñºÕ░║Õ»©
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:32	#þ╗┐Þë▓þ║┐µíåµíåÕç║µúÇµÁïÕê░þÜäõ║║Þä©
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell6:36	#ÞôØÞë▓þ║┐µíåµíåÕç║µúÇµÁïÕê░þÜäµê┤þ£╝Úò£þÜäþ£╝þØø
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell7:2	#ÕÉ»Õè¿þ║┐þ¿ï Starting a Thread
+07.AI_Visual_Recognition\06.Face_recognition\06_Face_recognition.ipynb:cell8:1	#þ╗ôµØƒÞ┐øþ¿ï´╝îÚçèµö¥µæäÕâÅÕñ┤´╝îÚ£ÇÞªüþ╗ôµØƒµùÂµëºÞíî End the process, release the camera, and execute when it is finished
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell1:1	# Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell1:7	# Õ»╝ÕàÑþ╗äõ╗Â Importing Components
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell1:9	#Þ«¥þ¢«µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â  Set up the camera display component
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell1:11	# Õ»╝ÕàÑcvþø©Õà│Õ║ô Import cv related libraries
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell1:17	# Õ»╝ÕàÑõ¥ØÞÁûÕîà Import dependency packages
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell2:1	# Õ░åBGRÕø¥ÕâÅÞ¢¼µìóõ©║JPEGµá╝Õ╝ÅþÜäÕ¡ùÞèéµÁü Convert a BGR image to a JPEG byte stream
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell2:5	# Õ£¿Õø¥ÕâÅõ©èþ╗ÿÕêÂÞ¢ªþëîµíåÕÅèµûçÕ¡ù Draw the license plate frame and text on the image
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:8	# õ©¡µûçÕ¡ùõ¢ôÕèáÞ¢¢ Chinese font loading
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:10	# Õ«×õ¥ïÕîûÞ»åÕê½Õ»╣Þ▒í Instantiate the recognition object
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:14	# Õ«Üõ╣ëµæäÕâÅÕñ┤Õ»╣Þ▒í´╝îÕÅéµò░0Þí¿þñ║þ¼¼õ©Çõ©¬µæäÕâÅÕñ┤´╝îÚ╗ÿÞ«ñ640x480 Define the camera object. Parameter 0 indicates the first camera. The default resolution is 640x480.
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:20	# µëºÞíîÞ»åÕê½þ«ùµ│ò
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:22	# Þ«íþ«ùÕ©ºþÄç
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:28	# ÕêØÕºïÕîûÕø¥ÕâÅÕÅÿÚçÅ Initialize image variables
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:29	# õ¢┐þö¿ÕÄƒÕºïÕ©ºõ¢£õ©║Ú╗ÿÞ«ñÕø¥ÕâÅ Use original frame as default image
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell3:57	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell4:1	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell4:4	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Camera-Based_License_plate_recognition\07_Camera-Based_License_plate_recognition.ipynb:cell4:8	#µ£ÇÕÉÄÚ£ÇÞªüÚçèµö¥µÄëµæäÕâÅÕñ┤þÜäÕìáþö¿ Finally, you need to release the camera's occupancy
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell1:1	# Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell1:7	# Õ»╝ÕàÑþ╗äõ╗Â Importing Components
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell1:9	#Þ«¥þ¢«µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â Set up the camera display component
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:1	# Õ»╝ÕàÑcvþø©Õà│Õ║ô Import cv related libraries
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:7	# Õ»╝ÕàÑõ¥ØÞÁûÕîà Import dependency packages
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:10	# Õ░åBGRÕø¥ÕâÅÞ¢¼µìóõ©║JPEGµá╝Õ╝ÅþÜäÕ¡ùÞèéµÁü Convert a BGR image to a JPEG byte stream
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:14	# Õ£¿Õø¥ÕâÅõ©èþ╗ÿÕêÂÞ¢ªþëîµíåÕÅèµûçÕ¡ù Draw the license plate frame and text on the image
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:26	# õ©¡µûçÕ¡ùõ¢ôÕèáÞ¢¢ Chinese font loading
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:29	# Õ«×õ¥ïÕîûÞ»åÕê½Õ»╣Þ▒í Instantiate the recognition object
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:31	# Þ»╗ÕÅûÕø¥þëç Reading pictures
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:35	# µëºÞíîÞ»åÕê½þ«ùµ│ò Execute the recognition algorithm
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:38	# Þºúµ×Éµò░µì«Õ╣Âþ╗ÿÕêÂ Parsing and plotting data
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell2:49	# µÿ¥þñ║µúÇµÁïþ╗ôµ×£ Display test results
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell3:1	# þ╗ôµØƒ Finish
+07.AI_Visual_Recognition\07.License_plate_recognition\07.Image-Based_License_plate_recognition\07_Image-Based_License_plate_recognition.ipynb:cell3:2	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell2:1	#Õ»╝ÕàÑþø©Õà│þÜäµ¿íÕØù   Import related modules
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell2:8	# Õ»╝ÕàÑoledÕ▒ÅÕ╣òÕ║ô Import oled screen library
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell3:4	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell3:6	# g_camera.set(cv2.CAP_PROP_BRIGHTNESS, 40) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell3:7	# g_camera.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell3:8	# g_camera.set(cv2.CAP_PROP_EXPOSURE, 156) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell6:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell8:26	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+07.AI_Visual_Recognition\mediapipe\11.gesture_recognition\11_gesture_recognition.ipynb:cell9:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿  Release resources
+07.AI_Visual_Recognition\mediapipe\12.Face_detection\12_Face_detection.ipynb:cell1:3	#Õ»╝ÕàÑþø©Õà│þÜäµ¿íÕØù Import related modules
+07.AI_Visual_Recognition\mediapipe\12.Face_detection\12_Face_detection.ipynb:cell1:11	#Þ«¥þ¢«µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â Set up the camera display component
+07.AI_Visual_Recognition\mediapipe\12.Face_detection\12_Face_detection.ipynb:cell2:1	# Õ░åBGRÕø¥ÕâÅÞ¢¼µìóõ©║JPEGµá╝Õ╝ÅþÜäÕ¡ùÞèéµÁü Convert a BGR image to a JPEG byte stream
+07.AI_Visual_Recognition\mediapipe\12.Face_detection\12_Face_detection.ipynb:cell7:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+07.AI_Visual_Recognition\mediapipe\13.Face_effects\13_Face_effects.ipynb:cell1:3	#Õ»╝ÕàÑþø©Õà│þÜäµ¿íÕØù Import related modules
+07.AI_Visual_Recognition\mediapipe\13.Face_effects\13_Face_effects.ipynb:cell1:12	#Þ«¥þ¢«µæäÕâÅÕñ┤µÿ¥þñ║þ╗äõ╗Â Set up the camera display component
+07.AI_Visual_Recognition\mediapipe\13.Face_effects\13_Face_effects.ipynb:cell2:1	# Õ░åBGRÕø¥ÕâÅÞ¢¼µìóõ©║JPEGµá╝Õ╝ÅþÜäÕ¡ùÞèéµÁü Convert a BGR image to a JPEG byte stream
+07.AI_Visual_Recognition\mediapipe\13.Face_effects\13_Face_effects.ipynb:cell7:2	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell2:1	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô Import the Raspbot library
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell2:3	# ÕêøÕ╗║RosmasterÕ»╣Þ▒í bot Create the Rosmaster object bot
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell3:3	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell4:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell4:6	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell7:8	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell7:10	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell7:11	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell7:12	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell8:5	# õ║æÕÅ░õ¢┐þö¿9GÚçæÕ▒×µò░Õ¡ùÞêÁµ£║SG90M´╝îµÄºÕêÂÞäëÕå▓Õ«¢Õ║ªÞîâÕø┤Õ£¿500~2500us
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell8:6	# Õ»╣Õ║öµÄºÕêÂÞºÆÕ║ª 0~180┬░, 1500õ©║Õ▒àõ©¡þèÂµÇü
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell11:63	#þ║óÞë▓ red
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell11:81	#þ╗┐Þë▓ green
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell11:99	#ÞôØÞë▓ blue
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell11:117	#Ú╗äÞë▓ yellow
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell12:2	# Úççþö¿õ¢ìþ¢«Õ╝ÅPIDµØÑÞ«íþ«ùÞêÁµ£║Þ┐ÉÕè¿, õ©ëõ©¬ÕêØÕºïÕîûÕÅéµò░õ╝ÜÕ¢▒ÕôìÞêÁµ£║Þ┐ÉÕè¿Þ┐çþ¿ïõ©¡þÜäÚÇƒÕ║ªÕÆîþ¿│Õ«ÜµÇº
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell13:1	# Õ«Üõ╣ë target_servox ÕÆî target_servoy Õ£¿ÕñûÚâ¿ Define target_servox and target_servoy externally
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:7	#USBµæäÕâÅÕñ┤ USB Camera
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:8	# frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:17	#frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:26	# µîëÚÆ«ÕêçµìóÕ╝ÇÕà│ Push button switch
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:31	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:33	#Þ░âÞ»òµû╣ÕØùÕìèÕ¥ä  Debug Block Radius
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:34	# SystemOutputÞ«░Õ¢òõ║åÚ£ÇÞªüÕüÅþº╗þÜäPIDÞ¥ôÕç║ÕÇ╝´╝îÕêØÕºïÞ«¥þ¢«þø«µáçþé╣xÞ¢┤µû╣ÕÉæÕØÉµáç
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:39	# Þ«¥þ¢«Õ▒ÅÕ╣òõ©¡Õ┐âþé╣, x=image_width/2  Set the center point of the screen, x = image_width/2
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:40	# µ£¼µíêõ¥ïõ¢┐þö¿þÜäPIDÕ║ôÕ£¿Þ░âþö¿SetStepSignalÕç¢µò░þ╗ôµØƒÕÉÄ,SystemOutputµø┤µû░õ©║Þ«íþ«ùÕÉÄþÜäPIDÞ¥ôÕç║
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:44	# SetInertiaTimeþö¿õ║Äµ¿íµïƒõ©ÇÚÿÂµâ»µÇºþÄ»Þèéþ│╗þ╗ƒ´╝îõ¢┐Õ¥ùþ│╗þ╗ƒþÜäÞ¥ôÕç║µø┤ÕèáÕ╣│µ╗æÞÇîõ©ìµÿ»µÇÑÕëºÕÅÿÕîû
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:45	# ÕÅéµò░InertiaTimeõ©║µâ»µÇºµùÂÚù┤Õ©©µò░´╝îÕ«Üõ╣ëõ║åÞ¥ôÕç║õ┐íÕÅÀþÜäÕôìÕ║öÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:46	# ÕÅéµò░SampleTimeõ©║ÚççµáÀµùÂÚù┤Úù┤ÚÜö´╝îÕì│µ»Åµ¼íÞ«íþ«ùõ╣ïÚù┤þÜäµùÂÚù┤Úù┤ÚÜöÒÇé
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:47	# µ£¼µíêõ¥ïõ¢┐þö¿þÜäPIDÕ║ôÕ£¿Þ░âþö¿SetInertiaTimeÕç¢µò░þ╗ôµØƒÕÉÄ, PIDÞ¥ôÕç║ÕÇ╝SystemOutputµø┤µû░õ©║Õ║öþö¿µâ»µÇºõ¢£þö¿ÕÉÄþÜäPIDÞ¥ôÕç║ÕÇ╝
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:54	# 1500õ©║Õ▒àõ©¡þèÂµÇüµùÂÞêÁµ£║þÜäµÄºÕêÂõ┐íÕÅÀÕÇ╝,µ¡ñÕñäõ¢£õ©║þº╗Õè¿þÜäÕƒ║ÕçåÕÇ╝
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:58	# Þ«íþ«ùµùÂõ¢┐þö¿500~2500þÜäÞêÁµ£║µÄºÕêÂõ┐íÕÅÀÞ┐øÞíîPIDþÜäÞ«íþ«ù
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:59	# Þ«íþ«ùþ╗ôµØƒÕÉÄ´╝îÕ░å500~2500þÜäÕî║Úù┤µÿáÕ░äÕê░0~180þÜäÕî║Úù┤
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:60	# þö▒õ║ÄCtrl_ServoÕÅ¬Þâ¢µÄÑÕÅùintÕ×ïÕÅÿÚçÅ´╝îµëÇõ╗Ñõ╝Üµ£ëõ©ÇÕ«ÜþÜäþ▓¥Õ║ªõ©óÕñ▒
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:66	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:72	#Þ░âÞ»òµû╣ÕØùÕìèÕ¥ä    Debug Block Radius
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:78	# Õ░ÅÞ¢ªõ║æÕÅ░Õ£¿yÞ¢┤þÜäÕ«×ÚÖàÕÅ»µÄºÞîâÕø┤õ©║ 0~110┬░
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell16:79	# Õ»╣Õ║öþÜäµÄºÕêÂõ┐íÕÅÀÞîâÕø┤õ©║ 0~1600, Õì│õ©¡Õ┐âþé╣õ©║800
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:9	#frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤ CSI Camera
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:17	#frame = picam2.capture_array() #CSIµæäÕâÅÕñ┤  CSI Camera
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:26	# µîëÚÆ«ÕêçµìóÕ╝ÇÕà│ Push button switch
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:32	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:34	#Þ░âÞ»òµû╣ÕØùÕìèÕ¥ä  Debug Block Radius
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:35	# SystemOutputÞ«░Õ¢òõ║åÚ£ÇÞªüÕüÅþº╗þÜäPIDÞ¥ôÕç║ÕÇ╝´╝îÕêØÕºïÞ«¥þ¢«þø«µáçþé╣xÞ¢┤µû╣ÕÉæÕØÉµáç
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:40	# Þ«¥þ¢«Õ▒ÅÕ╣òõ©¡Õ┐âþé╣, x=image_width/2
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:41	# µ£¼µíêõ¥ïõ¢┐þö¿þÜäPIDÕ║ôÕ£¿Þ░âþö¿SetStepSignalÕç¢µò░þ╗ôµØƒÕÉÄ,SystemOutputµø┤µû░õ©║Þ«íþ«ùÕÉÄþÜäPIDÞ¥ôÕç║
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:46	# SetInertiaTimeþö¿õ║Äµ¿íµïƒõ©ÇÚÿÂµâ»µÇºþÄ»Þèéþ│╗þ╗ƒ´╝îõ¢┐Õ¥ùþ│╗þ╗ƒþÜäÞ¥ôÕç║µø┤ÕèáÕ╣│µ╗æÞÇîõ©ìµÿ»µÇÑÕëºÕÅÿÕîû
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:47	# ÕÅéµò░InertiaTimeõ©║µâ»µÇºµùÂÚù┤Õ©©µò░´╝îÕ«Üõ╣ëõ║åÞ¥ôÕç║õ┐íÕÅÀþÜäÕôìÕ║öÚÇƒÕ║ª
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:48	# ÕÅéµò░SampleTimeõ©║ÚççµáÀµùÂÚù┤Úù┤ÚÜö´╝îÕì│µ»Åµ¼íÞ«íþ«ùõ╣ïÚù┤þÜäµùÂÚù┤Úù┤ÚÜöÒÇé
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:49	# µ£¼µíêõ¥ïõ¢┐þö¿þÜäPIDÕ║ôÕ£¿Þ░âþö¿SetInertiaTimeÕç¢µò░þ╗ôµØƒÕÉÄ, PIDÞ¥ôÕç║ÕÇ╝SystemOutputµø┤µû░õ©║Õ║öþö¿µâ»µÇºõ¢£þö¿ÕÉÄþÜäPIDÞ¥ôÕç║ÕÇ╝
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:56	# 1500õ©║Õ▒àõ©¡þèÂµÇüµùÂÞêÁµ£║þÜäµÄºÕêÂõ┐íÕÅÀÕÇ╝,µ¡ñÕñäõ¢£õ©║þº╗Õè¿þÜäÕƒ║ÕçåÕÇ╝
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:60	# Þ«íþ«ùµùÂõ¢┐þö¿500~2500þÜäÞêÁµ£║µÄºÕêÂõ┐íÕÅÀÞ┐øÞíîPIDþÜäÞ«íþ«ù
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:61	# Þ«íþ«ùþ╗ôµØƒÕÉÄ´╝îÕ░å500~2500þÜäÕî║Úù┤µÿáÕ░äÕê░0~180þÜäÕî║Úù┤
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:62	# þö▒õ║ÄCtrl_ServoÕÅ¬Þâ¢µÄÑÕÅùintÕ×ïÕÅÿÚçÅ´╝îµëÇõ╗Ñõ╝Üµ£ëõ©ÇÕ«ÜþÜäþ▓¥Õ║ªõ©óÕñ▒
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:68	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:75	#Þ░âÞ»òµû╣ÕØùÕìèÕ¥ä    Debug Block Radius
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:81	# Õ░ÅÞ¢ªõ║æÕÅ░Õ£¿yÞ¢┤þÜäÕ«×ÚÖàÕÅ»µÄºÞîâÕø┤õ©║ 0~120┬░
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell18:82	# Õ»╣Õ║öþÜäµÄºÕêÂõ┐íÕÅÀÞîâÕø┤õ©║ 0~1700, Õì│õ©¡Õ┐âþé╣õ©║850
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell22:3	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\01.Color_tracking\01_Color_Tracking_with_PTZ.ipynb:cell23:3	#picam2.stop_preview()#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell1:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell2:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell3:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell3:6	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:8	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:10	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:11	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:12	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0  Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:21	# # picam2.stop_preview() #Õü£µ¡óþø©µ£║ÚóäÞºê´╝îÚÿ▓µ¡óÕìáþö¿ÞÁäµ║É´╝îõ╗ÄÞÇîÕ╝ÇÕÉ»þø©µ£║Õñ▒Þ┤Ñ Stop camera preview to prevent resources from being occupied, which may cause camera startup failure
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell6:22	# # picam2.start_preview(True) #Õ╝ÇÕÉ»þø©µ£║ÚóäÞºê  Open camera preview
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell10:63	#þ║óÞë▓ red
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell10:83	#þ╗┐Þë▓ green
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell10:103	#ÞôØÞë▓
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell10:123	#Ú╗äÞë▓ yellow
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell12:1	# Õ«Üõ╣ë target_servox ÕÆî target_servoy Õ£¿ÕñûÚâ¿ Define target_servox and target_servoy externally
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell14:26	# µîëÚÆ«ÕêçµìóÕ╝ÇÕà│ Push button switch
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell14:32	# Õ░åµúÇµÁïÕê░þÜäÚó£Þë▓þö¿ÕÄƒÕ¢óþ║┐Õ£êµáçÞ«░Õç║µØÑ Mark the detected color with a prototype circle
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell14:40	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell14:72	#Þ░âÞ»òþø«µáçÕìèÕ¥ä70~90 Debug target radius 70~90
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell14:74	#Þ░âÞ»òþø«µáçÕìèÕ¥ä90 Debug target radius 90
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell18:3	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\02.Color_follows\02_Color_follows.ipynb:cell19:1	#õ¢┐þö¿Õ«îµêÉÕ»╣Þ▒íÞ«░õ¢ÅÚçèµö¥µÄëÕ»╣Þ▒í´╝îõ©ìþäÂõ©ïõ©Çõ©¬þ¿ïÕ║Åõ¢┐þö¿Þ┐Öõ©¬Õ»╣Þ▒íµ¿íÕØùõ╝ÜÞó½Õìáþö¿´╝îÕ»╝Þç┤µùáµ│òõ¢┐þö¿# Release resources
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell3:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell6:8	#ÕÀªµùï Rotate Left
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell6:10	#ÕÅ│µùï Rotate right
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell6:11	#Õü£Þ¢ª stop
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:5	# µÅÉÕÅûõ║îþ╗┤þáüþÜäÞ¥╣þòîµíåþÜäõ¢ìþ¢« Extract the position of the bounding box of the QR code
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:6	# þö╗Õç║Õø¥ÕâÅõ©¡µØíÕ¢óþáüþÜäÞ¥╣þòîµíå Draw the bounding box of the barcode in the image
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:10	# µÅÉÕÅûõ║îþ╗┤þáüµò░µì«õ©║Õ¡ùÞèéÕ»╣Þ▒í´╝îµëÇõ╗ÑÕªéµ×£µêæõ╗¼µâ│Õ£¿Þ¥ôÕç║Õø¥ÕâÅõ©è Extract the QR code data as a byte object and convert it into a string
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:11	# þö╗Õç║µØÑ´╝îÕ░▒Ú£ÇÞªüÕàêÕ░åÕ«âÞ¢¼µìóµêÉÕ¡ùþ¼ªõ©▓
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:16	# þ╗ÿÕç║Õø¥ÕâÅõ©èµØíÕ¢óþáüþÜäµò░µì«ÕÆîµØíÕ¢óþáüþ▒╗Õ×ï Draw the barcode data and barcode type on the image
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:20	# ÕÉæþ╗êþ½»µëôÕì░µØíÕ¢óþáüµò░µì«ÕÆîµØíÕ¢óþáüþ▒╗Õ×ï Print barcode data and barcode type to the terminal
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:43	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:46	# camera.set(cv2.CAP_PROP_BRIGHTNESS, 40) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:47	# camera.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:48	# camera.set(cv2.CAP_PROP_EXPOSURE, 156) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:60	# Þ»╗ÕÅûÕ¢ôÕëìÕ©º Read the current frame
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:63	# Þ¢¼õ©║þü░Õ║ªÕø¥ÕâÅ Convert to grayscale image
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell8:71	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\03.QRcode_recog_campaign\03_QRcode_recog_campaign.ipynb:cell9:4	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell3:2	#Õ»╝ÕàÑRaspbotÚ®▒Õè¿Õ║ô Import the Raspbot library
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell3:4	# ÕêøÕ╗║RosmasterÕ»╣Þ▒í bot Create the Rosmaster object bot
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell8:1	# Õ«Üõ╣ë target_servox ÕÆî target_servoy Õ£¿ÕñûÚâ¿ Define target_servox and target_servoy externally
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell10:1	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell14:9	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell14:10	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell14:11	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell17:10	#Proportion-Integration-Differentiationþ«ùµ│ò  PID algorithm
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell17:11	# Þ¥ôÕàÑXÞ¢┤µû╣ÕÉæÕÅéµò░PIDµÄºÕêÂÞ¥ôÕàÑ Input X-axis direction parameter PID control input
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell17:18	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell17:34	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell19:10	#Proportion-Integration-Differentiationþ«ùµ│ò  pid algorithm
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell19:11	# Þ¥ôÕàÑXÞ¢┤µû╣ÕÉæÕÅéµò░PIDµÄºÕêÂÞ¥ôÕàÑ Input X-axis direction parameter PID control input
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell19:19	# Õ░åõ║æÕÅ░Þ¢¼Õè¿Þç│PIDÞ░âµáíõ¢ìþ¢« Turn the gimbal to the PID adjustment position
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell22:1	#þ╗ôµØƒÞ┐øþ¿ï´╝îÚçèµö¥µæäÕâÅÕñ┤´╝îÚ£ÇÞªüþ╗ôµØƒµùÂµëºÞíî End the process, release the camera, and execute when it is finished
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell22:3	#Úçèµö¥µæäÕâÅÕñ┤ÞÁäµ║É Release camera resources
+08.AI_Visual_Interaction_Course\04.Face_tracking\04_Face_tracking.ipynb:cell22:5	#Õñìõ¢ìÞêÁµ£║ Reset servo
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell3:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell8:1	# Õ«Üõ╣ë target_servox ÕÆî target_servoy Õ£¿ÕñûÚâ¿ Define target_servox and target_servoy externally
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell10:1	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell14:9	# image.set(cv2.CAP_PROP_BRIGHTNESS, 62) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell14:10	# image.set(cv2.CAP_PROP_CONTRAST, 63) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell14:11	# image.set(cv2.CAP_PROP_EXPOSURE, 4800) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell16:34	# µëôÕì░µûçµ£¼Õê░Õø¥ÕâÅ
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell16:38	# þÖ¢Þë▓
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell16:40	# µûçµ£¼õ¢ìþ¢«
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell16:53	#Þ░âÞ»òþø«µáçÕìèÕ¥ä75~100 Debug target radius 65~90
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell16:55	#Þ░âÞ»òþø«µáçÕìèÕ¥ä58 Debug target radius 58
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell19:1	#þ╗ôµØƒÞ┐øþ¿ï´╝îÚçèµö¥µæäÕâÅÕñ┤´╝îÚ£ÇÞªüþ╗ôµØƒµùÂµëºÞíî End the process, release the camera, and execute when it is finished
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell19:3	#Úçèµö¥µæäÕâÅÕñ┤ÞÁäµ║É Release camera resources
+08.AI_Visual_Interaction_Course\05.Face_follow\05_Face_follow.ipynb:cell19:5	#Õñìõ¢ìÞêÁµ£║ Reset servo
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell2:6	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell2:13	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell7:1	#Þ¢¼ÕÉæPIDÞ¥ôÕç║ÕÇ╝ Steering PID output value
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell8:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell9:1	#µæäÕâÅÕñ┤þ╗äõ╗Âµÿ¥þñ║ Camera component display
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell10:1	#õ┐»ÞºåÕø¥ Top view
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell11:1	#Õ¢Æõ©ÇÕîûÕø¥+ÕÀªþ║┐´╝êµÀíþ╗┐Þë▓´╝ë Õø¥ÕâÅõ©¡þ║┐´╝êþ┤½Þë▓´╝ëÕ«×ÚÖàõ©¡þ║┐´╝êÞôØÞë▓´╝ë ÕÅ│þ║┐´╝êþ╗┐Þë▓´╝ë
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell12:4	#Þ«¥þ¢«Õ©ºþÄç Setting the frame rate
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell12:7	# image.set(cv2.CAP_PROP_BRIGHTNESS, 60) #Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0  40 Set Brightness -64 - 64 0.0 40
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell12:8	#image.set(cv2.CAP_PROP_CONTRAST, 50) #Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0  50 Set Contrast -64 - 64 2.0 50
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell12:9	#image.set(cv2.CAP_PROP_EXPOSURE, 156) #Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 156 Set exposure value 1.0 - 5000 156.0 156
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:7	# µëôÕ╝ÇÞÂàÕú░µ│óµÁïÞÀØÕèƒÞâ¢ Turn on the ultrasonic ranging function
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:10	#1ÒÇüÞÄÀÕÅûÕø¥ÕâÅ Get the image
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:14	#Õ©ºþÄçµÿ¥þñ║ Frame rate display
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:19	#Õø¥ÕâÅresize Image resize
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:23	#2ÒÇüÚÇÅÞºåÕÅÿµìó (µƒÑþ£ïõ┐»ÞºåÕø¥) Perspective Transformation (See Top View)
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:29	#þö╗ÞôØÞë▓þÜäþƒ®Õ¢óµíå´╝îÚççÚøåµò░µì«þÜäµùÂÕÇÖÚççÚøåþÜäÕ░▒µÿ»Õ¢ôÕëìÞôØÞë▓þƒ®Õ¢óµíåõ©¡þÜäµò░µì«
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:31	#src 4->dst 4 (ÕÀªõ©ïÞºÆ ÕÅ│õ©ïÞºÆ ÕÅ│õ©èÞºÆ ÕÀªõ©èÞºÆ )
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:34	# ÚíÂþé╣õ©¬µò░´╝Ü4´╝îþƒ®ÚÿÁÕÅÿµêÉ4*1*2þ╗┤
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:35	# OpenCVõ©¡Ú£ÇÞªüÕ░åÕñÜÞ¥╣Õ¢óþÜäÚíÂþé╣ÕØÉµáçÕÅÿµêÉÚíÂþé╣µò░├ù1├ù2þ╗┤þÜäþƒ®ÚÿÁ
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:36	# Þ┐ÖÚçî reshape þÜäþ¼¼õ©Çõ©¬ÕÅéµò░õ©║-1, Þí¿þñ║ÔÇ£õ╗╗µäÅÔÇØ´╝îµäÅµÇØµÿ»Þ┐Öõ©Çþ╗┤þÜäÕÇ╝µÿ»µá╣µì«ÕÉÄÚØóþÜäþ╗┤Õ║ªþÜäÞ«íþ«ùÕç║µØÑþÜä
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:42	#TrueÞí¿þñ║Úù¡ÕÉê´╝î´╝ê255,0,0´╝ëµÿ»ÞôØÞë▓´╝î3µÿ»þ║┐Õ«¢ True means closed, (255,0,0) is blue, and 3 is the line width
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:44	#3ÒÇüÞ¢¼ÕîûÕø¥ÕâÅõ║îÕÇ╝Õîû(þ£ïõ║îÕÇ╝Õîûõ╣ïÕÉÄþÜäÚ╗æþÖ¢Õø¥ÕâÅ´╝ë Convert the image to binary (see the black and white image after binarization)
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:45	#Þ¢¼þü░Õ║ª Convert to Grayscale
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:46	#õ║îÕÇ╝Õîû Binarization
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:47	#ÞàÉÞÜÇÕîûµôìõ¢£ Corrosion Operation
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:50	# Õ¢ôaxisõ©║0µùÂ,µÿ»ÕÄïþ╝®Þíî,Õì│Õ░åµ»Åõ©ÇÕêùþÜäÕàâþ┤áþø©Õèá,Õ░åþƒ®ÚÿÁÕÄïþ╝®õ©║õ©ÇÞíî
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:51	# Õ¢ôaxisõ©║1µùÂ,µÿ»ÕÄïþ╝®Õêù,Õì│Õ░åµ»Åõ©ÇÞíîþÜäÕàâþ┤áþø©Õèá,Õ░åþƒ®ÚÿÁÕÄïþ╝®õ©║õ©ÇÕêù(Þ┐ÖÚçîþÜäõ©ÇÕêùµÿ»õ©║õ║åµû╣õ¥┐þÉåÞºúÞ»┤þÜä´╝îÕ«×ÚÖàõ©è´╝îÕ£¿µÄºÕêÂÕÅ░þÜäÞ¥ôÕç║õ©¡´╝îõ╗ìþäÂµÿ»õ╗Ñõ©ÇÞíîþÜäÕ¢óÕ╝ÅÞ¥ôÕç║þÜä)
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:54	#µêæõ╗¼Þ┐ÖÚçîµÿ»õ©Çþ╗┤µò░þ╗ä
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:55	#þø┤µû╣Õø¥Õ×éþø┤Õ░║Õ»© Histogram vertical size
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:57	#Þ«íþ«ùÕÀªÞ¥╣ÕâÅþ┤áþé╣õ╣ïÕÆî Calculate the sum of the pixels on the left
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:58	#Þ«íþ«ùÕÅ│Þ¥╣ÕâÅþ┤áþé╣õ╣ïÕÆî Calculate the sum of the pixels on the right
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:72	#4ÒÇüÞÄÀÕÅûÚ╗æþ║┐ÕÀªÕÅ│Þ¥╣þ║┐Õ╣Âþ╗ÿÕêÂþ║┐µØí Get the left and right edges of the black line and draw the line
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:73	#ÞÄÀÕÅûÕÀªÕÅ│þ║┐þÜäõ¢ìþ¢« Get the positions of the left and right lines
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:75	#ÕÅìÞ¢¼þø┤µû╣Õø¥ÕÅûµ£ÇÕÅ│õ¥ºþÜäÕÇ╝ Invert the histogram to take the rightmost value
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:79	#Õø¥ÕâÅõ©¡þ║┐ þ┤½Þë▓  Image center line Purple
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:80	#ÕÀªÕÅ│þ║┐õ©¡Úù┤õ¢ìþ¢« The middle position between left and right lines
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:83	# ÕÀªõ¥ºõ¢ìþ¢« Left position
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:84	# ÕÅ│õ¥ºõ¢ìþ¢« Right position
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:85	# Õ«×ÚÖàõ©¡þ║┐õ¢ìþ¢« Actual midline position
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:91	#5ÒÇüÞ«íþ«ùÕüÅÕÀ«ÕÇ╝ Calculate the deviation value
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:97	#Þ¢¼ÕÉæÞºÆPIDÞ░âÞèé Steering angle PID adjustment
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:110	#õ©ìÕ«£Þ┐çÕ┐½ should not be too fast
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:113	# Þ»╗ÕÅûÞÂàÕú░µ│óõ╝áµäƒÕÖ¿þÜäÞÀØþª╗ Reading distance from ultrasonic sensor
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:119	#Þ£éÚ©úÕÖ¿Õ╝Ç Buzzer on
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:134	#µá╣µì«þ║┐þ▓ùÞ░âÞèéBiasÕÇ╝ Adjust the Bias value according to the line thickness
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:135	#Ú╗æþ║┐Õ£¿õ©¡þ║┐þÜäÕÀªÞ¥╣´╝îÕ░ÅÞ¢ªÕÀªÞ¢¼´╝êÕÀªÞ¥╣ÚÇƒÕ║ªÕçÅÕ░Å´╝îÕÅ│Þ¥╣ÚÇƒÕ║ªÕó×Õñº´╝ë The black line is to the left of the center line, and the car turns left (the speed on the left decreases, and the speed on the right increases)
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell15:147	#Ú╗æþ║┐Õ£¿õ©¡þ║┐þÜäÕÅ│Þ¥╣´╝îÕ░ÅÞ¢ªÕÅ│Þ¢¼   ´╝êÕÀªÞ¥╣ÚÇƒÕ║ªÕó×Õñº´╝îÕÅ│Þ¥╣ÚÇƒÕ║ªÕçÅÕ░Å´╝ëThe black line is to the right of the center line, and the car turns right (the speed increases on the left and decreases on the right)
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell16:1	#Þç¬Õè¿Ú®¥Ú®ÂÞ┐øþ¿ïÕÉ»Õè¿ Autonomous driving process starts
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell17:1	#þ╗ôµØƒÞç¬Õè¿Ú®¥Ú®ÂÞ┐øþ¿ï Ending the Autopilot Process
+08.AI_Visual_Interaction_Course\06.Vision_Based_Auto_LineFollowing\06_Vision_Based_Auto_LineFollowing.ipynb:cell17:3	#Õü£µ¡óÕ░ÅÞ¢ªÞ┐ÉÕè¿ Stop the car movement
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell4:3	# ÚÇÇÕç║
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:2	# µëôÕ╝ÇµæäÕâÅÕñ┤ Open camera
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:4	#Þ«¥þ¢«õ║«Õ║ª -64 - 64  0.0 Set Brightness -64 - 64 0.0
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:5	#Þ«¥þ¢«Õ»╣µ»öÕ║ª -64 - 64  2.0 Set Contrast -64 - 64 2.0
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:6	#Þ«¥þ¢«µøØÕàëÕÇ╝ 1.0 - 5000  156.0 Set the exposure value 1.0 - 5000 156.0
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:7	# Õ¢ôµæäÕâÅÕñ┤µ¡úÕ©©µëôÕ╝ÇþÜäµâàÕåÁõ©ïÕ¥¬þÄ»µëºÞíî
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell6:17	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov4tiny\07_Garbage_identification.ipynb:cell7:2	# Þ»ÀÕ░åþº»µ£¿ÕØùµ¡úµö¥Õ£¿õ©¡Õ┐â
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell2:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell3:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell3:11	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell4:7	#Õñìõ¢ìÞêÁµ£║ reset servo
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell8:61	#print(classes)  # µëôÕì░Þ»åÕê½þÜäµáçþ¡¥ÕÆîþ¢«õ┐íÕ║ª Print the recognized labels and confidence
+08.AI_Visual_Interaction_Course\07.Garbage_identification_yolov5lite\07.Garbage_identification_yolov5lite.ipynb:cell12:2	# µüóÕñìÕ▒ÅÕ╣òÕƒ║þíÇµò░µì«µÿ¥þñ║ Restore basic data display on screen
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell2:1	#Õñìõ¢ìÞêÁµ£║ Reset the servo
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell3:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell4:1	#µÿ¥þñ║µæäÕâÅÕñ┤þ╗äõ╗Â Display camera components
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell4:6	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell4:15	# ÚÇƒÕ║ªõ©ìÕ«£Þ┐çÕ┐½ The speed should not be too fast
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell8:63	#print(classes)  # µëôÕì░Þ»åÕê½þÜäµáçþ¡¥ÕÆîþ¢«õ┐íÕ║ª Print the recognized labels and confidence
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:4	# Þ┐×þ╗¡µúÇµÁï Continuous detection
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:5	# õ╗ÄI2CÞ»╗ÕÅûÕÀíþ║┐õ╝áµäƒÕÖ¿µò░µì« Read line sensor data from I2C
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:9	# Þºúµ×ÉÕÀíþ║┐õ╝áµäƒÕÖ¿þÜäþèÂµÇü Analyze the status of the line patrol sensor
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:48	#µá╣µì«Þ»åÕê½þ╗ôµ×£Þ░âµò┤Þíîõ©║ Adjust behavior based on recognition results
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:55	# ÞÀ»µáçÕÅ│Þ¢¼Õè¿õ¢£ Road sign right turn action
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:62	# ÕÅ│Þ¢¼ Turn right
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:70	# ÞÀ»µáçÕÀªÞ¢¼Õè¿õ¢£ Road sign left turn action
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:77	# ÕÀªÞ¢¼ Turn left
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:85	# ÞºúÚÖñÚÖÉÚÇƒ Lift speed limit
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:87	# ÚÖÉÕêÂÚÇƒÕ║ª Speed Limit
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:91	# Ú©úþ¼øõ©ëÕú░ Three blasts
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:106	# ÕÇÆÕàÑ1Õ║ô Pour into 1 warehouse
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:116	# ÕÀªµùï Left Rotation
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:120	# Õü£µ¡ó
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:124	# ÕÅ│µùï Right Rotation
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:129	# ÕÇÆÕàÑ2Õ║ô Pour into 2 warehouses
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:139	# ÕÀªµùï Left Rotation
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:143	# Õü£µ¡ó
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:147	# ÕÅ│µùï Right Rotation
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:153	# ÕÀªÞ¢¼õ╝ÿÕàê Left turn priority
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:159	# ÕÀªÚöÉÞºÆµêûÕÀªÕñºÕ╝» Left sharp angle or left sharp bend
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:164	#ÕÅ│ÚöÉÞºÆ´╝ÜÕÅ│ÕñºÕ╝»,0Þí¿þñ║µúÇµÁïÕê░Ú╗æþ║┐ Right acute angle: right big bend, 0 means black line is detected
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:169	# ÕÀªµ£ÇÕñûõ¥ºµúÇµÁï Left outermost detection
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:174	# ÕÅ│µ£ÇÕñûõ¥ºµúÇµÁï Right outermost detection
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:179	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÀªÞ¢¼ The sensor on the middle black line fine-tunes the car to turn left
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:187	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÅ│Þ¢¼ The sensor on the middle black line fine-tunes the car to turn right
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:195	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:203	# Ú╗ÿÞ«ñÕÅ│Þ¢¼õ╝ÿÕàêÕÀíþ║┐ # Default right turn priority patrol
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:209	#ÕÅ│ÚöÉÞºÆ´╝ÜÕÅ│ÕñºÕ╝»,0Þí¿þñ║µúÇµÁïÕê░Ú╗æþ║┐ Right acute angle: right big bend, 0 means black line is detected
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:214	# ÕÀªÚöÉÞºÆµêûÕÀªÕñºÕ╝» Left sharp angle or left sharp bend
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:219	# ÕÅ│µ£ÇÕñûõ¥ºµúÇµÁï Right outermost detection
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:224	# ÕÀªµ£ÇÕñûõ¥ºµúÇµÁï Left outermost detection
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:229	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÀªÞ¢¼ The sensor on the middle black line fine-tunes the car to turn left
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:237	# õ©¡Úù┤Ú╗æþ║┐õ©èþÜäõ╝áµäƒÕÖ¿Õ¥«Þ░âÞ¢ªÕÅ│Þ¢¼ The sensor on the middle black line fine-tunes the car to turn right
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:244	#ÕÅ│Þ¢¼
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:245	# Úâ¢µÿ»Ú╗æÞë▓, ÕèáÚÇƒMove forward All black, speed up
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell10:255	# þ¡ëÕ¥àõ©Çµ«ÁµùÂÚù┤ÕåìÞ┐øÞíîõ©ïõ©Çµ¼íµúÇµÁï Wait for a while before the next test
+08.AI_Visual_Interaction_Course\08.Autopilot_map_sandbox\08_Autopilot_map_sandbox.ipynb:cell14:1	#Õªéµ×£Õ░ÅÞ¢ªµ£¬Õü£µ¡óÞ┐ÉÕè¿´╝îÞ»ÀµîëÕñìõ¢ìÚö«ÕÉÄÕåìµ¼íµëºÞíî If the robot does not stop moving, press the reset button and execute again.
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell1:1	#bgr8Þ¢¼jpegµá╝Õ╝Å bgr8 to jpeg format
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell3:3	#Õ»╝ÕàÑÚ║ªÕàïþ║│ÕºåÕ░ÅÞ¢ªÚ®▒Õè¿Õ║ô Import Mecanum Car Driver Library
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell4:9	# ÕêØÕºïÕîûõ║æÕÅ░ Init Servo
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell10:1	# þ║┐þ¿ïÕèƒÞâ¢µôìõ¢£Õ║ô Thread function operation library
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:9	# Þ¢¼ÕÉæµÄºÕêÂÚâ¿Õêå
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:11	# MediaPipeõ©¡, µëïÚâ¿µ£Çõ©¡Õ┐âþÜäµîçÕà│ÞèéþÜäþ╝ûÕÅÀõ©║9
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:15	# Õ£¿xÞ¢┤õ©èµÄºÕêÂÚ║ªÞ¢«
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:22	# Õ£¿yÞ¢┤õ©èµÄºÕêÂõ║æÕÅ░, µæäÕâÅÕñ┤õ©¡Õ┐âõ©ÄµîçÕà│Þèé9Õ£¿þ½ûþø┤µû╣ÕÉæþÜäÕÀ«ÕÇ╝<25µùÂõ©ìÞ░âÞèé,ÕçÅÕ░æµèûÕè¿
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:36	# Move forwardµÄºÕêÂÚâ¿Õêå
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell12:41	# µëïÕè┐ 0 µÄºÕêÂStop the car
+08.AI_Visual_Interaction_Course\09.Gesture_follows\09.Gesture_follows.ipynb:cell14:1	#þ╗ôµØƒÞ┐øþ¿ï End the process

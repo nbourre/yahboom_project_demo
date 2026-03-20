@@ -107,19 +107,19 @@ if __name__ == '__main__':
             volPer = np.interp(angle, [0, 70], [0, 100])
             value = np.interp(angle, [0, 70], [0, 255])
             # print("angle: {},value: {}".format(angle, value))
-        # 进行阈值二值化操作，大于阈值value的，使用255表示，小于阈值value的，使用0表示
+        # value255value0
         if effect[index]=="thresh":
             gray = cv.cvtColor(frame, cv.COLOR_BGR2GRAY)
             frame = cv.threshold(gray, value, 255, cv.THRESH_BINARY)[1]
-        # 进行高斯滤波,(21, 21)表示高斯矩阵的长与宽都是21，标准差取value
+        # ,(21, 21)21value
         elif effect[index]=="blur":
             frame = cv.GaussianBlur(frame, (21, 21), np.interp(value, [0, 255], [0, 11]))
-        # 色彩空间的转化,HSV转换为BGR
+        # ,HSVBGR
         elif effect[index]=="hue":
             frame = cv.cvtColor(frame, cv.COLOR_BGR2HSV)
             frame[:, :, 0] += int(value)
             frame = cv.cvtColor(frame, cv.COLOR_HSV2BGR)
-        # 调节对比度
+        # Adjust contrast
         elif effect[index]=="enhance":
             enh_val = value / 40
             clahe = cv.createCLAHE(clipLimit=enh_val, tileGridSize=(8, 8))

@@ -6,7 +6,7 @@ import hyperlpr3 as lpr3
 # Instantiate object
 catcher = lpr3.LicensePlateCatcher()
 # load image
-# image = cv2.imread("沪AE97033.png")
+# image = cv2.imread("AE97033.png")
 # print result
 # print(catcher(image))
 

@@ -3,14 +3,40 @@ from __future__ import annotations
 import argparse
 import io
 import json
+import re
 import sys
 import tokenize
 from dataclasses import dataclass
 from pathlib import Path
 
+# Broad set: CJK unified, CJK punctuation, fullwidth/halfwidth forms, common Chinese punctuation
+_CJK_RE = re.compile(
+    r"[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef\u2018-\u201f\uff0c\u3002\uff01\uff1f\uff1b\uff1a\uff08\uff09\u300c\u300d\u300e\u300f\u3010\u3011\u300a\u300b\u2018\u2019\u201c\u201d\u3001]+"
+)
+
 
 def contains_cjk(text: str) -> bool:
     return any("\u4e00" <= char <= "\u9fff" for char in text)
+
+
+def strip_cjk_if_mixed(body: str) -> tuple[str, int]:
+    """Remove CJK characters from *body* only when ASCII letters are also present.
+
+    Handles the common bilingual pattern "Chinese label  English translation"
+    by keeping the English part.  Returns (result, 1) if anything was changed,
+    (body, 0) otherwise.
+    """
+    if not contains_cjk(body):
+        return body, 0
+    if not re.search(r"[a-zA-Z]", body):
+        return body, 0
+    leading = len(body) - len(body.lstrip(" \t"))
+    cleaned = _CJK_RE.sub("", body)
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned).strip()
+    result = body[:leading] + cleaned
+    if result == body:
+        return body, 0
+    return result, 1
 
 
 @dataclass
@@ -41,7 +67,15 @@ class TranslationMemory:
             if source in updated:
                 updated = updated.replace(source, self.substring[source])
                 replacements += 1
-        return updated, replacements
+        if replacements > 0:
+            # After substring replacements, CJK may still remain — try to strip it
+            if contains_cjk(updated):
+                stripped_result, _ = strip_cjk_if_mixed(updated)
+                return stripped_result, replacements
+            return updated, replacements
+
+        # Final fallback: strip CJK from bilingual comments that already have English
+        return strip_cjk_if_mixed(body)
 
 
 def translate_comment_token(comment: str, memory: TranslationMemory) -> tuple[str, int]:
@@ -140,6 +174,42 @@ def process_notebook(path: Path, memory: TranslationMemory, apply_changes: bool)
             if source and not source[-1].endswith("\n") and new_lines and new_lines[-1].endswith("\n"):
                 new_lines[-1] = new_lines[-1].rstrip("\n")
             cell["source"] = new_lines
+            changed = True
+            total_replacements += cell_replacements
+
+    # -------------------------------------------------------
+    # Markdown cells: apply dictionary + strip-CJK-from-mixed
+    # -------------------------------------------------------
+    for cell_idx, cell in enumerate(nb.get("cells", [])):
+        if cell.get("cell_type") != "markdown":
+            continue
+        source = cell.get("source", [])
+        if not contains_cjk("".join(source)):
+            continue
+        new_pieces: list[str] = []
+        cell_changed = False
+        cell_replacements = 0
+        for piece in source:
+            bare = piece.rstrip("\n")
+            eol = piece[len(bare):]
+            # Strip leading markdown heading markers (# / ## / ### etc.) or @ markers
+            # so the body is translated like a comment body, then re-prefixed.
+            prefix = ""
+            body_for_xlat = bare
+            m = re.match(r'^([#@]+\s*)', bare)
+            if m:
+                prefix = m.group(1)
+                body_for_xlat = bare[len(prefix):]
+            updated_body, count = memory.translate_comment_body(body_for_xlat)
+            updated = prefix + updated_body
+            if count > 0:
+                cell_changed = True
+                cell_replacements += count
+                new_pieces.append(updated + eol)
+            else:
+                new_pieces.append(piece)
+        if cell_changed:
+            cell["source"] = new_pieces
             changed = True
             total_replacements += cell_replacements
 

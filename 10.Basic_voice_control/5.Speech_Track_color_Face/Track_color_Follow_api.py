@@ -24,7 +24,7 @@ area_center = 30 #Area size
 MIN_Speed = 5
 
 
-# 控制电机运动 Control motor movement
+# Control motor movement
 def run_motor(M1,M2,M3,M4):  #-255~255
     colorbot.Ctrl_Muto(0, M1)
     colorbot.Ctrl_Muto(1, M2)
@@ -147,7 +147,7 @@ def myTrack_Follow_color(strcolor='red'):
                             target_valuex = 0 #Dead zone
                         
                         
-                        #根据面积进行Move forwardMove backward
+                        #Move forwardMove backward
                         speed_pid.SystemOutput = color_radius
                         speed_pid.SetStepSignal(area_center)
                         speed_pid.SetInertiaTime(0.01, 0.1)               

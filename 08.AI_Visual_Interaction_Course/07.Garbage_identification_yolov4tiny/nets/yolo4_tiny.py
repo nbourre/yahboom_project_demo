@@ -35,7 +35,7 @@ def DarknetConv2D_BN_Leaky(*args, **kwargs):
         LeakyReLU(alpha=0.1))
 
 #---------------------------------------------------#
-#   特征层->最后的输出
+#   Feature layer -> final output
 #---------------------------------------------------#
 def yolo_body(inputs, num_anchors, num_classes):
     # Build the darknet53 backbone model

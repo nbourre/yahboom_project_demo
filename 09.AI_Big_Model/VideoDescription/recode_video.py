@@ -19,7 +19,7 @@ def record_video():
     out = cv2.VideoWriter(Path_video, fourcc, 20.0, (frame_width, frame_height))
 
     start_time = time.time()
-    record_seconds = 5  #录制时长 Recording duration
+    record_seconds = 5  #Recording duration
 
     print("start recording")
 

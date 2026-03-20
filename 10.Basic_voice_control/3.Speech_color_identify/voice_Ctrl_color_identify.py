@@ -20,21 +20,21 @@ def start_action():
             H_center = (H_min+H_max)//2
             print(H_min,H_max,H_center,S_min)
             
-            if H_min <= 10 or H_max >= 170:  # 红色检测 red
+            if H_min <= 10 or H_max >= 170:  # red
                 if S_min > 50: 
                     print("red")
                     myspe.void_write(61)
-            elif 20 <= H_center <= 75:       # 黄色检测 yellow
+            elif 20 <= H_center <= 75:       # yellow
                 if S_min > 50: 
                     print("yellow")
                     myspe.void_write(64)
-            elif 75 <= H_center <= 85:       # 绿色检测 green
+            elif 75 <= H_center <= 85:       # green
                 if S_min > 50: 
-                    # 额外区分高饱和度绿色
+                    # Extra: distinguish high-saturation green
                     if S_min < 200:
                         print("green")
                         myspe.void_write(63)
-            elif 90 <= H_center <= 130:     # 蓝色检测 blue
+            elif 90 <= H_center <= 130:     # blue
                 if S_min > 110:  
                     print("blue")
                     myspe.void_write(62)
@@ -106,7 +106,7 @@ if __name__ == '__main__':
         cv.namedWindow("frame",cv.WINDOW_AUTOSIZE)
         imshow_num = 0
         
-        #启动语音识别线程 start voice thread
+        #start voice thread
         action_thread = threading.Thread(target=start_action)
         action_thread.daemon = True  
         action_thread.start()
