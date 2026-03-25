@@ -262,3 +262,14 @@ Thumbs.db
 # Local helper files from ad-hoc maintenance scripts
 translation_targets_core.txt
 _batch*.ps1
+
+# ML models
+*.pt
+*.pb
+*.ckpt*
+*.dat
+*.model
+
+# TensorFlow checkpoints
+checkpoint
+*.index
